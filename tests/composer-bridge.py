@@ -130,6 +130,23 @@ class ScoreBridgeTests(unittest.TestCase):
     # Execute the same process entry point and redaction assertions as the bench.
     call = BASE["BridgeTests"].call
 
+    def test_ideal_readout_preflight(self):
+        check = runpy.run_path(str(TOOLS / 'tianyan_bridge.py'))['check_ideal']
+        class State:
+            def __init__(self, n):
+                assert n == 2
+            def apply_circuit(self, text):
+                assert text.splitlines() == ['X2P Q0', 'X2P Q0', 'RZ Q1 0']
+            def probabilities(self):
+                return [0, 1, 0, 0]
+        modules = {'cqlib': NS(Statevector=State), 'cqlib.ir': NS(qcis=NS(loads=lambda v: v))}
+        with patch.dict(sys.modules, modules):
+            text = chr(10).join(['X2P Q0', 'X2P Q0', 'RZ Q1 0', 'M Q0', 'M Q1'])
+            check(text, [0,1], [0,1,0,0])
+            for wrong in [[0,0,1,0], [1,0], [0, math.nan,0,0], [0,True,0,0]]:
+                with self.assertRaises(ValueError):
+                    check(text, [0,1], wrong)
+
     def test_widths_and_sparse_binary_labels(self):
         for n in range(1, 7):
             with self.subTest(n=n):

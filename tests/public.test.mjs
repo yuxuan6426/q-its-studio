@@ -331,3 +331,21 @@ test('a rejected arrangement does not double the shared charge or debit local co
     assert.equal((await send('/api/capabilities', cookie)).body.modelLeft, 11)
     assert.deepEqual(counts(), [0, 1])
   }))
+
+test('explicit public repair consumes only separately admitted model calls', async () => {
+  for (const quota of [1, 2])
+    await local({ QITS_PUBLIC_MODEL_GUEST: String(quota) }, async ({ send, counts }) => {
+      const { cookie } = await send('/api/capabilities')
+      const q = {
+        score,
+        mode: 'draft',
+        request: '做一对总是一起亮灭的双比特纠缠',
+        history: [],
+        limits: standard,
+      }
+      const value = (await send('/api/arrange', cookie, q, { 'x-qits-repair': '1' })).body
+      assert.deepEqual(value.trace, ['format', quota === 1 ? 'budget' : 'repeat'])
+      assert.deepEqual(counts(), [0, quota])
+      assert.equal((await send('/api/capabilities', cookie)).body.modelLeft, 0)
+    })
+})

@@ -376,10 +376,12 @@ test('one validation retry fixes an invalid draft, rejects repeated invalid draf
   assert.equal(calls.length, 2)
   calls = []
   const limited = { ...q, limits: { ...standard, maxTwo: 0 } }
-  const received = await dispatch(limited, [circuit])
-  assert.deepEqual(received, circuit)
-  assert.equal(calls.length, 1)
-  const result = plan(limited, received)
+  const received = await dispatch(limited, [circuit, circuit])
+  assert.equal(received, null)
+  assert.equal(calls.length, 2)
+  assert.equal(calls[1].validation.code, 'limits')
+  assert.equal(calls[1].validation.actual.counts.two, 2)
+  const result = plan(limited, circuit)
   assert.equal(result.score, null)
   assert.match(result.reason, /双轨门/)
   assert.equal(result.limits.maxTwo, 0)

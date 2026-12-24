@@ -39,6 +39,14 @@ More visual walkthroughs: [24s Studio GIF](docs/images/roll.gif) · [70/30 Revis
 
 ---
 
+## Follow a circuit repair, round by round
+
+[Replay the example](https://yuxuan6426.github.io/q-its-studio/#repair) · [Open the studio](https://qits.yuxuan.wiki/#play) · [Inspect the two circuits and counts](docs/examples/repair.json)
+
+Ask for `010` and `101` with a 60/40 split and a +90° relative phase. The first draft produced four equally likely outcomes. After receiving the mismatch, the model returned a corrected target. Q-ITS synthesized five gates locally and verified the state and compiled circuit. An independent Tianyan full-state simulation returned **1,243 and 805** counts in 2,048 shots. Phase is checked before measurement. Z-basis counts alone cannot establish it.
+
+Open **改稿记录** to compare gates, readout axes and probabilities. Shared public and personal-key sessions require opt-in for a second model call. A failed draft can fall back to local synthesis. Cloud submission always requires a separate action.
+
 ## Real Hardware Archives: Simulator vs. Tianyan-176
 
 Two archived experiments from the Tianyan quantum cloud are bundled directly in this repository (two inputs per study, 512 shots per input, 1,024 shots per backend). Each decision rule was fixed before execution, and every raw count can be inspected online or recomputed offline without consuming cloud quota.

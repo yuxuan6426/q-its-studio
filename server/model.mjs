@@ -2,6 +2,11 @@ import { acceptQuestion, prompt } from '../src/domain/coach.ts'
 import { guidance } from '../src/domain/lesson.ts'
 
 // Endpoint and model come only from the local host. The guided lesson sends fixed prompts.
+// Fixed provider profile. Other compatible endpoints retain their original payload.
+export function modelOptions(model, json = false) {
+  if (!/^deepseek-v4[.]1-flash(?:-\d+)?$/i.test(model)) return {}
+  return { thinking: { type: 'disabled' }, ...(json ? { response_format: { type: 'json_object' } } : {}) }
+}
 export function configuration(env = process.env) {
   const { QITS_MODEL_URL: base, QITS_MODEL_KEY: key, QITS_MODEL_NAME: model } = env
   if (!base || !key || !model) return null
@@ -46,6 +51,7 @@ export async function followup(
       headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + config.key },
       body: JSON.stringify({
         model: config.model,
+        ...modelOptions(config.model),
         messages: [{ role: 'user', content: prompt(reason) }],
         max_tokens: 180,
         temperature: 0.2,

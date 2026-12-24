@@ -1,5 +1,5 @@
 import { facts, fallback } from '../src/lab/guide.ts'
-import { boundedBody } from './model.mjs'
+import { boundedBody, modelOptions } from './model.mjs'
 import { decode, instructor } from '../src/ai/teaching.ts'
 export { decode } from '../src/ai/teaching.ts'
 export async function askGuide(q, { config, transport = fetch, timeout = 22000, signal } = {}) {
@@ -15,6 +15,7 @@ export async function askGuide(q, { config, transport = fetch, timeout = 22000, 
       headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + config.key },
       body: JSON.stringify({
         model: config.model,
+        ...modelOptions(config.model, true),
         temperature: 0.25,
         max_tokens: 1360,
         stream: false,

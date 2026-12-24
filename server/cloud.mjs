@@ -5,9 +5,9 @@ import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
 import { compile } from '../src/lab/engine.ts'
-import { measured, nativeCode } from '../src/composer/compiler.ts'
+import { measured, nativeCode, permute } from '../src/composer/compiler.ts'
 import { validBins } from '../src/composer/wave.ts'
-import { verifiedRun } from '../src/composer/records.ts'
+import { verifiedRun, expectedBins } from '../src/composer/records.ts'
 const dimension = (spec) => spec.score?.n ?? 2
 import { validSpec, isId, messages } from '../src/lab/runs.ts'
 import { submittedCode } from '../src/lab/simulators.ts'
@@ -114,6 +114,15 @@ export function childRunner(opts, spec, file, onUpdate, finish) {
     ? { format: 'score-v1', pair: measured(spec.path), qcis: nativeCode(spec.program, spec.path) }
     : { pair: spec.pair, qcis: compile(spec.d, spec.pair) }
   circuit.qcis = submittedCode(spec.backend, circuit.qcis)
+  // Compare ideal readout before noise, in physical measurement order.
+  if (spec.score && spec.backend !== 'tianyan176') {
+    const expected = expectedBins(spec.score)
+    const bins = Array(expected.length)
+    expected.forEach((p, i) => {
+      bins[permute(i, spec.program.layout)] = p
+    })
+    circuit.ideal = bins
+  }
   cp.stdin.end(
     JSON.stringify({ backend: spec.backend, shots: spec.shots, noise: spec.noise, ...circuit }) + '\n',
   )

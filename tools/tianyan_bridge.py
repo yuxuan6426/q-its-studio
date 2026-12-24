@@ -108,17 +108,38 @@ def channel_model(model, rule, wire_ids, noise):
         )
 
 
+def check_ideal(text, pair, ideal):
+    """Use the installed Cqlib simulator on the exact serialized pre-measurement gates."""
+    from cqlib import Statevector
+    from cqlib.ir import qcis
+    ensure(type(ideal) is list and len(ideal) == 1 << len(pair))
+    ensure(pair == list(range(len(pair))))
+    ensure(all(type(x) in (int, float) and math.isfinite(x) and 0 <= x <= 1 + 1e-9 for x in ideal))
+    gates = chr(10).join(text.splitlines()[:-len(pair)])
+    state = Statevector(len(pair))
+    state.apply_circuit(qcis.loads(gates))
+    actual = state.probabilities()
+    ensure(len(actual) == len(ideal))
+    ensure(sum(abs(a - b) for a, b in zip(actual, ideal)) < 1e-6)
+
+
 def main():
     phase = "input"
     try:
         payload = json.loads(sys.stdin.readline(30001))
+        ideal = payload.pop("ideal", None)
         bank, pair, shots, text, noise = validate(payload)
+        if ideal is not None:
+            ensure(payload.get("format") == "score-v1" and bank != "tianyan176")
         receipt = Path(sys.argv[1])
         ensure(receipt.is_absolute() and not receipt.exists())
         phase = "sdk"
         from cqlib_tianyan import TianyanPlatform, TianyanNoiseModel, ReadoutNoise
         from cqlib.ir import qcis
         qcis.loads(text)
+        if ideal is not None:
+            phase = "input"
+            check_ideal(text, pair, ideal)
         phase = "login"
         client = TianyanPlatform.login(os.environ["QITS_CLOUD_KEY"],
                                       save_credentials=False, auto_refresh=False)

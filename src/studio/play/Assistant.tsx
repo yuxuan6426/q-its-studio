@@ -1,3 +1,4 @@
+import { ReviewTrail, LiveReview } from './ReviewTrail.tsx'
 import { ModelChip, ModelSettings } from '../ModelSettings.tsx'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -475,8 +476,10 @@ export function Assistant({
   const [mobile, toggle] = useState(false)
   const [text, write] = useState(''),
     [modal, open] = useState<'settings' | 'clear' | 'model' | Turn>()
+  const [retry, setRetry] = useState(false)
   const [follow, focus] = useState<Turn>()
   useEffect(() => {
+    setRetry(false)
     focus(undefined)
   }, [r.modelChoice.revision])
   const [helpTune, hint] = useState('')
@@ -571,7 +574,7 @@ export function Assistant({
     reveal.current = small()
     if (reveal.current && matchMedia('(pointer:coarse)').matches) field.current?.blur()
     if (!example) write('')
-    void r.ask(prompt, 'draft', follow)
+    void r.ask(prompt, 'draft', follow, retry)
     focus(undefined)
   }
   const tune = () => {
@@ -629,7 +632,7 @@ export function Assistant({
         }
       }
     }
-  }, [r.turns, r.busy])
+  }, [r.turns, r.busy, r.progress])
   const changed = () => open(undefined)
   return (
     <aside className={'s-card copilot' + (mobile ? ' open-chat' : '')}>
@@ -796,6 +799,7 @@ export function Assistant({
                   ans.score && <Tag kind="gray">草稿待采用</Tag>
                 )}
               </div>
+              <ReviewTrail turn={v} />
               {v.run && ans.score && (
                 <section className="turn-result">
                   <div className="s-between wrap">
@@ -961,6 +965,7 @@ export function Assistant({
             </article>
           )
         })}
+        {r.busy && <LiveReview rounds={r.progress} />}
         {r.busy && (
           <div className="s-between thinking">
             <span>
@@ -989,6 +994,17 @@ export function Assistant({
           <div role="alert">
             <Help alert>{helpTune}</Help>
           </div>
+        )}
+        {connected && (r.modelChoice.mode === 'personal' || r.siteCaps.public) && (
+          <label className="repair-choice">
+            <input
+              type="checkbox"
+              checked={retry}
+              disabled={r.busy}
+              onChange={(e) => setRetry(e.target.checked)}
+            />
+            校验失败时，允许再用一次模型额度修正
+          </label>
         )}
         <form
           className="copilot-input"
@@ -1026,7 +1042,7 @@ export function Assistant({
           </summary>
           <small>
             {connected
-              ? '点击调优或发送需求时，只向大模型开放平台传输本次谱面、理想预测、约束、本轮及最多三条相关需求。不要输入个人信息。'
+              ? '向大模型开放平台发送谱面、预测、约束、需求和最多三条相关对话。自动修正会附上候选门序和复算偏差。本机共享模式最多请求三次。请勿输入个人信息。'
               : '当前使用本地规则，可处理预设目标和等价优化。'}{' '}
             对话只留在本页，建议可能有误。一键调优会直接本地试跑。对话生成的草稿经你采用后再试跑。提交天衍需另行选择，助教不会扣用真机机时。
           </small>

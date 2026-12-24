@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import type { Round } from './review.ts'
 import type { Ask } from '../composer/copilot.ts'
 import { validIdea } from '../composer/copilot.ts'
 import type { Message, Query } from '../lab/guide.ts'
@@ -83,10 +84,20 @@ export function personalRequest(task: DirectTask, signal: AbortSignal): Promise<
   })
 }
 
-async function shared(endpoint: string, data: unknown, signal: AbortSignal) {
+async function shared(
+  endpoint: string,
+  data: unknown,
+  signal: AbortSignal,
+  retry = false,
+  report?: (r: Round) => void,
+) {
   const response = await fetch('/api/' + endpoint, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      ...(report ? { Accept: 'application/x-ndjson' } : {}),
+      ...(retry ? { 'X-Qits-Repair': '1' } : {}),
+    },
     body: JSON.stringify(data),
     credentials: 'same-origin',
     cache: 'no-store',
@@ -94,6 +105,30 @@ async function shared(endpoint: string, data: unknown, signal: AbortSignal) {
     signal,
   })
   if (!response.ok) throw Error()
+  if (report && response.headers.get('content-type')?.startsWith('application/x-ndjson')) {
+    const { validRound } = await import('./review.ts')
+    const reader = response.body!.pipeThrough(new TextDecoderStream()).getReader()
+    let count = 0,
+      size = 0,
+      buf = ''
+    try {
+      for (;;) {
+        const { value, done } = await reader.read()
+        signal.throwIfAborted()
+        if (done || (size += value.length) > 65536) throw Error()
+        const rows = (buf + value).split('\n')
+        buf = rows.pop()!
+        for (const line of rows) {
+          const event = JSON.parse(line)
+          if (event.result) return event.result
+          if (++count > 3 || !validRound(event.round)) throw Error()
+          report(event.round)
+        }
+      }
+    } finally {
+      void reader.cancel().catch(() => {})
+    }
+  }
   const result = await response.json()
   signal.throwIfAborted()
   return result
@@ -117,28 +152,36 @@ async function personal(
   if (error) throw new PersonalError(error)
   return answer
 }
-export async function suggest(q: Ask, stop: AbortSignal) {
+export async function suggest(q: Ask, stop: AbortSignal, retry = false, report?: (r: Round) => void) {
   const signal = scope(stop),
     access = provider
+  const { review, labels } = await import('./review.ts')
+  type Step = keyof typeof labels
+  const trace: Step[] = []
   if (!access) {
-    const { idea } = await shared('arrange', q, signal)
-    return validIdea(idea) ? idea : undefined
+    const { idea, trace: steps } = await shared(
+      'arrange',
+      q,
+      signal,
+      retry,
+      q.mode === 'draft' ? report : undefined,
+    )
+    if (Array.isArray(steps))
+      for (const step of steps.slice(0, 4)) {
+        if (typeof step === 'string' && Object.hasOwn(labels, step)) trace.push(step as Step)
+      }
+    return { idea: validIdea(idea) ? idea : undefined, trace }
   }
-  const { questionFor, acceptIdea, instruction } = await import('./arrangement.ts')
-  const input = questionFor(q)
-  const answer = await personal(
-    access,
-    {
-      temperature: 0.18,
-      max_tokens: 1900,
-      messages: [
-        { role: 'system', content: instruction },
-        { role: 'user', content: JSON.stringify({ ...input, validation: '' }) },
-      ],
-    },
+  const idea = await review(
+    q,
+    (params) => personal(access, params, signal),
     signal,
+    retry && q.mode === 'draft' ? 2 : 1,
+    trace,
+    undefined,
+    report,
   )
-  return acceptIdea(q, input, answer) ?? undefined
+  return { idea: idea ?? undefined, trace }
 }
 export async function explain(q: Query, stop: AbortSignal): Promise<Message | null> {
   const signal = scope(stop),

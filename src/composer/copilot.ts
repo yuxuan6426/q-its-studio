@@ -66,8 +66,29 @@ export type Suggestion = {
   reason: string
   limits: Limits
 }
+// Mask only the fractional part of a well-formed gate operand for the privacy scan.
+// Keep the source for parsing. Never relax checks for prose, comments or identifiers.
+export function privateSheet(s: string) {
+  if (!privateText(s)) return false
+  if (s.includes('#') || s.includes('//')) return true
+  const masked = s.replace(
+    /(^|[;\n])([ \t]*(?:@\d{1,2}[ \t]+)?(?:(?:RX|RY|RZ)[ \t]+Q[0-5]|CP[ \t]+Q[0-5][ \t]+Q[0-5])[ \t]+)([+-]?\d{1,3}\.\d{10,17})(?=(?:°|deg)?[ \t]*\r?(?:$|[;\n]))/gi,
+    (whole, sep, gate, number) => (Math.abs(Number(number)) <= 720 ? sep + gate + '0' : whole),
+  )
+  if (privateText(masked)) return true
+  try {
+    readText(s)
+    return false
+  } catch {
+    return true
+  }
+}
 export const requestOK = (s: unknown): s is string =>
-  typeof s === 'string' && s.length > 0 && !!s.trim() && s.length <= 480 && !privateText(s)
+  typeof s === 'string' &&
+  s.length > 0 &&
+  !!s.trim() &&
+  s.length <= 480 &&
+  !(isCodeRequest(s) ? privateSheet(s) : privateText(s))
 export function draftReference(answer: Suggestion): Reference | undefined {
   const { target, limits, allowed, score } = answer
   if (!score) return
@@ -191,7 +212,7 @@ export function validIdea(a: unknown): a is Idea {
   }
   if (a.type === 'target') return validTarget(a.target) && a.sheet === ''
   if (a.type === 'circuit')
-    return a.target === null && /^\s*WIRES\s+[1-6](?:\s|;|$)/i.test(a.sheet) && !privateText(a.sheet)
+    return a.target === null && /^\s*WIRES\s+[1-6](?:\s|;|$)/i.test(a.sheet) && !privateSheet(a.sheet)
   return (a.type === 'answer' || a.type === 'keep') && a.sheet === '' && a.target === null
 }
 function informational(s: string) {

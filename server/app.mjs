@@ -1,5 +1,7 @@
 import { isSketch } from '../src/composer/distribution.ts'
 import { arrange } from './copilot.mjs'
+import { isCodeRequest } from '../src/composer/requests.ts'
+import { tableInput } from '../src/composer/branches.ts'
 import { validAsk } from '../src/composer/copilot.ts'
 import { compiler, isCompileRequest } from './compiler.mjs'
 import { broker } from './cloud.mjs'
@@ -217,7 +219,8 @@ export function buildServer({
         )
           return respond(400, { error: 'reason' })
         const offline = () => (composer ? { idea: null } : guide ? fallback(data) : local(data.reason))
-        if (!config) return respond(200, offline())
+        if (!config || (composer && (isCodeRequest(data.request) || tableInput(data.request))))
+          return respond(200, offline())
         if (Date.now() >= until) {
           until = Date.now() + 60000
           count = 0
@@ -226,26 +229,55 @@ export function buildServer({
           return respond(200, offline())
         count++
         active++
+        const trace = []
+        const stream = composer && data.mode === 'draft' && req.headers.accept === 'application/x-ndjson'
+        const report = stream
+          ? (round) => {
+              if (!res.destroyed && !res.writableEnded) res.write(JSON.stringify({ round }) + '\n')
+            }
+          : undefined
+        if (stream)
+          res.writeHead(200, {
+            ...headers,
+            'Content-Type': 'application/x-ndjson; charset=utf-8',
+            'Cache-Control': 'no-store, no-transform',
+            'X-Accel-Buffering': 'no',
+          })
         const abort = new AbortController()
         res.on('close', () => {
           if (!res.writableEnded) abort.abort()
         })
         try {
-          respond(
-            200,
-            composer
-              ? {
-                  idea: await arrange(data, {
-                    attempts: guest ? 1 : 2,
-                    config: guideConfig,
-                    transport,
-                    signal: abort.signal,
-                  }),
-                }
-              : guide
-                ? await askGuide(data, { config: guideConfig, transport, signal: abort.signal })
-                : await followup(data.reason, { config, transport, timeout, signal: abort.signal }),
-          )
+          const result = composer
+            ? {
+                idea: await arrange(data, {
+                  attempts: guest
+                    ? req.headers['x-qits-repair'] === '1' && data.mode === 'draft'
+                      ? 2
+                      : 1
+                    : data.mode === 'draft'
+                      ? 3
+                      : 2,
+                  trace,
+                  report,
+                  reserve: () => {
+                    if (!guest) return true
+                    if (count >= maxRequests || !guest.model()) return false
+                    count++
+                    return true
+                  },
+                  config: guideConfig,
+                  transport,
+                  signal: abort.signal,
+                }),
+                ...(trace.length === 1 && trace[0] === 'passed' ? {} : { trace }),
+              }
+            : guide
+              ? await askGuide(data, { config: guideConfig, transport, signal: abort.signal })
+              : await followup(data.reason, { config, transport, timeout, signal: abort.signal })
+          if (stream) {
+            if (!res.destroyed) res.end(JSON.stringify({ result }) + '\n')
+          } else respond(200, result)
         } finally {
           active--
         }

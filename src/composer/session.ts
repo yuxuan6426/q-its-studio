@@ -1,3 +1,4 @@
+import type { Round } from '../ai/review.ts'
 import { PersonalError, suggest } from '../ai/session.ts'
 import { pollDelay } from '../lab/simulators.ts'
 import { readTimer } from '../lab/poll.ts'
@@ -73,6 +74,7 @@ type Turn = {
   auto: boolean
   proposals?: Verified[]
   notice?: string
+  rounds?: Round[]
 }
 const clean = (): Roll => ({
   objective: null,
@@ -196,6 +198,7 @@ export function useRoll(s: StudioState) {
     [future, setFuture] = useState<Snapshot[]>([])
   const freeHistory = useRef<{ past: Snapshot[]; future: Snapshot[] }>({ past: [], future: [] })
   const [turns, setTurns] = useState<Turn[]>([]),
+    [progress, setProgress] = useState<Round[]>([]),
     [busy, setBusy] = useState(false)
   const [limits, limit] = useState<Limits>(standard)
   const [compilation, programs] = useState<{ key: string; list: Verified[] }>()
@@ -443,7 +446,7 @@ export function useRoll(s: StudioState) {
     if (run) s.notify('已采用新稿，并按本地理想分布试跑 ' + run.shots + ' 次。')
     return true
   }
-  async function ask(request: string, mode: Ask['mode'], base?: Turn) {
+  async function ask(request: string, mode: Ask['mode'], base?: Turn, retry = false) {
     const follows =
       !!readoutChanges(request) ||
       /(?:[XYZ]\s*基|改测|[XYZ]\s*读出|Q\d+\s*[=:：]\s*[XYZ]|等权|等概率|重排|顺序|排序|排列|同相|第[一二两三四五六七八九十零\d]+(?:个|项|支)|权重|保持比例|按原比例|测[XYZ]|读出|前者|后者|再加|继续|保持之前|其他要求|其余条件|改[为成到回]|调整到|相位|比例|^\s*\d+\s*[:：比])/i.test(
@@ -489,11 +492,23 @@ export function useRoll(s: StudioState) {
     active.current = ctrl
     warn('')
     setBusy(true)
+    const rounds: Round[] = []
+    setProgress([])
     let serviceNotice = ''
     const server = async () => {
       if (!s.caps.model || !navigator.onLine || isCodeRequest(request) || tableInput(request)) return
       try {
-        return await suggest(q, AbortSignal.any([ctrl.signal, AbortSignal.timeout(27000)]))
+        return await suggest(
+          q,
+          AbortSignal.any([ctrl.signal, AbortSignal.timeout(27000)]),
+          retry,
+          (round) => {
+            if (active.current === ctrl && !ctrl.signal.aborted) {
+              rounds.push(round)
+              setProgress([...rounds])
+            }
+          },
+        )
       } catch (error) {
         if (error instanceof PersonalError) serviceNotice = error.message
       } finally {
@@ -540,7 +555,8 @@ export function useRoll(s: StudioState) {
         const first: Turn = { id: turnId, question: request, answer: result, before, run, auto, history }
         setTurns((a) => [...a.slice(-15), first])
       }
-      const idea = await message
+      const response = await message
+      const idea = response?.idea
       if (ctrl.signal.aborted) return
       if (idea) {
         const remote = plan(q, idea)
@@ -560,6 +576,19 @@ export function useRoll(s: StudioState) {
         notice = serviceNotice
           ? serviceNotice + ' 本轮使用本地规则。'
           : '本轮未取得可复核的大模型建议，使用本地规则。'
+      if (rounds.length && response?.trace.includes('budget'))
+        notice = '追加额度不足，已停止修正。' + notice
+      if (
+        !rounds.length &&
+        response?.trace.length &&
+        (response.trace.length > 1 || response.trace[0] !== 'passed')
+      ) {
+        const { labels } = await import('../ai/review.ts')
+        const details = response.trace.map((step) => labels[step]).join(' → ')
+        notice = response.trace.includes('local')
+          ? details + '。已保留本地草稿。'
+          : [details, notice].filter(Boolean).join('。')
+      }
       if (result.branches) {
         const other = await (prepared ?? compareShape(result.branches.shape))
         if (ctrl.signal.aborted) return
@@ -586,6 +615,7 @@ export function useRoll(s: StudioState) {
           auto,
           proposals,
           notice,
+          rounds,
           history,
         }
         setTurns((a) => (auto ? a.map((t) => (t.id === turnId ? turn : t)) : [...a.slice(-15), turn]))
@@ -742,6 +772,7 @@ export function useRoll(s: StudioState) {
     limits,
     limit,
     turns,
+    progress,
     siteCaps: s.siteCaps,
     modelChoice: s.modelChoice,
     refresh: s.refresh,
