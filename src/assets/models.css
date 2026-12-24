@@ -1,0 +1,121 @@
+.studio .copilot-mode-pill {
+  cursor: pointer;
+  border: 1px solid transparent;
+  min-height: 26px;
+  padding: 3px 6px;
+  gap: 4px;
+  line-height: 1.3;
+}
+.studio .copilot-mode-pill:hover {
+  border-color: #93b4ec;
+}
+.model-options {
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.studio .model-options small {
+  font-size: 12.5px;
+  color: #485970;
+  line-height: 1.6;
+}
+.model-options .model-switch {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 4px;
+  background: #eff2f7;
+  border-radius: 9px;
+}
+.model-switch button {
+  color: #485970;
+  font-size: 13px;
+  border-radius: 6px;
+  font-weight: 550;
+  min-height: 36px;
+}
+.model-switch button[aria-pressed='true'] {
+  color: #194ac1;
+  background: #fff;
+  box-shadow: 0 1px 4px #091b4614;
+}
+.studio .model-fields {
+  gap: 10px;
+}
+.model-fields label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  color: #182338;
+  font-weight: 600;
+}
+.studio .model-fields input {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #c9d2e0;
+  border-radius: 7px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  color: #16223a;
+  background: #fff;
+  min-width: 0;
+}
+.studio .model-fields input:focus-visible {
+  border-color: #1d4ed8;
+  outline: 2px solid #dbeafe;
+}
+.studio .model-options .model-alert {
+  color: #933409;
+}
+.model-note {
+  display: grid;
+  gap: 4px;
+  border-top: 1px solid #e0e5ed;
+  padding-top: 12px;
+}
+.model-list {
+  max-height: 162px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #dbe2ee;
+  border-radius: 7px;
+  padding: 3px;
+}
+.model-list button {
+  display: flex;
+  text-align: left;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 9px;
+  gap: 10px;
+  border-radius: 5px;
+  width: 100%;
+  min-height: 34px;
+  font-size: 13px;
+}
+.model-list button span {
+  overflow-wrap: anywhere;
+}
+.model-list button svg {
+  flex: none;
+}
+.model-list button:hover,
+.model-list button[aria-pressed='true'] {
+  background: #eff5ff;
+  color: #1642af;
+}
+.model-list small {
+  display: block;
+  padding: 7px 9px;
+}
+@media (max-width: 540px) {
+  .studio .model-fields input {
+    font-size: 16px;
+  }
+  .model-list button,
+  .model-switch button,
+  .studio .model-options .s-button,
+  .studio .model-options .s-primary {
+    min-height: 40px;
+  }
+}

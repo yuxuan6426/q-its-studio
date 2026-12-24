@@ -1,0 +1,641 @@
+{
+  "backend": "tianyan176",
+  "pair": [
+    20,
+    26
+  ],
+  "calibration": "disabled",
+  "shots": 512,
+  "series": [
+    {
+      "index": 0,
+      "submitted": "2026-12-23T23:45:58+08:00",
+      "method": "sdk",
+      "received": "2026-12-23T23:46:21+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            503,
+            2,
+            7,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            1,
+            47,
+            20,
+            444
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            502,
+            3,
+            7,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            39,
+            464,
+            2,
+            7
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            24,
+            64,
+            208,
+            216
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            178,
+            51,
+            278,
+            5
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            53,
+            192,
+            21,
+            246
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            198,
+            35,
+            175,
+            104
+          ]
+        }
+      ],
+      "started": "2026-12-23T23:46:09.938+08:00",
+      "finished": "2026-12-23T23:46:12.262+08:00"
+    },
+    {
+      "index": 1,
+      "submitted": "2026-12-24T01:06:01+08:00",
+      "method": "console",
+      "received": "2026-12-24T03:32:04.107+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            505,
+            3,
+            4,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            2,
+            31,
+            24,
+            455
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            506,
+            2,
+            4,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            33,
+            474,
+            0,
+            5
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            17,
+            62,
+            234,
+            199
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            191,
+            48,
+            266,
+            7
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            72,
+            182,
+            18,
+            240
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            225,
+            32,
+            169,
+            86
+          ]
+        }
+      ],
+      "started": "2026-12-24T03:18:25.801+08:00",
+      "finished": "2026-12-24T03:18:27.991+08:00"
+    },
+    {
+      "index": 2,
+      "submitted": "2026-12-24T02:25:57+08:00",
+      "method": "sdk",
+      "received": "2026-12-24T03:19:08+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            501,
+            4,
+            7,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            1,
+            31,
+            15,
+            465
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            500,
+            3,
+            9,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            29,
+            478,
+            1,
+            4
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            16,
+            77,
+            207,
+            212
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            188,
+            56,
+            256,
+            12
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            70,
+            173,
+            28,
+            241
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            208,
+            25,
+            182,
+            97
+          ]
+        }
+      ],
+      "started": "2026-12-24T03:18:53.646+08:00",
+      "finished": "2026-12-24T03:18:55.843+08:00"
+    },
+    {
+      "index": 3,
+      "submitted": "2026-12-24T03:45:58+08:00",
+      "method": "sdk",
+      "received": "2026-12-24T03:46:25+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            504,
+            2,
+            6,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            2,
+            31,
+            14,
+            465
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            506,
+            4,
+            2,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            29,
+            476,
+            0,
+            7
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            21,
+            58,
+            189,
+            244
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            184,
+            72,
+            250,
+            6
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            74,
+            189,
+            14,
+            235
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            243,
+            22,
+            151,
+            96
+          ]
+        }
+      ],
+      "started": "2026-12-24T03:46:09.494+08:00",
+      "finished": "2026-12-24T03:46:12.094+08:00"
+    },
+    {
+      "index": 4,
+      "submitted": "2026-12-24T05:05:57+08:00",
+      "method": "sdk",
+      "received": "2026-12-24T05:06:23+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            502,
+            4,
+            6,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            0,
+            32,
+            24,
+            456
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            507,
+            1,
+            4,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            28,
+            471,
+            1,
+            12
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            11,
+            63,
+            203,
+            235
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            148,
+            55,
+            291,
+            18
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            55,
+            196,
+            18,
+            243
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            214,
+            28,
+            182,
+            88
+          ]
+        }
+      ],
+      "started": "2026-12-24T05:06:10.830+08:00",
+      "finished": "2026-12-24T05:06:13.026+08:00"
+    },
+    {
+      "index": 5,
+      "submitted": "2026-12-24T06:26:39+08:00",
+      "method": "sdk",
+      "received": "2026-12-24T06:26:53+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            507,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            5,
+            100,
+            26,
+            381
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            506,
+            1,
+            5,
+            0
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            32,
+            476,
+            0,
+            4
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            49,
+            93,
+            179,
+            191
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            241,
+            53,
+            206,
+            12
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            75,
+            211,
+            13,
+            213
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            236,
+            60,
+            128,
+            88
+          ]
+        }
+      ],
+      "started": "2026-12-24T06:26:46.643+08:00",
+      "finished": "2026-12-24T06:26:49.276+08:00"
+    },
+    {
+      "index": 6,
+      "submitted": "2026-12-24T07:45:54+08:00",
+      "method": "sdk",
+      "received": "2026-12-24T07:46:21+08:00",
+      "entries": [
+        {
+          "key": "ctrl00.ZZ",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            508,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "key": "ctrl11.ZZ",
+          "qcis": "Y2P Q20\nY2P Q20\nY2P Q26\nY2P Q26\nM Q20\nM Q26",
+          "counts": [
+            3,
+            37,
+            19,
+            453
+          ]
+        },
+        {
+          "key": "ramsey.0",
+          "qcis": "Y2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            502,
+            2,
+            7,
+            1
+          ]
+        },
+        {
+          "key": "ramsey.180",
+          "qcis": "Y2P Q20\nRZ Q20 3.14159265359\nY2M Q20\nY2P Q26\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            38,
+            470,
+            0,
+            4
+          ]
+        },
+        {
+          "key": "bell.0.ZZ",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nM Q20\nM Q26",
+          "counts": [
+            21,
+            70,
+            186,
+            235
+          ]
+        },
+        {
+          "key": "bell.0.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 3.14159265359\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            156,
+            59,
+            286,
+            11
+          ]
+        },
+        {
+          "key": "bell.180.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            55,
+            188,
+            14,
+            255
+          ]
+        },
+        {
+          "key": "bell.90.XX",
+          "qcis": "Y2P Q20\nY2P Q26\nCZ Q20 Q26\nY2M Q26\nRZ Q20 -1.570796326795\nY2M Q20\nY2M Q26\nM Q20\nM Q26",
+          "counts": [
+            220,
+            39,
+            160,
+            93
+          ]
+        }
+      ],
+      "started": "2026-12-24T07:46:03.969+08:00",
+      "finished": "2026-12-24T07:46:08.076+08:00"
+    }
+  ]
+}

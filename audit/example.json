@@ -1,0 +1,549 @@
+{
+  "format": "qits.report.v1",
+  "dataset": "qits.zz.20261223.1",
+  "sha256": "20c2314439b63c4d7bde07f9e1ec495a4db0425993f0b717d603b7f0526b4da3",
+  "lesson": "相同的读数，同一个量子态？",
+  "route": "完整探究",
+  "finished": true,
+  "through": "实验报告",
+  "attempt": {
+    "mode": "full",
+    "entries": [
+      {
+        "step": "observe",
+        "data": {
+          "claim": "same"
+        }
+      },
+      {
+        "step": "reason",
+        "data": {
+          "why": "match"
+        }
+      },
+      {
+        "step": "probe",
+        "data": {
+          "next": "fresh"
+        }
+      },
+      {
+        "step": "forecast",
+        "data": {
+          "A": "none",
+          "B": "all",
+          "C": "half"
+        }
+      },
+      {
+        "step": "verify",
+        "data": {
+          "angle": "90",
+          "sawX": "1",
+          "revision": "distinct",
+          "evidence": "phase"
+        }
+      },
+      {
+        "step": "swap",
+        "data": {
+          "cause": "limited",
+          "flipped": "0",
+          "didFlip": "1"
+        }
+      },
+      {
+        "step": "diagnose",
+        "data": {
+          "design": "XX_right",
+          "expect": "one-half"
+        }
+      },
+      {
+        "step": "debrief",
+        "data": {}
+      },
+      {
+        "step": "transfer",
+        "data": {
+          "limit": "no",
+          "example": "anti",
+          "test": "XX",
+          "psi": "all",
+          "mix": "half"
+        }
+      }
+    ],
+    "draft": {}
+  },
+  "reading": [
+    {
+      "step": "observe",
+      "title": "观察读数",
+      "responses": [
+        {
+          "question": "两组制备的量子态相同吗？",
+          "answer": "是，两组一定是同一个量子态"
+        }
+      ],
+      "details": []
+    },
+    {
+      "step": "reason",
+      "title": "记录理由",
+      "responses": [
+        {
+          "question": "你做出判断的主要依据是什么？",
+          "answer": "两组都只出现了 00 和 11"
+        }
+      ],
+      "details": [
+        "本地追问 · 只让两位读数保持相同，有多少种办法能做到？"
+      ]
+    },
+    {
+      "step": "probe",
+      "title": "设计测量",
+      "responses": [
+        {
+          "question": "只够再做一种检查，你会选哪种？",
+          "answer": "重新制备，两位都换到 X 基测量"
+        }
+      ],
+      "details": [
+        "你保留了制备方法，只改变测量方式。这能检验候选在另一组基下的预言。"
+      ]
+    },
+    {
+      "step": "forecast",
+      "title": "写下预测",
+      "responses": [
+        {
+          "question": "制备 A 在 X 基下的同异关系",
+          "answer": "总不同"
+        },
+        {
+          "question": "制备 B 在 X 基下的同异关系",
+          "answer": "总相同"
+        },
+        {
+          "question": "制备 C 在 X 基下的同异关系",
+          "answer": "各占一半"
+        }
+      ],
+      "details": [
+        "X 基理论同值率依次为 A 0%、B 100%、C 50%。"
+      ]
+    },
+    {
+      "step": "verify",
+      "title": "换基验证",
+      "responses": [
+        {
+          "question": "现在，你会怎样判断？",
+          "answer": "只看 Z 基无法判断，换到 X 基可区分这三个理想候选"
+        },
+        {
+          "question": "最能支持你结论的理由是？",
+          "answer": "相对相位会影响换基后的干涉，经典混合只对概率取平均"
+        }
+      ],
+      "details": [
+        "已查看 X 基，提交时角度为 90°。你修订了最初的判断。改变测量基后，原来相同的预言分开了。"
+      ]
+    },
+    {
+      "step": "swap",
+      "title": "真机排查",
+      "responses": [
+        {
+          "question": "这份真机记录支持哪项结论？",
+          "answer": "结果偏离目标，单靠位序解释不了，还需对照实验"
+        }
+      ],
+      "details": [
+        "已交换位序，交换前后同值率均为 42.19%。你把观测和原因分开了。下一步要让不同解释给出不同的预期。"
+      ]
+    },
+    {
+      "step": "diagnose",
+      "title": "设计对照",
+      "responses": [
+        {
+          "question": "怎样检查，才能区分这两个理想对照？",
+          "answer": "两位都测 X，记录 Q1 读到 0 的比例"
+        },
+        {
+          "question": "这项统计量会怎样变化？",
+          "answer": "甲为 100%，乙为 50%"
+        }
+      ],
+      "details": [
+        "你的两项预期都与计算一致。只要测 Q1 的 X 分量并单独计数，Q7 的基就不影响这里的区分。"
+      ]
+    },
+    {
+      "step": "debrief",
+      "title": "核对证据",
+      "responses": [],
+      "details": [
+        "仅看 Z 基无法区分省略 CZ 和重置 Q7 两个假设。两者均未在真机上证实。"
+      ]
+    },
+    {
+      "step": "transfer",
+      "title": "独立挑战",
+      "responses": [
+        {
+          "question": "只凭这一份 Z 基记录，能确认制备了 Ψ⁺ 吗？",
+          "answer": "不能，其他制备也可能产生这种分布"
+        },
+        {
+          "question": "哪种不含纠缠的制备也能给出相同的理想分布？",
+          "answer": "等概率准备 01 或 10"
+        },
+        {
+          "question": "要区分 Ψ⁺ 与对应的经典混合，你会怎样测？",
+          "answer": "重新制备，两位都测 X 基"
+        },
+        {
+          "question": "按你选择的检查，Ψ⁺ 的同值率是多少？",
+          "answer": "总相同"
+        },
+        {
+          "question": "对应的经典混合呢？",
+          "answer": "各占一半"
+        }
+      ],
+      "details": []
+    }
+  ],
+  "assessment": [
+    {
+      "dimension": "判断证据边界",
+      "supported": true,
+      "explanation": "仅看 Z 基的 01 和 10，无法确认 Ψ⁺。只要两个候选的概率相同，增加 Z 基样本也无法区分。"
+    },
+    {
+      "dimension": "构造经典反例",
+      "supported": true,
+      "explanation": "抛一次公平硬币，正面准备 01，反面准备 10。它给出相同的 Z 基分布，全程只需共享一个经典随机数。"
+    },
+    {
+      "dimension": "设计检查并预测",
+      "supported": true,
+      "explanation": "在新副本上两位都测 X，Ψ⁺ 的结果总相同，经典混合有一半相同。测量方法和两项预期需要一起成立。"
+    }
+  ],
+  "observations": {
+    "order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "initial": [
+      [
+        62,
+        0,
+        0,
+        66
+      ],
+      [
+        71,
+        0,
+        0,
+        57
+      ]
+    ],
+    "runs": [
+      {
+        "id": "tianyan_sw-flip",
+        "backend": "tianyan_sw",
+        "kind": "simulation",
+        "program": "flip",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          0,
+          128,
+          0,
+          0
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q0\nY2P Q0\nY2P Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:14+08:00",
+        "end": "2026-12-23T20:20:23+08:00"
+      },
+      {
+        "id": "tianyan_sw-pair",
+        "backend": "tianyan_sw",
+        "kind": "simulation",
+        "program": "pair",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          62,
+          0,
+          0,
+          66
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q0\nY2P Q1\nCZ Q0 Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:23+08:00",
+        "end": "2026-12-23T20:20:27+08:00"
+      },
+      {
+        "id": "tianyan_s-flip",
+        "backend": "tianyan_s",
+        "kind": "simulation",
+        "program": "flip",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          0,
+          128,
+          0,
+          0
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "X Q0\nH Q1\nH Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:27+08:00",
+        "end": "2026-12-23T20:20:36+08:00"
+      },
+      {
+        "id": "tianyan_s-pair",
+        "backend": "tianyan_s",
+        "kind": "simulation",
+        "program": "pair",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          71,
+          0,
+          0,
+          57
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "H Q0\nCX Q0 Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:36+08:00",
+        "end": "2026-12-23T20:20:42+08:00"
+      },
+      {
+        "id": "tianyan_tn-flip",
+        "backend": "tianyan_tn",
+        "kind": "simulation",
+        "program": "flip",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          0,
+          128,
+          0,
+          0
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q0\nY2P Q0\nY2P Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:42+08:00",
+        "end": "2026-12-23T20:20:46+08:00"
+      },
+      {
+        "id": "tianyan_tn-pair",
+        "backend": "tianyan_tn",
+        "kind": "simulation",
+        "program": "pair",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          66,
+          0,
+          0,
+          62
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q0\nY2P Q1\nCZ Q0 Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:20:46+08:00",
+        "end": "2026-12-23T20:20:49+08:00"
+      },
+      {
+        "id": "tianyan_swn-flip",
+        "backend": "tianyan_swn",
+        "kind": "noisy",
+        "program": "flip",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          5,
+          123,
+          0,
+          0
+        ],
+        "mitigation": false,
+        "noise": "2% symmetric readout on Q0 only",
+        "qcis": "Y2P Q0\nY2P Q0\nY2P Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:21:07+08:00",
+        "end": "2026-12-23T20:21:14+08:00"
+      },
+      {
+        "id": "tianyan_swn-pair",
+        "backend": "tianyan_swn",
+        "kind": "noisy",
+        "program": "pair",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          63,
+          0,
+          2,
+          63
+        ],
+        "mitigation": false,
+        "noise": "2% symmetric readout on Q0 only",
+        "qcis": "Y2P Q0\nY2P Q1\nCZ Q0 Q1\nY2M Q1\nM Q0\nM Q1",
+        "start": "2026-12-23T20:21:14+08:00",
+        "end": "2026-12-23T20:21:20+08:00"
+      },
+      {
+        "id": "tianyan176-flip",
+        "backend": "tianyan176",
+        "kind": "hardware",
+        "program": "flip",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          13,
+          114,
+          0,
+          1
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q1\nY2P Q1\nY2P Q7\nY2M Q7\nM Q1\nM Q7",
+        "start": "2026-12-23T20:30:56+08:00",
+        "end": "2026-12-23T20:31:05+08:00"
+      },
+      {
+        "id": "tianyan176-pair",
+        "backend": "tianyan176",
+        "kind": "hardware",
+        "program": "pair",
+        "basis": "ZZ",
+        "shots": 128,
+        "counts": [
+          48,
+          66,
+          8,
+          6
+        ],
+        "mitigation": false,
+        "noise": null,
+        "qcis": "Y2P Q1\nY2P Q7\nCZ Q1 Q7\nY2M Q7\nM Q1\nM Q7",
+        "start": "2026-12-23T20:31:05+08:00",
+        "end": "2026-12-23T20:31:15+08:00"
+      }
+    ],
+    "sourceDate": "2026-12-23"
+  },
+  "theory": {
+    "label": "理想计算，未采样",
+    "angles": [
+      {
+        "degrees": 0,
+        "probabilities": {
+          "A": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "B": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "C": [
+            0.5,
+            0,
+            0,
+            0.5
+          ]
+        }
+      },
+      {
+        "degrees": 90,
+        "probabilities": {
+          "A": [
+            0,
+            0.5,
+            0.5,
+            0
+          ],
+          "B": [
+            0.5,
+            0,
+            0,
+            0.5
+          ],
+          "C": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    ]
+  },
+  "hardware": {
+    "counts": [
+      48,
+      66,
+      8,
+      6
+    ],
+    "same": 54,
+    "rate": 0.421875,
+    "interval": [
+      0.3398211233888366,
+      0.5084815260288991
+    ],
+    "margins": {
+      "left": 14,
+      "right": 72
+    },
+    "tvTarget": 0.578125,
+    "tvOmit": 0.125,
+    "tvReset": 0.125,
+    "flipped": [
+      48,
+      8,
+      66,
+      6
+    ],
+    "control": "tianyan176-flip",
+    "observed": "tianyan176-pair",
+    "mapping": "暂按左 Q7、右 Q1 解读，需独立校验"
+  },
+  "sampling": {
+    "model": "两个独立的二项计数，每组 128 次，00 概率均为 1/2",
+    "gap": 9,
+    "tail": 0.28798928653165673
+  },
+  "challenge": {
+    "type": "构造情境",
+    "counts": [
+      0,
+      64,
+      64,
+      0
+    ]
+  },
+  "limitations": "只描述本次作答。无身份标识，无学习效果推断。理论预测不代表新增实验。"
+}

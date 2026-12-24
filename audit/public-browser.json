@@ -1,0 +1,32 @@
+{
+  "content": "61b38047e12b7d4e132c3ef0fab383212c9f0c077b82289fc9f54f86a751cb5d",
+  "browser": "153.0.8010.12",
+  "checks": [
+    "automatic-recovery-without-post",
+    "shared",
+    "personal/model-selection",
+    "no-browser-storage",
+    "fresh-conversation",
+    "draft-retained",
+    "failed-personal-never-uses-shared",
+    "cleared-on-reload",
+    "four-local-examples",
+    "reduced-motion-drag",
+    "settings-1366",
+    "settings-768",
+    "settings-390",
+    "settings-320",
+    "compiler-retry-without-resubmission",
+    "resource-catalog",
+    "simulators-compatible-320-390-768",
+    "no-silent-clifford-rounding",
+    "workbench-four-simulators-no-charge",
+    "offline-journal-lesson-player",
+    "no-third-party-requests"
+  ],
+  "sharedFixtureCalls": 1,
+  "personalFixtureCalls": 8,
+  "errors": [],
+  "external": 0,
+  "leak": false
+}

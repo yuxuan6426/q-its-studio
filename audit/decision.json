@@ -1,0 +1,103 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5"
+  },
+  "tolerance": 4e-11,
+  "counts": {
+    "relativePhases": 20,
+    "circuits": 32,
+    "operatorColumns": 256,
+    "observedRows": 16,
+    "decisionShots": 10240,
+    "controlShots": 2048,
+    "controlPairs": 6,
+    "missingRows": 16,
+    "nonmonotoneCircuits": 8,
+    "batches": 5,
+    "rejectedArchiveEdits": 15,
+    "bases": 27,
+    "scoredRules": 1536,
+    "classIntervals": 3072,
+    "missingScores": 1024,
+    "theoryRules": 512
+  },
+  "ideal": {
+    "stateFidelity": 0.16,
+    "optimalAccuracy": 0.95825756949558,
+    "optimalBases": [
+      "XXY",
+      "XYX",
+      "YXX",
+      "YYY"
+    ]
+  },
+  "presetHitsAndTotals": {
+    "ZZZ": [
+      [
+        1024,
+        2048
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        512,
+        1024
+      ],
+      null,
+      null
+    ],
+    "YXX": [
+      [
+        1961,
+        2048
+      ],
+      [
+        1074,
+        2048
+      ],
+      [
+        566,
+        1024
+      ],
+      null,
+      null
+    ]
+  },
+  "controlHitsOf512": {
+    "direct001": 112,
+    "linked001": 16,
+    "linked110": 124,
+    "direct110": 350
+  },
+  "maxAbsError": {
+    "QCIS operator": 3.925231146709438e-16,
+    "QCIS preparation": 3.925231146709438e-16,
+    "Wilson limits": 2.220446049250313e-16,
+    "Z distribution": 1.1102230246251565e-16,
+    "Z ties": 0.0,
+    "analytic success": 0.0,
+    "basis TV": 2.220446049250313e-16,
+    "best Pauli success": 1.1102230246251565e-16,
+    "control process overlap": 5.551115123125783e-17,
+    "editor output": 4.335559509131367e-16,
+    "editor preparation": 1.1102230246251565e-16,
+    "ideal TV": 2.220446049250313e-16,
+    "ideal accuracy": 3.3306690738754696e-16,
+    "ideal bins": 1.6653345369377348e-16,
+    "observed accuracy": 0.0,
+    "output probabilities": 6.661338147750939e-16,
+    "parity A": 8.326672684688674e-17,
+    "parity B": 8.326672684688674e-17,
+    "pure-state bound": 1.1102230246251565e-16,
+    "relative phase degrees": 0.0,
+    "rule expectation": 5.551115123125783e-16,
+    "same zero-input control": 0.0,
+    "state fidelity": 5.551115123125783e-17,
+    "top basis": 2.220446049250313e-16
+  }
+}

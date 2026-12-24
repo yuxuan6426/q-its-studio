@@ -1,0 +1,76 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5"
+  },
+  "tolerance": 4e-11,
+  "examples": [
+    {
+      "wires": 3,
+      "slots": 2,
+      "combinations": 16,
+      "solutions": 1
+    },
+    {
+      "wires": 2,
+      "slots": 1,
+      "combinations": 4,
+      "solutions": 1
+    },
+    {
+      "wires": 1,
+      "slots": 1,
+      "combinations": 4,
+      "solutions": 1
+    },
+    {
+      "wires": 3,
+      "slots": 3,
+      "combinations": 64,
+      "solutions": 3
+    },
+    {
+      "wires": 4,
+      "slots": 4,
+      "combinations": 256,
+      "solutions": 1
+    },
+    {
+      "wires": 6,
+      "slots": 4,
+      "combinations": 256,
+      "solutions": 1
+    }
+  ],
+  "extraCards": 7,
+  "counts": {
+    "phaseOnly": 156,
+    "smallWeightMismatch": 2,
+    "matchingButIncomplete": 6,
+    "progressHints": 1566,
+    "basisChecks": 37188,
+    "distinctVectors": 410,
+    "nonZVectors": 152,
+    "positions": 1585,
+    "complete": 700,
+    "solutions": 19,
+    "optionChecks": 23540,
+    "alteredReportsRejected": 76,
+    "invalidInputsRejected": 29
+  },
+  "maxAbsError": {
+    "Z TV": 7.498884325995991e-16,
+    "best basis TV": 1.4432899320127035e-15,
+    "complex state": 4.577566798522237e-16,
+    "fidelity": 7.771561172376096e-16,
+    "observed probabilities": 7.771561172376096e-16,
+    "readout TV": 1.4432899320127035e-15,
+    "relative phases of target": 2.3033281579698516e-16,
+    "rotated objective": 3.3306690738754696e-16,
+    "table TV": 7.498884325995991e-16,
+    "table fidelity": 7.771561172376096e-16,
+    "target probabilities": 4.440892098500626e-16
+  }
+}

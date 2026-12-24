@@ -1,0 +1,13 @@
+node_modules
+dist
+.audit
+audit
+src/content/runs.json
+THIRD_PARTY_NOTICES.md
+src/infra/localSessionStore.ts
+src/infra/tutorSession.ts
+tests/playwright-runtime.mjs
+package-lock.json
+third_party/
+test-results/
+docs/images/

@@ -1,0 +1,1194 @@
+@media (min-width: 1260px) and (min-height: 841px) {
+  .opening .options:not(.compact) .picks {
+    gap: 14px;
+  }
+  .opening .options:not(.compact) .picks label {
+    min-height: 58px;
+  }
+}
+@media (max-width: 1190px) {
+  .shell {
+    width: calc(100% - 60px);
+  }
+  .primary-nav {
+    gap: 22px;
+  }
+  .hero {
+    padding-inline: 32px;
+  }
+  .lab-grid {
+    gap: 18px;
+    grid-template-columns: minmax(0, 1.21fr) minmax(0, 1fr);
+  }
+  .transfer-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+  }
+  .panel,
+  .opening .task {
+    padding: 22px;
+  }
+  .plot-panel {
+    padding-bottom: 16px;
+  }
+  .progress {
+    padding-inline: 17px;
+  }
+  .connector {
+    margin-inline: 17px;
+  }
+  .basis-control {
+    grid-template-columns: 80px 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+  .opening .options:not(.compact) legend {
+    font-size: 1.04rem;
+  }
+  .orbital {
+    width: 67%;
+    right: -4%;
+  }
+}
+@media (max-width: 1030px) {
+  .shell {
+    width: calc(100% - 44px);
+  }
+  .head-tools {
+    gap: 3px;
+  }
+  .header-divider {
+    margin: 0 5px 0 9px;
+  }
+  .primary-nav {
+    gap: 16px;
+  }
+  .top-inner {
+    height: 44px;
+    gap: 12px;
+  }
+  .primary-nav button {
+    font-size: 0.85rem;
+    gap: 6px;
+    padding-inline: 4px;
+  }
+  .panel,
+  .opening .task {
+    padding: 20px;
+  }
+  .lab-grid {
+    gap: 15px;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+  .panel-head h2 {
+    font-size: 1.08rem;
+    gap: 9px;
+  }
+  .progress {
+    padding: 22px 10px;
+  }
+  .stage button {
+    font-size: 0.88rem;
+    gap: 8px;
+  }
+  .connector {
+    margin-inline: 13px;
+  }
+  .stage button span {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+  .orbital {
+    right: -9%;
+    width: 73%;
+  }
+  .hero p {
+    font-size: 0.9rem;
+  }
+  .plot-key {
+    font-size: 0.78rem;
+  }
+  .histogram {
+    min-height: 167px;
+  }
+  .picks label {
+    font-size: 0.91rem;
+    padding-inline: 13px;
+    gap: 10px;
+  }
+  .lab-grid .options legend {
+    font-size: 1rem;
+  }
+  .plot-footer,
+  .text-link {
+    font-size: 0.81rem;
+  }
+  .manual-layout {
+    grid-template-columns: 194px minmax(0, 1fr);
+    gap: 18px;
+  }
+  .archive-row {
+    gap: 11px;
+  }
+  .archive-row .archive-icon {
+    display: none;
+  }
+  .bit-grid {
+    gap: 6px;
+  }
+  .basis-control {
+    grid-template-columns: 62px 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+  .quick-axes button {
+    font-size: 0.76rem;
+    padding-inline: 5px;
+  }
+  .data-table th,
+  .data-table td {
+    font-size: 0.8rem;
+    padding: 9px 6px;
+  }
+  .data-table th:first-child {
+    padding-left: 6px;
+  }
+}
+@media (min-width: 861px) and (max-height: 840px) {
+  main {
+    padding-top: 14px;
+  }
+  .top-inner {
+    height: 44px;
+  }
+  .hero {
+    padding-block: 16px;
+  }
+  .hero h1 {
+    font-size: 1.48rem;
+    margin: 4px 0;
+  }
+  .hero p {
+    font-size: 0.9rem;
+  }
+  .hero .routes {
+    margin-top: 15px;
+  }
+  .hero.slim {
+    padding-block: 14px;
+  }
+  .slim h1 {
+    font-size: 1.5rem;
+  }
+  .orbital {
+    width: 60%;
+    right: 1%;
+  }
+  .progress {
+    padding-block: 19px;
+  }
+  .panel,
+  .opening .task {
+    padding-block: 19px;
+  }
+  .plot-panel {
+    padding-bottom: 13px;
+  }
+  .source-row {
+    margin-top: 10px;
+  }
+  .plot-area {
+    margin-block: 13px 15px;
+  }
+  .plot-area.table-only {
+    min-height: 226px;
+  }
+  .plot-footer {
+    padding-top: 11px;
+  }
+  .histogram {
+    min-height: 151px;
+    margin-block: 22px 27px;
+  }
+  .opening .task .panel-head {
+    margin-bottom: 15px;
+  }
+  .opening .options:not(.compact) legend {
+    margin-bottom: 15px;
+  }
+  .opening .picks label {
+    min-height: 49px;
+    padding-block: 10px;
+  }
+  .opening .forward {
+    padding-top: 19px;
+  }
+  .opening .wide-btn {
+    min-height: 43px;
+  }
+  .below {
+    margin-top: 10px;
+  }
+}
+@media (min-width: 861px) and (max-height: 740px) {
+  .top-inner {
+    height: 44px;
+  }
+  main {
+    padding-top: 12px;
+  }
+  .hero {
+    padding-block: 12px;
+  }
+  .hero h1 {
+    font-size: 1.38rem;
+    margin: 3px 0 2px;
+  }
+  .hero p {
+    font-size: 0.87rem;
+  }
+  .hero .routes {
+    margin-top: 12px;
+  }
+  .routes button {
+    min-height: 29px;
+  }
+  .progress {
+    padding-block: 16px;
+  }
+  .histogram {
+    min-height: 136px;
+  }
+  .opening .task .panel-head {
+    margin-bottom: 12px;
+  }
+  .opening .options:not(.compact) legend {
+    margin-bottom: 12px;
+  }
+  .opening .picks label {
+    min-height: 46px;
+    padding-block: 9px;
+  }
+  .opening .forward {
+    padding-top: 15px;
+  }
+  .plot-area {
+    margin-bottom: 10px;
+  }
+  .plot-area.table-only {
+    min-height: 205px;
+  }
+  .bar b {
+    font-size: 0.86rem;
+    bottom: calc(100% + 4px);
+  }
+}
+@media (max-width: 860px) {
+  main {
+    padding-top: 18px;
+  }
+  .shell {
+    width: calc(100% - 36px);
+    max-width: 740px;
+  }
+  .hero,
+  .hero.slim {
+    padding: 18px 20px;
+    border-radius: 8px;
+  }
+  .hero h1 {
+    font-size: 1.42rem;
+  }
+  .slim h1 {
+    font-size: 1.3rem;
+  }
+  .hero p {
+    font-size: 0.86rem;
+    max-width: 350px;
+  }
+  .orbital,
+  .slim .orbital {
+    width: 79%;
+    right: -16%;
+  }
+  .eyebrow,
+  .slim .eyebrow {
+    font-size: 0.78rem;
+  }
+  .slim-route {
+    display: none;
+  }
+  .brand {
+    gap: 6px;
+  }
+  .local-status span {
+    display: none;
+  }
+  .local-status {
+    width: 25px;
+    justify-content: center;
+  }
+  .header-divider {
+    margin-inline: 3px;
+  }
+  .primary-nav {
+    gap: 11px;
+  }
+  .primary-nav button {
+    font-size: 0.88rem;
+  }
+  .progress {
+    padding: 21px 4px;
+  }
+  .connector {
+    margin-inline: 9px;
+  }
+  .stage button {
+    font-size: 0.84rem;
+    gap: 6px;
+  }
+  .stage button span {
+    width: 25px;
+    height: 25px;
+    font-size: 0.79rem;
+  }
+  .lab-grid,
+  .duo {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+  .panel,
+  .opening .task {
+    padding: 22px 24px;
+  }
+  .plot-panel {
+    padding-bottom: 16px;
+  }
+  .opening .options:not(.compact) legend {
+    margin-bottom: 14px;
+  }
+  .opening .task .panel-head {
+    margin-bottom: 15px;
+  }
+  .picks {
+    gap: 10px;
+  }
+  .opening .picks label {
+    min-height: 47px;
+    padding-block: 10px;
+  }
+  .opening .forward {
+    padding-top: 17px;
+  }
+  .plot-area {
+    margin-block: 15px;
+  }
+  .plot-area.table-only {
+    min-height: 224px;
+  }
+  .plot-footer {
+    padding-top: 11px;
+  }
+  .histogram {
+    min-height: 162px;
+  }
+  .basis-control {
+    grid-template-columns: 92px 1fr;
+    gap: 22px;
+    padding: 14px 20px;
+  }
+  .basis-dial {
+    max-height: 94px;
+  }
+  .challenge {
+    position: static;
+  }
+  .manual-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .manual-layout aside {
+    position: static;
+  }
+  .manual-layout nav {
+    flex-direction: row;
+    gap: 7px;
+    padding: 6px;
+  }
+  .manual-layout nav button {
+    flex: 1;
+    justify-content: center;
+    padding: 10px;
+    gap: 6px;
+    font-size: 0.84rem;
+  }
+  .manual-note {
+    display: none;
+  }
+  .archive-row .archive-icon {
+    display: grid;
+  }
+  .page-title {
+    margin: 5px 0 17px;
+  }
+  .page-title h1 {
+    font-size: 1.7rem;
+  }
+  .page-title p {
+    font-size: 0.85rem;
+  }
+  .page-title button {
+    font-size: 0.82rem;
+    padding: 9px 12px;
+  }
+}
+@media (max-width: 670px) {
+  html {
+    scrollbar-gutter: auto;
+  }
+  .shell {
+    width: calc(100% - 28px);
+  }
+  main {
+    padding-top: 13px;
+    padding-bottom: 24px;
+  }
+  .top-inner {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: 40px 34px;
+    gap: 0;
+    height: auto;
+  }
+  .primary-nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+    justify-content: space-around;
+    gap: 5px;
+  }
+  .primary-nav button {
+    padding: 0 5px;
+    font-size: 0.8rem;
+    gap: 5px;
+  }
+  .primary-nav svg {
+    width: 14px;
+    height: 14px;
+  }
+  .head-tools {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .local-status {
+    width: auto;
+    font-size: 0.74rem;
+    gap: 6px;
+  }
+  .local-status span {
+    display: inline;
+  }
+  .header-divider {
+    margin-inline: 6px 3px;
+    height: 14px;
+  }
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .icon-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .brand img {
+    width: 22px;
+    height: 22px;
+  }
+  .brand strong {
+    font-size: 0.96rem;
+  }
+  .hero,
+  .hero.slim {
+    padding: 15px 16px 16px;
+    border-radius: 8px;
+  }
+  .hero h1 {
+    font-size: clamp(1.18rem, 5vw, 1.4rem);
+    margin: 5px 0 4px;
+    letter-spacing: -0.015em;
+  }
+  .hero p {
+    font-size: 0.8rem;
+    line-height: 1.65;
+    color: #475569;
+    letter-spacing: 0;
+  }
+  .hero .orbital,
+  .slim .orbital {
+    width: 136%;
+    max-width: 645px;
+    right: -48%;
+    opacity: 0.16;
+    mask-image: linear-gradient(90deg, transparent 22%, #000 67%);
+  }
+  .hero-copy {
+    width: 100%;
+    text-shadow: none;
+  }
+  .eyebrow,
+  .slim .eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    gap: 9px;
+  }
+  .eyebrow span {
+    gap: 5px;
+  }
+  .eyebrow svg {
+    width: 13px;
+  }
+  .routes {
+    margin-top: 14px;
+    padding: 3px;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+  }
+  .routes button {
+    font-size: 0.77rem;
+    gap: 5px;
+    padding-inline: 10px;
+    min-height: 30px;
+  }
+  .routes button span {
+    font-size: 0.69rem;
+  }
+  .routes button svg {
+    width: 13px;
+  }
+  .hero.slim p {
+    max-width: 95%;
+  }
+  .progress {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 17px 0 16px;
+    position: relative;
+  }
+  .stage {
+    justify-content: center;
+    position: relative;
+  }
+  .stage button {
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.75rem;
+  }
+  .stage button span {
+    font-size: 0.77rem;
+    width: 24px;
+    height: 24px;
+  }
+  .stage.active button span {
+    box-shadow: 0 0 0 3px #dbeafe;
+  }
+  .connector {
+    position: absolute;
+    top: 12px;
+    right: calc(50% + 18px);
+    width: calc(100% - 36px);
+    margin: 0;
+  }
+  .panel,
+  .opening .task {
+    padding: 17px 18px;
+    border-radius: 14px;
+  }
+  .panel-head {
+    gap: 7px;
+  }
+  .panel-head h2 {
+    font-size: 1.01rem;
+    gap: 8px;
+  }
+  .panel-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+  }
+  .panel-icon svg {
+    width: 18px;
+  }
+  .opening .options legend,
+  .options legend {
+    font-size: 0.97rem;
+  }
+  .view-controls {
+    padding: 2px;
+  }
+  .view-controls button {
+    width: 30px;
+    height: 26px;
+  }
+  .view-controls svg {
+    width: 16px;
+  }
+  .source-row {
+    margin-top: 11px;
+    gap: 9px;
+    font-size: 0.78rem;
+  }
+  .chip {
+    font-size: 0.7rem;
+    padding: 3px 8px;
+  }
+  .plot-panel {
+    padding-bottom: 11px;
+  }
+  .plot-area {
+    margin: 13px 0 12px;
+  }
+  .plot-area.table-only {
+    min-height: 188px;
+  }
+  .plot-key,
+  .series > span {
+    font-size: 0.75rem;
+  }
+  .series {
+    gap: 12px;
+  }
+  .series > span {
+    gap: 5px;
+  }
+  .swatch {
+    width: 9px;
+    height: 9px;
+  }
+  .histogram {
+    min-height: 135px;
+    margin: 19px 1px 25px 26px;
+  }
+  .rule span {
+    font-size: 0.72rem;
+    right: calc(100% + 8px);
+  }
+  .cluster {
+    gap: 5px;
+  }
+  .cluster .category {
+    top: calc(100% + 6px);
+    font-size: 0.81rem;
+  }
+  .bar {
+    width: 29%;
+    max-width: 32px;
+    border-radius: 4px 4px 0 0;
+  }
+  .bar b {
+    font-size: 0.79rem;
+    bottom: calc(100% + 4px);
+  }
+  .plot-footer {
+    padding-top: 9px;
+    font-size: 0.75rem;
+  }
+  .lab-grid,
+  .duo {
+    gap: 14px;
+  }
+  .text-link {
+    font-size: 0.79rem;
+  }
+  .opening .task .panel-head,
+  .task > .panel-head {
+    margin-bottom: 14px;
+  }
+  .opening .picks label,
+  .options.compact label {
+    font-size: 0.88rem;
+    padding: 11px 12px;
+    gap: 9px;
+    min-height: 45px;
+  }
+  .opening .wide-btn,
+  .wide-btn {
+    min-height: 43px;
+    font-size: 0.9rem;
+  }
+  .forward {
+    padding-top: 18px;
+  }
+  .below {
+    margin-top: 14px;
+    font-size: 0.73rem;
+    gap: 6px;
+  }
+  .below .text-link {
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+  .small,
+  .brief,
+  .panel p {
+    font-size: 0.87rem;
+  }
+  .panel .small {
+    font-size: 0.8rem;
+  }
+  .panel-intro {
+    margin-top: 10px;
+  }
+  .panel .tip,
+  .modal .tip,
+  .notice {
+    font-size: 0.8rem;
+  }
+  .panel .tip {
+    padding: 10px;
+  }
+  .task-step {
+    font-size: 0.78rem;
+  }
+  .basis-control {
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 13px;
+    padding: 13px 11px;
+  }
+  .quick-axes button {
+    font-size: 0.73rem;
+    padding-inline: 3px;
+  }
+  .basis-control b {
+    font-size: 1.2rem;
+  }
+  .rate-line {
+    gap: 10px;
+  }
+  .forecast .picks label,
+  .independent .picks label {
+    padding-inline: 10px;
+  }
+  .data-table {
+    font-size: 0.79rem;
+  }
+  .data-table td,
+  .data-table th,
+  .data-table thead th {
+    font-size: 0.77rem;
+    padding: 9px 5px;
+  }
+  .plot-area.table-only .data-table td,
+  .plot-area.table-only .data-table th {
+    padding-inline: 4px;
+  }
+  .modal {
+    border-radius: 15px;
+    max-height: 92dvh;
+  }
+  .modal-top {
+    padding: 12px 17px;
+  }
+  .modal-top h2 {
+    font-size: 1.05rem;
+  }
+  .modal-body {
+    padding: 17px;
+  }
+  .prose p,
+  .modal-body p {
+    font-size: 0.88rem;
+  }
+  .record-meta {
+    gap: 7px;
+    font-size: 0.79rem;
+  }
+  .gate-strip button {
+    min-width: 36px;
+  }
+  .wire b {
+    font-size: 0.68rem;
+  }
+  .math {
+    font-size: 0.91rem;
+  }
+  .archive-row {
+    gap: 9px;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    padding: 13px 1px;
+  }
+  .archive-row code {
+    font-size: 0.71rem;
+    margin-left: 0;
+    grid-row: 2;
+    grid-column: 1;
+  }
+  .archive-row .rate {
+    grid-row: 1/3;
+    grid-column: 2;
+    font-size: 0.82rem;
+  }
+  .archive-row > svg {
+    grid-row: 1/3;
+    grid-column: 3;
+  }
+  .archive-row strong {
+    font-size: 0.88rem;
+  }
+  .archive-row small {
+    font-size: 0.74rem;
+  }
+  .archive-row .archive-icon {
+    display: none;
+  }
+  .page-title {
+    position: relative;
+  }
+  .page-title h1 {
+    font-size: 1.43rem;
+    margin-bottom: 7px;
+  }
+  .page-title button {
+    position: absolute;
+    right: 0;
+    top: 2px;
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    min-height: 32px;
+  }
+  .manual-layout {
+    gap: 13px;
+  }
+  .manual-layout nav button {
+    font-size: 0.77rem;
+    padding: 8px 3px;
+    gap: 5px;
+  }
+  .manual-layout nav svg {
+    width: 15px;
+  }
+  .manual-layout nav svg.lucide-lock-keyhole {
+    display: none;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .filters button {
+    padding: 6px 10px;
+    font-size: 0.77rem;
+  }
+  .actions,
+  .exports {
+    gap: 9px;
+  }
+  .actions button,
+  .exports button {
+    font-size: 0.83rem;
+    padding: 9px 12px;
+  }
+  .history-item {
+    gap: 13px;
+    font-size: 0.85rem;
+  }
+  .assessment-item h3 {
+    font-size: 0.97rem;
+  }
+  .stats b {
+    font-size: 0.97rem;
+  }
+  .axes {
+    gap: 9px;
+  }
+  .axis-group button {
+    padding: 6px 11px;
+  }
+  .tip {
+    align-items: flex-start;
+  }
+  .notice span {
+    flex-basis: 80%;
+  }
+  .notice .text-link {
+    margin-left: auto;
+  }
+}
+@media (max-width: 380px) {
+  .shell {
+    width: calc(100% - 20px);
+  }
+  .panel,
+  .opening .task {
+    padding-inline: 13px;
+  }
+  .local-status span {
+    display: none;
+  }
+  .hero,
+  .hero.slim {
+    padding: 14px;
+  }
+  .hero h1 {
+    font-size: 1.13rem;
+  }
+  .hero .orbital,
+  .hero.slim .orbital {
+    right: -46%;
+    opacity: 0.48;
+  }
+  .hero p {
+    font-size: 0.75rem;
+  }
+  .primary-nav button {
+    font-size: 0.8rem;
+  }
+  .routes button {
+    font-size: 0.74rem;
+    padding-inline: 8px;
+  }
+  .stage button {
+    font-size: 0.71rem;
+  }
+  .histogram {
+    margin-left: 22px;
+  }
+  .bar b {
+    font-size: 0.72rem;
+  }
+  .data-table td,
+  .data-table th {
+    padding-inline: 3px;
+    font-size: 0.72rem;
+  }
+  .basis-control {
+    display: block;
+  }
+  .basis-dial {
+    display: none;
+  }
+  .below > span svg {
+    display: none;
+  }
+  .below > span {
+    font-size: 0.69rem;
+  }
+  .filters button {
+    padding-inline: 7px;
+  }
+  .manual-layout nav svg {
+    display: none;
+  }
+  .history-item {
+    gap: 10px;
+  }
+  .chip {
+    font-size: 0.66rem;
+  }
+  .axis-group button {
+    padding-inline: 9px;
+  }
+  .data-table thead th {
+    font-size: 0.71rem;
+  }
+}
+@media (min-width: 861px) {
+  :root:has(.project) {
+    font-size: 19px;
+  }
+  .project .shell {
+    width: min(1460px, calc(100% - 54px));
+  }
+  .project .hero {
+    padding-block: 15px;
+  }
+  .project .histogram {
+    min-height: 225px;
+  }
+  .project .bar {
+    max-width: 58px;
+  }
+  .project .opening .panel {
+    padding: 25px;
+  }
+  .project .header-divider,
+  .project .local-status span {
+    display: none;
+  }
+  .project .top-inner {
+    height: 69px;
+  }
+  .project .stage button {
+    gap: 7px;
+  }
+  .project .connector {
+    margin-inline: 11px;
+  }
+  .project .hero p {
+    max-width: 54vw;
+  }
+  .project .hero h1 {
+    font-size: 1.76rem;
+  }
+}
+@media (max-width: 860px) {
+  :root:has(.project) {
+    font-size: 17px;
+  }
+  .project .local-status span {
+    display: none;
+  }
+  .project .histogram {
+    min-height: 202px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+  :root {
+    font-size: 11pt;
+    background: white;
+  }
+  .app .shell {
+    width: 100%;
+    max-width: none;
+  }
+  .topbar,
+  .progress,
+  .below,
+  .hero .orbital,
+  .hero .slim-route,
+  .hero .eyebrow,
+  .hero .routes,
+  .notice,
+  .report button,
+  .exports,
+  .export-heading,
+  .export-heading + p,
+  .panel-icon,
+  .actions {
+    display: none;
+  }
+  main {
+    padding: 0;
+  }
+  .hero.slim {
+    padding: 0;
+    margin-bottom: 9mm;
+  }
+  .hero,
+  .panel {
+    background: white;
+    box-shadow: none;
+    color: #111;
+    border: 0;
+    padding: 0;
+  }
+  .hero:before {
+    display: none;
+  }
+  .hero p,
+  .panel p,
+  .small {
+    color: #222;
+  }
+  .hero h1:before {
+    content: 'Q-ITS　实验 01 · ';
+  }
+  .report {
+    display: block;
+  }
+  .report .panel + .panel {
+    break-before: page;
+  }
+  .timeline details::details-content {
+    display: block;
+    content-visibility: visible;
+  }
+  .timeline summary:after {
+    display: none;
+  }
+  .timeline details,
+  .assessment-item {
+    break-inside: avoid;
+  }
+  .timeline details > div {
+    margin-bottom: 4pt;
+  }
+  .timeline summary {
+    padding-block: 5pt;
+  }
+  .timeline .answer-pair {
+    margin-bottom: 4pt;
+  }
+}
+@media print {
+  .report .assessment-item {
+    margin: 7pt 0;
+    padding: 4pt 0 7pt;
+  }
+  .report .assessment-item p,
+  .report-data p,
+  .report .answered,
+  .report .small {
+    font-size: 10.2pt;
+    line-height: 1.6;
+    margin-block: 4pt;
+  }
+  .report .answered {
+    padding: 2pt 0;
+    color: #222;
+    background: none;
+  }
+  .report .report-data {
+    margin-top: 11pt;
+    padding-top: 10pt;
+  }
+  .report .data-table td,
+  .report .data-table th {
+    padding: 5pt 7pt;
+    color: #111;
+    font-size: 10.5pt;
+  }
+  .report .timeline details[data-step='transfer'] {
+    display: none;
+  }
+  .report .timeline summary {
+    font-size: 11.5pt;
+  }
+  .report .timeline details > div {
+    margin-bottom: 6pt;
+  }
+  .report .timeline .answer-pair {
+    line-height: 1.5;
+    margin: 3pt 0;
+    font-size: 10.5pt;
+  }
+  .report .timeline .answer-pair > div,
+  .report .timeline .answer-pair b {
+    display: inline;
+    color: #222;
+  }
+  .report .timeline .answer-pair b {
+    margin-left: 8pt;
+  }
+  .report .timeline .small {
+    margin: 2pt 0;
+  }
+  .report .timeline .small + .small {
+    display: inline-block;
+    margin-right: 9pt;
+  }
+  .report .panel + .panel .panel-head h2:before {
+    content: 'Q-ITS　实验 01 · ';
+  }
+  .report .panel + .panel .panel-head h2 {
+    gap: 0;
+  }
+}

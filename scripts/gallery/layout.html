@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Q-ITS 量子编排台 · 作品预览</title>
+    <link rel="icon" href="qits.svg" />
+    <style>
+      __CSS__
+    </style>
+  </head>
+  <body>
+    <nav aria-label="主入口">
+      <div class="logo">
+        <img src="qits.svg" width="36" height="36" alt="" />Q-ITS<span>量子实验室　/　2.0</span>
+      </div>
+      <a class="launch" href="http://127.0.0.1:43189/?v=2#play"
+        >打开编排台 <span aria-hidden="true">↗</span></a
+      >
+    </nav>
+    <main>
+      <div class="hero">
+        <figure>
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            poster="编排台.png"
+            aria-label="拖放、补线和两次逐拍试听"
+          >
+            <source src="编排台演示.mp4" type="video/mp4" />
+            用本机播放器打开同目录的编排台演示。
+          </video>
+          <figcaption>
+            <span id="caption">两段声音来自谱面，操作之间有短暂停顿。</span
+            ><a href="编排台演示.mp4">打开 MP4</a>
+          </figcaption>
+        </figure>
+        <aside>
+          <div class="over">24 秒操作演示</div>
+          <h1>拖一个门，<br />听一段量子电路</h1>
+          <p>先随手放几块，再让助教接好线路。想要某种结果时，用一句话改稿，听听从哪一拍开始变了。</p>
+          <div class="tracks" aria-label="选择起点播放">
+            <button data-at="0"><time datetime="PT0S">00:00</time>听三轨合奏</button>
+            <button data-at="5.417"><time datetime="PT5.417S">00:05</time>让助教补上悬空门</button>
+            <button data-at="10.333"><time datetime="PT10.333S">00:10</time>把比例改成 7 比 3</button>
+            <button data-at="17.833"><time datetime="PT17.833S">00:18</time>听改稿，核对双峰</button>
+          </div>
+          <p class="hint">
+            演示使用本地规则。节拍表示门序，音色随理想状态变化。<a href="#phase">试听两份真实改稿</a
+            >，再看真机对照。
+          </p>
+        </aside>
+      </div>
+      <section>
+        <div class="title">
+          <h2>选一份，直接动手</h2>
+          <span class="hint">这四份实验都能单独双击打开，无需联网或启动服务。</span>
+        </div>
+        <div class="offline">
+          <a class="item" href="三轨合奏.html">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 34 34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M2 8h30M2 17h30M2 26h30" opacity=".4" />
+              <rect x="4" y="4" width="8" height="8" rx="2" fill="#fff" />
+              <circle cx="19" cy="17" r="3" />
+              <path d="M19 20v6m-3 0h6M27 16V6" />
+            </svg>
+            <div>
+              <strong>三轨合奏</strong
+              ><span>点第 2 拍的 X，先关掉一个门。听完，再把第 4 拍的 X 也关掉。</span>
+            </div></a
+          >
+          <a class="item" href="补全缺拍.html">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 34 34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <rect x="2" y="11" width="8" height="12" rx="2" />
+              <rect x="24" y="11" width="8" height="12" rx="2" />
+              <path d="M13 12h8v10h-8z" stroke-dasharray="3 2" />
+            </svg>
+            <div>
+              <strong>补全缺拍</strong
+              ><span>只剩一个空位。四选一，既要对上读数概率，也要留意相对相位。</span>
+            </div></a
+          >
+          <a class="item" href="两轮改稿.html">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 34 34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M4 7v21h27M8 22v-5h6v5m6 0V8h6v14" />
+            </svg>
+            <div>
+              <strong>助教改出的 75%</strong
+              ><span>同一条 RY 线路改在天衍 176 运行。切换 A、B，对照预测、原始次数和位序。</span>
+            </div></a
+          >
+          <a class="item" href="调优前后.html">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 34 34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M6 5v24M28 5v24M6 14h10v10h12" />
+              <circle cx="6" cy="13" r="3" fill="#fff" />
+              <circle cx="28" cy="23" r="3" fill="#fff" />
+            </svg>
+            <div>
+              <strong>门少了，真机会更准吗？</strong
+              ><span>把三轨原稿与调优稿的 QCIS 展开。画布上少了两块，设备少执行了几步？</span>
+            </div></a
+          >
+        </div>
+      </section>
+      __PAIR__
+      <section class="method">
+        <div>
+          <h2>从两句话到一条真机线路</h2>
+          <ol>
+            <li>
+              打开<a href="http://127.0.0.1:43189/?v=2#play">编排台</a>，向助教发送
+              <q>只用一轨，只让 0 和 1 亮，概率 3 比 7，最后测 Z。</q>
+            </li>
+            <li>点「追问这版」，再发 <q>把这两项的比例改成 1 比 3，相位不变。</q> 采用后本地试跑。</li>
+            <li>
+              去<a href="http://127.0.0.1:43189/?v=2#book/samples/my0rk7ah~my0rlibu"
+                >实验簿看已有的两份回读</a
+              >，或者进<a href="http://127.0.0.1:43189/?v=2#research/rotation">角度实验</a>，看 X
+              基能否区分两个 Z 基概率相同的角。
+            </li>
+          </ol>
+          <small
+            >上面两个请求确实调用了大模型。查看归档不提交新任务。编排台联网提问会发送当前谱面与相关需求，天衍运行需要单独确认。</small
+          >
+        </div>
+        <div class="bars">
+          <h3>读到 1 的频率</h3>
+          <div class="bar">
+            <div class="row"><span>理想预测</span><b>75.00%</b></div>
+            <span class="key" style="--c: #787ea2; --n: 75%"></span>
+          </div>
+          <div class="bar">
+            <div class="row"><span>全振幅仿真　382 / 512</span><b>74.61%</b></div>
+            <span class="key" style="--c: #5b51da; --n: 74.609375%"></span>
+          </div>
+          <div class="bar">
+            <div class="row"><span>天衍 176　358 / 512</span><b>69.92%</b></div>
+            <span class="key" style="--c: #067c76; --n: 69.921875%"></span>
+          </div>
+          <p>
+            两次最终都采用 RY 120°，读出为 Z。仿真在 Q0，真机在
+            Q20，关闭读出矫正。这里显示的是各一次实验的结果。
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Q-ITS　·　2026 年 12 月 24 日</span
+      ><span
+        >七批真机复测　<a download href="复测.csv">CSV</a>　<a download href="复测.json">JSON</a></span
+      ><a href="http://127.0.0.1:43189/?v=2#research/stability?clock=actual&period=1"
+        >查看天衍跨时段复测 →</a
+      >
+    </footer>
+    __CONTROLS__
+  </body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "versions": {
+    "node": "v24.24.0",
+    "numpy": "2.5.5",
+    "python": "3.12.16"
+  },
+  "seed": 4719,
+  "synthetic_hermitian": 320,
+  "angle_tuples": 1026,
+  "weighted_distributions": 1212,
+  "archive_projections": {
+    "tianyan176": {
+      "raw_min": -0.013563646173215278,
+      "spectrum": [
+        0.0,
+        0.009718131805948969,
+        0.048189277757070575,
+        0.9420925904369806
+      ],
+      "distance": 0.015661949538596967,
+      "purity": 0.8899550975328069,
+      "overlap": 0.27430299285394194
+    },
+    "tianyan_sw": {
+      "raw_min": -0.022373110166794958,
+      "spectrum": [
+        0.0,
+        0.0,
+        0.009786870013252735,
+        0.9902131299867474
+      ],
+      "distance": 0.02706420267927824,
+      "purity": 0.9806178256228062,
+      "overlap": 0.9892631865620134
+    }
+  },
+  "archive_full_correction_tv": {
+    "tianyan176": {
+      "ctrl00.ZZ": 0.0,
+      "ctrl01.ZZ": 0.0,
+      "ctrl10.ZZ": 0.16039868292248827,
+      "ctrl11.ZZ": 0.1614615765518802,
+      "bell.180.ZZ": 0.5176466163158173,
+      "bell.0.XX": 0.5416168756958237
+    },
+    "tianyan_swn": {
+      "ctrl00.ZZ": 0.013780048076814336,
+      "ctrl01.ZZ": 0.0,
+      "ctrl10.ZZ": 0.0,
+      "ctrl11.ZZ": 0.015795879041936356,
+      "bell.180.ZZ": 0.028853097427391186,
+      "bell.0.XX": 0.04317853049722529
+    }
+  },
+  "max_abs_error": {
+    "spectrum": 1.0752232437738485e-12,
+    "projected_matrix": 9.023372327110479e-13,
+    "projected_spectrum": 1.0751677326226172e-12,
+    "projected_hermiticity": 1.1188630228279524e-16,
+    "projected_trace": 1.110234226579371e-15,
+    "projected_matrix_spectrum": 1.0751677326226172e-12,
+    "frobenius": 1.0957053897809854e-12,
+    "purity": 7.757128273055969e-13,
+    "overlap": 4.76368944291039e-13,
+    "angle_terms": 1.1657341758564144e-15,
+    "CHSH": 1.9359513991901167e-15,
+    "linear_matrix": 5.551115123125783e-16,
+    "pauli_expectation": 8.881784197001252e-16,
+    "pauli_factor": 0.0,
+    "pauli_contribution": 2.220446049250313e-16,
+    "rate_counts": 0.0,
+    "rate": 0.0,
+    "held_target": 2.220446049250313e-16,
+    "held_raw": 0.0,
+    "held_fit": 4.949475551629945e-10,
+    "held_mix": 4.949475551629945e-10,
+    "held_tv": 5.162045443873886e-10
+  }
+}

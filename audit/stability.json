@@ -1,0 +1,227 @@
+{
+  "format": "qits.stability.audit.1",
+  "versions": {
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "node": "24.24.0"
+  },
+  "coverage": {
+    "batchesWithCounts": 7,
+    "rows": 56,
+    "shots": 28672,
+    "submittedBatches": 7,
+    "distinctNativePrograms": 7,
+    "archivedPoints": 56,
+    "csvRows": 56,
+    "syntheticPoints": 104
+  },
+  "retrievalMethods": {
+    "sdk": 6,
+    "console": 1
+  },
+  "checks": {
+    "replayedArchivePrefixes": 7,
+    "adversarialCasesRejected": 53,
+    "fileChecks": 2,
+    "syntheticSevenPeriodCSVRows": [
+      56,
+      40
+    ]
+  },
+  "maximumAbsoluteError": {
+    "idealProbability": 2.609e-14,
+    "wilson95": 2.2204e-16
+  },
+  "absoluteTolerance": 1e-12,
+  "timeline": [
+    {
+      "batch": 1,
+      "method": "sdk",
+      "returnMs": 23000,
+      "queueMs": 11938,
+      "deviceMs": 2324,
+      "retrievalMs": 8738
+    },
+    {
+      "batch": 2,
+      "method": "console",
+      "returnMs": 8763107,
+      "queueMs": 7944801,
+      "deviceMs": 2190,
+      "retrievalMs": 816116
+    },
+    {
+      "batch": 3,
+      "method": "sdk",
+      "returnMs": 3191000,
+      "queueMs": 3176646,
+      "deviceMs": 2197,
+      "retrievalMs": 12157
+    },
+    {
+      "batch": 4,
+      "method": "sdk",
+      "returnMs": 27000,
+      "queueMs": 11494,
+      "deviceMs": 2600,
+      "retrievalMs": 12906
+    },
+    {
+      "batch": 5,
+      "method": "sdk",
+      "returnMs": 26000,
+      "queueMs": 13830,
+      "deviceMs": 2196,
+      "retrievalMs": 9974
+    },
+    {
+      "batch": 6,
+      "method": "sdk",
+      "returnMs": 14000,
+      "queueMs": 7643,
+      "deviceMs": 2633,
+      "retrievalMs": 3724
+    },
+    {
+      "batch": 7,
+      "method": "sdk",
+      "returnMs": 27000,
+      "queueMs": 9969,
+      "deviceMs": 4107,
+      "retrievalMs": 12924
+    }
+  ],
+  "closestStarts": {
+    "periods": [
+      2,
+      3
+    ],
+    "startGapMs": 27845,
+    "submissionGapMs": 4796000
+  },
+  "submissionSpanMs": 28796000,
+  "adjacentGapsInSubmissionOrderMs": {
+    "submitted": [
+      4803000,
+      4796000,
+      4801000,
+      4799000,
+      4842000,
+      4755000
+    ],
+    "started": [
+      12735863,
+      27845,
+      1635848,
+      4801336,
+      4835813,
+      4757326
+    ],
+    "received": [
+      13543107,
+      -776107,
+      1637000,
+      4798000,
+      4830000,
+      4768000
+    ]
+  },
+  "metrics": {
+    "ctrl00.ZZ": {
+      "hits": [
+        503,
+        505,
+        501,
+        504,
+        502,
+        507,
+        508
+      ],
+      "spreadPercentagePoints": 1.3671875
+    },
+    "ctrl11.ZZ": {
+      "hits": [
+        444,
+        455,
+        465,
+        465,
+        456,
+        381,
+        453
+      ],
+      "spreadPercentagePoints": 16.40625
+    },
+    "ramsey.0": {
+      "hits": [
+        509,
+        510,
+        509,
+        508,
+        511,
+        511,
+        509
+      ],
+      "spreadPercentagePoints": 0.5859375
+    },
+    "ramsey.180": {
+      "hits": [
+        41,
+        33,
+        30,
+        29,
+        29,
+        32,
+        38
+      ],
+      "spreadPercentagePoints": 2.34375
+    },
+    "bell.0.ZZ": {
+      "hits": [
+        240,
+        216,
+        228,
+        265,
+        246,
+        240,
+        256
+      ],
+      "spreadPercentagePoints": 9.5703125
+    },
+    "bell.0.XX": {
+      "hits": [
+        183,
+        198,
+        200,
+        190,
+        166,
+        253,
+        167
+      ],
+      "spreadPercentagePoints": 16.9921875
+    },
+    "bell.180.XX": {
+      "hits": [
+        299,
+        312,
+        311,
+        309,
+        298,
+        288,
+        310
+      ],
+      "spreadPercentagePoints": 4.6875
+    },
+    "bell.90.XX": {
+      "hits": [
+        302,
+        311,
+        305,
+        339,
+        302,
+        324,
+        313
+      ],
+      "spreadPercentagePoints": 7.2265625
+    }
+  }
+}

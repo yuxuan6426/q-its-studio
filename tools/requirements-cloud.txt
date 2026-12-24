@@ -1,0 +1,3 @@
+cqlib==2.0.0
+cqlib-tianyan==0.1.1
+numpy==2.5.5

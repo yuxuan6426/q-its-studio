@@ -1,0 +1,357 @@
+.decision {
+  --signal: #1554b8;
+  --response: #0b756b;
+  --sky: #eaf1fb;
+  --leaf: #e6f5f3;
+  font-variant-numeric: tabular-nums;
+}
+.decision-intro,
+.decision-controls,
+.decision-work {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.decision-intro > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 16px;
+  gap: 10px;
+  border-radius: 10px;
+  color: #0e4399;
+  background: #eaf1fb;
+  border: 1px solid #d0e1f9;
+  font-size: 14px;
+}
+.decision-intro > div:nth-child(2) {
+  color: #096259;
+  background: #e6f5f3;
+  border-color: #bce4de;
+}
+.decision-intro b,
+.decision-switch {
+  background: #dce9fa;
+  color: #0e4399;
+}
+.decision-intro > div:nth-child(2) b,
+.decision-switch.letter-B {
+  background: var(--leaf);
+  color: var(--response);
+}
+.decision-intro b {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+.decision-intro strong {
+  font-size: 18px;
+  white-space: nowrap;
+}
+.decision-work {
+  grid-template-columns: minmax(0, 1fr) clamp(255px, 22vw, 330px);
+  gap: 22px;
+  align-items: start;
+}
+.decision-desk,
+.decision-right,
+.decision-stats,
+.decision-ideal,
+.decision-controls > div,
+.decision-fail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.decision :where(button, td, th) {
+  font-variant-numeric: tabular-nums;
+}
+.decision table {
+  width: 100%;
+  font-size: 14px;
+  border-collapse: collapse;
+  text-align: center;
+}
+.decision :where(th, td) {
+  padding: 5px 4px;
+  border-bottom: 1px solid #e6ebf6;
+}
+.decision thead th {
+  color: #455676;
+  font-weight: 500;
+  font-size: 13px;
+}
+.decision tbody th {
+  font-family: var(--mono);
+  font-weight: 600;
+}
+.decision-desk td:nth-child(2) {
+  color: #0e4399;
+}
+.decision-desk td:nth-child(3) {
+  color: #096259;
+}
+.decision-desk .s-link {
+  font-size: 13px;
+  min-height: 32px;
+}
+.decision .decision-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  min-height: 32px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+.decision-switch:hover {
+  border-color: currentColor;
+}
+.decision-ideal,
+.decision-stats {
+  padding: 16px 18px;
+  border-radius: 14px;
+}
+.decision-ideal {
+  color: #0b1220;
+  background: #fafbfd;
+  border: 1px solid #e2e6ef;
+  gap: 4px;
+}
+.decision-ideal strong,
+.decision-number b {
+  font:
+    650 30px/1.17 var(--mono);
+  color: #0b1220;
+}
+.decision-ideal small {
+  color: #525f75;
+}
+.decision-stats {
+  background: #f5f7fc;
+}
+.decision-stats th,
+.decision-stats td {
+  padding: 6px;
+}
+.decision-stats .hit {
+  background: #def4ed;
+  color: #06675a;
+  font-weight: 600;
+}
+.decision-stats .hit svg {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 3px;
+}
+.decision-number {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.decision-number span {
+  font-size: 13px;
+  color: #425978;
+}
+.decision-stats details {
+  font-size: 13px;
+}
+.decision-compare {
+  display: grid;
+  gap: 5px;
+}
+.decision-compare button,
+.decision-controls button {
+  display: grid;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  border-radius: 10px;
+  color: #263759;
+  min-width: 0;
+  font-size: 14px;
+}
+.decision-compare button {
+  grid-template-columns: 6em 1fr 94px 72px;
+  padding: 11px;
+  border: 1px solid transparent;
+}
+.decision-compare button[aria-pressed='true'] {
+  background: #eaf1fb;
+  border-color: #93b4e8;
+}
+.decision-compare button:hover,
+.decision-controls button:hover {
+  background: #f0f5fc;
+}
+.decision-compare button :is(span:nth-child(3), b) {
+  text-align: right;
+}
+.decision .d-bar {
+  position: relative;
+  height: 11px;
+  background: #e2e8f0;
+  border-radius: 3px;
+}
+.decision .d-bar i {
+  display: block;
+  background: #1d63cc;
+  height: 100%;
+  border-radius: 3px;
+}
+.decision .d-bar em {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 3px;
+  margin-left: -1px;
+  border-radius: 3px;
+  background: #1e2949;
+  box-shadow: 0 0 0 1px #fff;
+}
+.decision-controls > div {
+  padding: 14px 16px;
+  background: #f5f7fc;
+  border-radius: 13px;
+  gap: 5px;
+}
+.decision-controls button {
+  grid-template-columns: 5.4em 1fr 70px 14px;
+  gap: 6px;
+  padding: 8px 0;
+}
+.decision-controls .d-bar i {
+  background: #138679;
+}
+.decision-controls b {
+  text-align: right;
+}
+.decision-work {
+  scroll-margin-top: 108px;
+}
+.decision-work .s-link[aria-disabled='true'] {
+  color: #66708a;
+  cursor: default;
+}
+.decision-fail {
+  border-top: 1px solid #dce0ed;
+  padding-top: 14px;
+}
+.decision-fail .s-link {
+  font-size: 13px;
+}
+@media (max-width: 1150px) {
+  .decision-work {
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) 253px;
+  }
+  .decision-intro > div {
+    padding: 11px;
+    gap: 7px;
+    font-size: 13px;
+  }
+  .decision tbody,
+  .decision thead th {
+    font-size: 13px;
+  }
+}
+@media (max-width: 850px) {
+  .decision-intro,
+  .decision-work,
+  .decision-controls {
+    grid-template-columns: 1fr;
+  }
+  .decision-intro {
+    gap: 6px;
+  }
+  .decision-right {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+  }
+  .decision-intro > div {
+    justify-content: flex-start;
+  }
+  .decision-intro strong {
+    margin-left: auto;
+    font-size: 16px;
+  }
+}
+@media (max-width: 585px) {
+  .decision-right {
+    display: flex;
+  }
+  .decision-compare button {
+    grid-template-columns: 1fr minmax(76px, max-content) 67px;
+    gap: 8px;
+    padding: 9px 8px;
+    font-size: 13px;
+  }
+  .decision-compare .d-bar {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .decision-compare button span:first-child {
+    white-space: nowrap;
+  }
+  .decision-controls > div {
+    padding: 11px;
+  }
+  .decision-controls button {
+    font-size: 13px;
+  }
+  .decision .s-segments button {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .decision .r-card :is(.s-link, .s-button) {
+    font-size: 13px;
+  }
+  .decision-desk th,
+  .decision-desk td {
+    padding: 4px 1px;
+  }
+  .decision-desk tbody,
+  .decision-desk thead th {
+    font-size: 12px;
+  }
+  .decision .decision-switch {
+    width: 36px;
+  }
+  .decision-intro > div {
+    font-size: 12px;
+    gap: 6px;
+    padding: 9px;
+  }
+  .decision-intro b {
+    height: 24px;
+    width: 24px;
+  }
+}
+@media (max-width: 359px) {
+  .decision-intro > div {
+    flex-wrap: wrap;
+  }
+  .decision-intro span {
+    width: calc(100% - 80px);
+  }
+  .decision .s-segments button {
+    padding-inline: 7px;
+  }
+  .decision thead th {
+    line-height: 1.4;
+  }
+  .decision-controls button {
+    grid-template-columns: 5.5em 1fr 64px 13px;
+  }
+  .decision .r-card {
+    padding-inline: 10px;
+  }
+}

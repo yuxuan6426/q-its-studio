@@ -1,0 +1,147 @@
+{
+  "format": "qits.omit.audit.1",
+  "seed": 412601,
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "versions": {
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "node": "24.24.0"
+  },
+  "thresholds": {
+    "pair": 1e-11,
+    "compare": 1e-08,
+    "metricTolerance": 4e-12
+  },
+  "coverage": {
+    "reports": 18775,
+    "singles": 868,
+    "pairsChecked": 17716,
+    "pairsFound": 2103,
+    "excludedTrivialPairs": 7,
+    "separatedPairs": 2023,
+    "cases": 63,
+    "fullScores": 8,
+    "reducedScores": 47,
+    "gatesBefore": 868,
+    "gatesAfter": 608,
+    "transportedGateTypes": 17,
+    "singleCutoffTrials": 56,
+    "pairCutoffTrials": 364,
+    "negativeControlsRejected": 56
+  },
+  "verdicts": {
+    "original": 63,
+    "readout": 13434,
+    "equivalent": 2182,
+    "state": 462,
+    "process": 608,
+    "small": 2026
+  },
+  "maximumAbsoluteError": {
+    "processOverlap": 2.2582e-13,
+    "normalizedResidual": 2.9088e-14,
+    "traceDistance": 3.5527e-15,
+    "tv": 5.107e-15,
+    "output": 9.992e-15,
+    "optimizationOverlap": 1.3767e-14,
+    "crossingJointResidual": 0.0,
+    "nearBranchResidual": 2.5153e-17,
+    "cutoffResidual": 1.0048e-14
+  },
+  "maximumOptimizedResidual": 6.1087e-12,
+  "examples": {
+    "starter": {
+      "removed": [
+        1,
+        3
+      ],
+      "pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "verdict": "equivalent",
+      "residual": 0.0,
+      "stateDistance": 0.0,
+      "tv": 0.0
+    },
+    "hiddenBellPhase": {
+      "removed": [
+        2
+      ],
+      "pairs": [],
+      "verdict": "state",
+      "residual": 1.4142,
+      "stateDistance": 1.0,
+      "tv": 0.0
+    },
+    "zeroControl": {
+      "removed": [
+        0
+      ],
+      "pairs": [],
+      "verdict": "process",
+      "residual": 1.0,
+      "stateDistance": 0.0,
+      "tv": 0.0
+    },
+    "crossing": {
+      "removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "verdict": "readout",
+      "residual": 1.0,
+      "stateDistance": 0.70711,
+      "tv": 0.5
+    },
+    "nearPair0.98": {
+      "removed": [
+        0,
+        1
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "verdict": "equivalent",
+      "residual": 9.8e-12,
+      "stateDistance": 9.8e-12,
+      "tv": 4.802e-23
+    },
+    "nearPair1.02": {
+      "removed": [
+        0,
+        1
+      ],
+      "pairs": [],
+      "verdict": "small",
+      "residual": 1.02e-11,
+      "stateDistance": 1.02e-11,
+      "tv": 5.202e-23
+    }
+  }
+}

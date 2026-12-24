@@ -1,0 +1,160 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5"
+  },
+  "tolerance": 4e-11,
+  "counts": {
+    "operatorColumns": 104,
+    "pointIntervals": 52,
+    "circuits": 52,
+    "shots": 28672,
+    "classifications": 4,
+    "trainingAngles": 10,
+    "heldOutAngles": 2,
+    "freshAngles": 4
+  },
+  "controls": {
+    "rejectedArchives": 16,
+    "rejectedReports": 6,
+    "excludedTrainingSets": 5,
+    "splitChecks": 3,
+    "edgeFits": 8
+  },
+  "scanRMSE": {
+    "simZ": 0.015190689891289182,
+    "simX": 0.014508215547405626,
+    "deviceZ": 0.045989076019148825,
+    "deviceX": 0.045037443649226135
+  },
+  "classification": {
+    "simZ": {
+      "hits": [
+        512,
+        0
+      ],
+      "perClass": 512,
+      "accuracy": 0.5
+    },
+    "simX": {
+      "hits": [
+        478,
+        488
+      ],
+      "perClass": 512,
+      "accuracy": 0.943359375,
+      "classIntervals": [
+        [
+          0.9086366419,
+          0.9520929339
+        ],
+        [
+          0.9312006389,
+          0.9683005393
+        ]
+      ]
+    },
+    "deviceZ": {
+      "hits": [
+        512,
+        0
+      ],
+      "perClass": 512,
+      "accuracy": 0.5
+    },
+    "deviceX": {
+      "hits": [
+        475,
+        460
+      ],
+      "perClass": 512,
+      "accuracy": 0.9130859375,
+      "classIntervals": [
+        [
+          0.9019787978,
+          0.9471192972
+        ],
+        [
+          0.8692344473,
+          0.9217062439
+        ]
+      ]
+    }
+  },
+  "fit": {
+    "coefficients": [
+      0.4736181754114275,
+      -0.4705567541142739,
+      -0.022701322733200212
+    ],
+    "trainingRMSE": 0.01891706951802483,
+    "roots": [
+      128.68294851116525,
+      236.84107079255654
+    ],
+    "verificationOrder": [
+      120,
+      236.8,
+      128.7,
+      240
+    ],
+    "heldOutAngles": [
+      120,
+      240
+    ],
+    "heldOutValues": [
+      0.66796875,
+      0.69921875
+    ],
+    "heldOutPredictions": [
+      0.6892366302821037,
+      0.7285564746550253
+    ],
+    "heldOutFitRMSE": 0.025622498118138014,
+    "heldOutIdealRMSE": 0.0682197234241132
+  },
+  "fresh": {
+    "angles": [
+      [
+        120,
+        240
+      ],
+      [
+        128.7,
+        236.8
+      ]
+    ],
+    "absoluteErrors": [
+      [
+        0.083984375,
+        0.0537109375
+      ],
+      [
+        0.0087890625,
+        0.0166015625
+      ]
+    ],
+    "baseMAE": 0.06884765625,
+    "adjustedMAE": 0.0126953125,
+    "differenceAdjustedMinusBase": -0.05615234375
+  },
+  "maxAbsError": {
+    "CSV values": 3.3306690738754696e-16,
+    "X class Wilson": 1.1102230246251565e-16,
+    "batch RMSE": 8.847089727481716e-17,
+    "classification rates": 0.0,
+    "fit coefficients": 1.6653345369377348e-16,
+    "fit extrema": 2.220446049250313e-16,
+    "fresh MAE": 0.0,
+    "ideal and observed": 3.3306690738754696e-16,
+    "matched verification pairs": 0.0,
+    "native operator": 3.885780586188048e-16,
+    "native probability": 6.661338147750939e-16,
+    "pointwise Wilson": 2.220446049250313e-16,
+    "reported scan RMSE": 8.847089727481716e-17,
+    "train RMSE": 3.469446951953614e-18,
+    "unrounded crossing": 1.1102230246251565e-16
+  }
+}

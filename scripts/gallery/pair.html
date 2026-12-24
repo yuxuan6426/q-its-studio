@@ -1,0 +1,82 @@
+<section class="pair" id="phase" aria-labelledby="pair-title">
+  <div class="title">
+    <h2 id="pair-title">同样是 7 比 3，怎样看出差别？</h2>
+    <span class="hint">换个测量方向 · 本地理想预测</span>
+  </div>
+  <div class="pair-layout">
+    <div>
+      <p>沿用影片里的要求，请助教再改一次。</p>
+      <blockquote>保持这两个概率不变，把第二项相对第一项的相位改为 180 度，最后都测 Z。</blockquote>
+      <p>第二版多了一个 Z 门。先听两版，再试着把三条轨道逐一调到 X。换到第几条时，两侧的柱子才会分开？</p>
+      <div class="takes" aria-label="两份从编排台导出的谱面">
+        <div class="take">
+          <div class="row">
+            <h3><span class="label-a">A</span> 同相 0°</h3>
+            <span class="hint">4 个门</span>
+          </div>
+          <audio preload="metadata" controls aria-label="听 A 同相原谱" src="七比三同相.wav"></audio>
+          <div class="row">
+            <a href="七比三同相.html">拆开 A 试听 ↗</a><a href="七比三同相.json" download>下载 A 谱面</a>
+          </div>
+        </div>
+        <div class="take">
+          <div class="row">
+            <h3><span class="label-b">B</span> 反相 180°</h3>
+            <span class="hint">5 个门</span>
+          </div>
+          <audio preload="metadata" controls aria-label="听 B 反相原谱" src="七比三反相.wav"></audio>
+          <div class="row">
+            <a href="七比三反相.html">拆开 B 试听 ↗</a><a href="七比三反相.json" download>下载 B 谱面</a>
+          </div>
+        </div>
+      </div>
+      <p class="hint">
+        两段音频均由原谱按 ZZZ 导出，门序与状态共同影响声音。切换方向只改变理想预测。下载的 JSON
+        可以从编排台的「保存」窗口载入。
+      </p>
+      <details>
+        <summary>为什么图形能重合，声音却不同？</summary>
+        <p>
+          A、B 的 001 和 110 都占 70% 和 30%。测 Z 看不到两个分量之间的正负号。测 X
+          时，同一读数会收到两条路径的贡献。换一个符号，原来相长的地方变成相消。
+        </p>
+        <p>
+          在「拆开 B 试听」里关掉第 2 拍的 Z，改用 XXX 读出，核对它和 A 的末态。两版门的拍号仍有区别。
+        </p>
+      </details>
+    </div>
+    <div class="mix" id="mix">
+      <div class="row mix-heading">
+        <h3>测量方向</h3>
+        <div>
+          <button id="xxx" type="button">全测 X</button><button id="zzz" type="button">全测 Z</button>
+        </div>
+      </div>
+      <div id="axes">__AXES__</div>
+      <div class="chart">
+        <table>
+          <caption>
+            八个读数的理想概率
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">A 同相</th>
+              <th scope="col" id="basis">ZZZ</th>
+              <th scope="col">B 反相</th>
+            </tr>
+          </thead>
+          <tbody>
+            __BINS__
+          </tbody>
+        </table>
+        <div class="pair-result" role="status" aria-atomic="true">
+          <strong id="finding"></strong>
+          <p id="why"></p>
+        </div>
+        <div class="row discovered">
+          <span id="wins">找出 4 组能区分的方向</span><span id="found"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

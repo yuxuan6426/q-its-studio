@@ -1,0 +1,1267 @@
+{
+  "scope": "Synthetic inputs, automated checks and archived device and simulator counts. Verification does not submit jobs or involve people.",
+  "version": "2.0.0",
+  "content": "61b38047e12b7d4e132c3ef0fab383212c9f0c077b82289fc9f54f86a751cb5d",
+  "dataset": "qits.zz.20261223.1",
+  "archive": {
+    "total": {
+      "records": 369,
+      "shots": 182464
+    },
+    "hardware": {
+      "records": 233,
+      "shots": 116096
+    },
+    "simulation": {
+      "records": 136,
+      "shots": 66368
+    },
+    "withoutCounts": 25,
+    "fromConsole": 9
+  },
+  "runtime": {
+    "node": "v24.24.0",
+    "python": "Python 3.12.16",
+    "playwright": "1.63.0-alpha-2026-08-31",
+    "chromium": "153.0.8010.12",
+    "revision": "1243",
+    "axe": "4.14.1"
+  },
+  "physics": {
+    "archive": "20c2314439b63c4d7bde07f9e1ec495a4db0425993f0b717d603b7f0526b4da3",
+    "circuits": 10,
+    "angleDistributions": 273,
+    "faultDistributions": 8,
+    "transferDistributions": 4,
+    "wilson": [
+      0.33982112338883663,
+      0.5084815260288991
+    ],
+    "samplingThresholds": 129,
+    "tailAt9": 0.28798928653165673,
+    "comparisons": 431,
+    "maxAbsError": 5.551115123125783e-16
+  },
+  "trials": [
+    {
+      "name": "conservative",
+      "mode": "quick",
+      "answers": {
+        "observe": {
+          "claim": "open"
+        },
+        "reason": {
+          "why": "ambiguous"
+        },
+        "verify": {
+          "angle": "90",
+          "sawX": "1",
+          "revision": "distinct"
+        },
+        "swap": {
+          "flipped": "1",
+          "didFlip": "1",
+          "cause": "limited"
+        },
+        "debrief": {},
+        "transfer": {
+          "limit": "no",
+          "example": "anti",
+          "test": "XX",
+          "psi": "all",
+          "mix": "half"
+        }
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "localPrompt": "试着构造一种只需要硬币和两个记号的制备。它能复现哪些读数？",
+      "revision": "你保留了最初的判断。改变测量基后，原来相同的预言分开了。"
+    },
+    {
+      "name": "correction",
+      "mode": "full",
+      "answers": {
+        "observe": {
+          "claim": "same"
+        },
+        "reason": {
+          "why": "entangled"
+        },
+        "probe": {
+          "next": "fresh"
+        },
+        "forecast": {
+          "A": "none",
+          "B": "all",
+          "C": "half"
+        },
+        "verify": {
+          "angle": "90",
+          "sawX": "1",
+          "revision": "distinct",
+          "evidence": "phase"
+        },
+        "swap": {
+          "flipped": "1",
+          "didFlip": "1",
+          "cause": "limited"
+        },
+        "diagnose": {
+          "design": "ZX_right",
+          "expect": "one-half"
+        },
+        "debrief": {},
+        "transfer": {
+          "limit": "no",
+          "example": "anti",
+          "test": "XX",
+          "psi": "all",
+          "mix": "all"
+        }
+      },
+      "expected": [
+        true,
+        true,
+        false
+      ],
+      "actual": [
+        true,
+        true,
+        false
+      ],
+      "localPrompt": "两个人照着同一枚硬币记数，也总会相同。这条规则需要纠缠吗？",
+      "revision": "你修订了最初的判断。改变测量基后，原来相同的预言分开了。"
+    },
+    {
+      "name": "frequency",
+      "mode": "full",
+      "answers": {
+        "observe": {
+          "claim": "different"
+        },
+        "reason": {
+          "why": "difference"
+        },
+        "probe": {
+          "next": "fresh"
+        },
+        "forecast": {
+          "A": "none",
+          "B": "all",
+          "C": "half"
+        },
+        "verify": {
+          "angle": "90",
+          "sawX": "1",
+          "revision": "distinct",
+          "evidence": "phase"
+        },
+        "swap": {
+          "flipped": "1",
+          "didFlip": "1",
+          "cause": "broken"
+        },
+        "diagnose": {
+          "design": "ZX_right",
+          "expect": "one-half"
+        },
+        "debrief": {},
+        "transfer": {
+          "limit": "no",
+          "example": "both",
+          "test": "XX",
+          "psi": "all",
+          "mix": "half"
+        }
+      },
+      "expected": [
+        true,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        true
+      ],
+      "localPrompt": "把同一枚硬币分两批各抛 128 次，正面次数一定相等吗？",
+      "revision": "你修订了最初的判断。改变测量基后，原来相同的预言分开了。"
+    },
+    {
+      "name": "no-evidence",
+      "mode": "quick",
+      "answers": {
+        "observe": {
+          "claim": "open"
+        },
+        "reason": {
+          "why": "volume"
+        },
+        "verify": {
+          "angle": "90",
+          "sawX": "1",
+          "revision": "certain"
+        },
+        "swap": {
+          "flipped": "1",
+          "didFlip": "1",
+          "cause": "swap"
+        },
+        "debrief": {},
+        "transfer": {
+          "limit": "size",
+          "example": "same",
+          "test": "more",
+          "psi": "none",
+          "mix": "none"
+        }
+      },
+      "expected": [
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false,
+        false
+      ],
+      "localPrompt": "假如两种制备对四种读数的概率完全一样，多测几次还能区分它们吗？",
+      "revision": "这三种候选的差异在 X 基中可见。任意未知态还可能有未被测到的其他分量。"
+    }
+  ],
+  "challenges": {
+    "combinations": 432,
+    "grouping": "number of criteria met, from 0 to 3",
+    "expected": [
+      188,
+      192,
+      51,
+      1
+    ],
+    "actual": [
+      188,
+      192,
+      51,
+      1
+    ]
+  },
+  "promptFamilies": [
+    {
+      "key": "match",
+      "allowed": 4
+    },
+    {
+      "key": "entangled",
+      "allowed": 4
+    },
+    {
+      "key": "shape",
+      "allowed": 4
+    },
+    {
+      "key": "difference",
+      "allowed": 4
+    },
+    {
+      "key": "peak",
+      "allowed": 4
+    },
+    {
+      "key": "backend",
+      "allowed": 4
+    },
+    {
+      "key": "ambiguous",
+      "allowed": 4
+    },
+    {
+      "key": "volume",
+      "allowed": 4
+    },
+    {
+      "key": "vague",
+      "allowed": 4
+    }
+  ],
+  "tests": {
+    "passed": 276,
+    "checks": [
+      "archive · one count per original circuit result, separate hardware, simulation and missing results",
+      "the plain-language entangled pair example produces a verified two-wire Bell pair offline",
+      "selected drafts keep the author’s ordering, relative phase and readout across multiple edits",
+      "a model may encode the same state with reversed labels without redefining first and second",
+      "budgets cover Chinese prefixes, suffixes, inequalities and silent model violations",
+      "a feasible restricted synthesis rewrites CX into allowed gates and checks the resulting state",
+      "preparation and chosen readout axes are checked independently for text, targets and supplied circuits",
+      "a local readout, preserved wire and named pair cannot be replaced by an unrelated global model draft",
+      "quantitative preparation copy does not repeat a wrong fraction supplied by the explainer",
+      "a phase stated relative to the first named term survives two edits without a phase keyword",
+      "changing only readout never rearranges preparation. The explicit UI lock takes precedence",
+      "all returned circuits recompile on the declared physical pair and retain their shots",
+      "q1 q0 labels, first active wire and idle wire padding are distinct",
+      "native RZ round-trips every signed degree and preserves both quadratures",
+      "editor and compiler enforce wire, basis, angle, arity and depth limits",
+      "independent asymmetric readout flips and the two uint32 seed boundaries",
+      "of 820 words up to three quarter-turns or CZ, four match CNOT bits and only one preserves phase",
+      "state goals use relative phase and channel goals apply to all inputs independent of the display basis",
+      "blind hypotheses that coincide at ZZ separate at XX, XY or ZX",
+      "blind budget, hidden target, repeated settings and posterior threshold survive replay",
+      "one round can add less than shots times the one-outcome information and an observation may raise entropy",
+      "the gate at Wilson 0.80 admits 218 out of 256 and rejects 217, with no substitution for failed pairs",
+      "changing only the 360-degree repeat cannot move a fit or its residual",
+      "two-setting witness and four-setting CHSH preserve signs and conservative bounds",
+      "linear tomography retains nonphysical finite-sample eigenvalues even at unit Bell overlap",
+      "assignment correction uses earlier controls, stays on the simplex and can worsen a held case",
+      "ordered branches · preserve user order and verify mixed Pauli readouts directly from input weights",
+      "follow-up · distinguish absolute probabilities, relative weights, phase shifts and branch reorder",
+      "readout overrides retain other wires of the selected draft, explicit rest and global settings",
+      "resolvable tables · do not let a plausible model response hide a wrong order, phase, weight or an unmatched input",
+      "no silent reinterpretation of incompatible branch constraints, invalid weights, partial gate edits or questions",
+      "implicit branches · reject model contradictions and label compatible inferences",
+      "table import · relative weights and angles round trip in order, reject hidden support",
+      "unresolved cardinality · never silently turn three outcomes into two, eight, or an arbitrary edit",
+      "switching levels preserves each unfinished attempt and isolates the creator settings",
+      "12 starters need work, all 12 hint paths and reference circuits reach the stated kets and readout",
+      "matching probability bars alone cannot solve phase, cluster, or unequal-weight puzzles",
+      "probability and overlap have distinct cutoffs at TV 1e-7 and infidelity 1e-9",
+      "exact output and overlap do not waive edit, gate, readout, locality or depth rules",
+      "trail replay validates every earned puzzle and rejects inconsistent assistance or a forged badge",
+      "a replay prefers less assistance, then fewer gates at equal assistance, without erasing the best",
+      "Pauli moments recover the noisy four-cell law of all 15 hypotheses in all nine bases",
+      "a binomial parity oracle independently checks expected full-round information at two priors",
+      "all 4^9 ordered outcomes expose information missed by parity in the local-fault challenge",
+      "fixed policies replay 256 black boxes and their 896 posterior updates before revealing each target",
+      "a replay branch discards later evidence and keeps the seed, first two rounds and hidden target",
+      "a wrong answer at 95.55% and a correct answer with weak support both fail",
+      "each native task has an in-budget phase counterexample passing every probability check",
+      "persistent game progress rejects duplicate wins, forged paths and wrong-phase native completions",
+      "no single Pauli setting repeated for all three rounds can distinguish all four Bell labels",
+      "configuration is optional and only accepts a direct HTTPS base URL without embedded credentials",
+      "36 allowed questions, each isolated to its reason and never containing a result",
+      "wrong topic, invented counts, imperative, leaks, oversized or malformed data, transport failure fall back",
+      "both time limit and user navigation abort upstream and retain local hints",
+      "Python score-v1 validation, physical readout and compiler encoding use offline fixtures",
+      "a client can arrange, reverify compilation, queue, reconnect and reconstruct the same experiment",
+      "all composer endpoints require same-origin JSON and bounded requests before any work",
+      "model structure excludes unsupported goals, misleading observations and unsolicited text",
+      "one validation retry fixes an invalid draft, rejects repeated invalid drafts and preserves constraint feedback",
+      "the server can only offer an explanation in hint mode or the actual repaired score in tune mode",
+      "unavailable model, transport failure, oversize, timeout and cancellation leave the local planner usable",
+      "local drafts respect width, probabilities, phases, link budgets and question-only intent",
+      "a valid model proposal cannot silently replace a clear target, change frozen logic or answer a question by editing",
+      "compiler sessions deduplicate equivalent work and reject a candidate with a hidden phase error",
+      "compiler startup failure falls back to a verified local program",
+      "installed local compiler SDKs pass independent matrix verification over the HTTP contract",
+      "the actual Python subprocess keeps ascending physical readout separate from logical SWAP labels",
+      "invalid run parameters, mismatched unitaries and unverified compiler fields never reserve budget",
+      "composer and bench share a single dispatch slot, id namespace and hardware allowance",
+      "all six widths and shot settings round-trip through noiseless and profile-based simulator receipts",
+      "offline examples, question-only hints and local SWAP edits retain the original score",
+      "phase units, explicit gate counts and negative or contradictory probabilities are handled before editing",
+      "leaving the page aborts its model transport and releases the request slot",
+      "one through six wires preserve all GHZ components, marginal purity and parity fringes",
+      "Q0 is the low bit, Y readout sees the sign of i and CP acts only on 11",
+      "one phase across every input column rejects false CNOT and accepts global sign changes",
+      "drag collisions are atomic and reservations include the interior of a connector",
+      "incomplete links preview safely and repair preserves every note including the last beat",
+      "simplification can cross independent gates, never a dependent gate or a reversed control",
+      "all 17 symbols round-trip through the editor and executable QASM with X and Y readout",
+      "editor limits and the static one-register QASM subset reject malformed instructions",
+      "six-wire routing produces physical swaps, final layout and sorted measurement lines",
+      "raw counts recover logical labels for all 873 layouts from one through six wires",
+      "native validation rejects a missing wire, invalid layout, non-neighbor CZ and illegal parameters",
+      "a local report distinguishes logical sampling from a physical permutation and rejects altered results",
+      "asymmetric readout and deterministic sampling have the right mass at both seed limits",
+      "size limits take precedence over every optimization objective and guard remote requests",
+      "without optional SDKs the compiler validates input, ranks local decompositions and shuts down",
+      "QASM annotations recover long scores only when the executable instructions agree",
+      "600 fixed mixed scores survive draft repair, LF and CRLF QASM exports without losing timing",
+      "study · analytic parity readout and balanced, constant Z rule",
+      "study · independently tally each of 256 rules against each measured basis and batch",
+      "study · missing batches retain QCIS, unsorted paths and null results",
+      "study · reports isolate the archive, pin both scores, reject malformed rules and altered counts",
+      "positive and negative GHZ differ in X parity for every width",
+      "a general one-copy measurement may outperform every product Pauli basis",
+      "identical preparations keep their equal prior, regardless of original readout choices",
+      "two independent samples use a fixed ideal decision, and both reports replay from seed",
+      "nearly parallel states use the stable pure-state bound",
+      "incomplete or mismatched preparations, seeds, states and counts are not classified",
+      "the score chart can round-trip exact ratios, percent values, relative phases and very small amplitudes",
+      "Z histograms do not certify phases, rotations of the whole state are immaterial, and non-Z axes remain explicit",
+      "sparse, single-excitation, product and complex states recompile to editable circuits on 1–6 wires",
+      "unused controls vanish and a 1:2:1 trio costs the same number of CZs with idle wires",
+      "limits, gate locks, and the 64-note cap never silently change a target",
+      "prepare accepts bounded same-origin typed sketches only and operates with no optional compiler",
+      "optional Qiskit StatePreparation candidates agree with independent target amplitudes",
+      "duet · a phase mark can precede the first visible probability change",
+      "duet · distinguish path, input fidelity, readout and process, and never replace incomplete gates",
+      "duet · the optimized version shares a final unitary even if intermediate readings differ",
+      "duet · structural gate equality and a stable small-angle threshold",
+      "gaps · six examples, every completion, every valid export and hints from each partial assignment",
+      "gaps · replay arbitrary blank positions, shuffled choices and unsorted source with an X/Y readout",
+      "gaps · distinguish phase-only mismatches, small magnitude errors and approximate solutions",
+      "gaps · no unbounded search, impossible targets, identical choices, incompatible footprints or unfinished control",
+      "gaps · short chord playback is repeatable, stereo, bounded and sensitive to relative phase",
+      "loopback server only exposes its release assets and neutral health information",
+      "loopback endpoint has a strict schema and degrades after the request cap",
+      "two H gates recombine both paths. Only the three interior cuts can change that result",
+      "a fixed phase offset requires a signed compensation, including Y readout",
+      "measuring every wire then forgetting the result differs from ignoring one wire",
+      "GHZ coherence is hidden from Z but changes the parity in X",
+      "all 64 complex paths export in logical bit order and reconstruct the readout",
+      "phase insertion respects beat collisions and preserves the original score",
+      "unfinished, overflowing or out-of-range edits cannot become experiments",
+      "all 9 initial reasons create distinct prompts, preserving claims and corrections",
+      "four probes, all 64 X-basis predictions and all nine revision pairs",
+      "all four causal judgments and 20 follow-up plans have deterministic feedback",
+      "432 synthetic challenge combinations scored against independent three-axis rubric",
+      "quick and full routes can resume independently, with locked history",
+      "empty, incomplete, and out-of-order actions never count as submissions",
+      "changing an angle or label must have actually visited the required control",
+      "versions, extra fields, mismatched reasons, early disclosure and arbitrary content fail validation",
+      "restart archives up to 12 previous attempts, never touches the other path",
+      "both exports allow independent replay, including negative cases and changed records",
+      "a chosen starting note can be extended on any control, preserving all prior beats",
+      "a control and its target need not use adjacent or identical physical wires",
+      "two-branch continuations can change the leading wire, weights and relative phase without erasing a block",
+      "one-parameter curves agree at non-grid angles for all four gates through a nontrivial suffix",
+      "overlap ties close to one do not hide an exact solution with smaller total variation",
+      "a tuned note preserves non-multiple widths and identifies duplicate rotary gates on replay",
+      "inapplicable and out-of-domain changes are never accepted",
+      "a local stereo export is a reproducible single loop including empty bars",
+      "the pitch bank ignores global phase and distinguishes signed relative phases and basis changes",
+      "a gate-only track has silence on empty beats and skips unconnected drafts",
+      "clock position survives stutters, pause offsets, and wrapping at the final frame",
+      "all Pauli products on GHZ agree with X/Y parity and Z selection rules",
+      "the rightmost factor acts on Q0, also for nonpalindromic products and Y signs",
+      "five-wire readouts distinguish the preparation from a hypothetical measurement",
+      "marginal events and mean signs use the actual integer counts",
+      "ideal proof cards refuse counterfactual edits, noisy observations, conditions and ambiguity",
+      "an explainer can select a verified next experiment but cannot change the numeric answer or the circuit",
+      "pure questions never become replacement drafts, and explicit readout or weighting requests still edit",
+      "common phrasings, formula notation, hypothetical X readout and explicit equalities",
+      "incomplete and out-of-range Pauli requests clarify the input without guessing a number",
+      "omissions preserve the clock, readout and original gates and sort by beat then wire",
+      "the ideal output, zero-input state, and whole transform answer different questions",
+      "a gate can cross a touching operation in one orientation but not in the other",
+      "shared and interleaved suggestions do not give permission to delete their union",
+      "tiny residuals remain visible when squared overlap rounds to one",
+      "no dangling, repeated, out-of-range or nonintegral gate IDs",
+      "omission questions open an experiment while commands stay with the assistant",
+      "personal addresses accept HTTPS compatible domains, normalize suffixes and separate credentials",
+      "model list is bounded, does not pass through cookies, redirects, upstream messages or echoed keys",
+      "the selected personal model is used once and no platform response is trusted as markup",
+      "browser discards incomplete or contradictory status instead of trusting a partial proxy response",
+      "exact two-batch model retains rare outcomes beyond the visible 24 bins",
+      "10 whitelisted archives, immutable, all cells including missing outcomes",
+      "analytical endpoints and 45 degrees retain the sign of interference",
+      "historical 176 batch statistics survive swapping labels",
+      "two simplified mechanisms are indistinguishable on ZZ and XX parity, not Q1 on X",
+      "offline HTML · single viewer with matching CSP, hashed code separate from the JSON slot",
+      "offline HTML · every sample and puzzle carries only a reproducible, anonymous payload",
+      "offline HTML · separate configured readouts from the two prepared states",
+      "offline HTML · reject extra fields, open controls, conflicting records and duplicate data blocks",
+      "offline HTML · CLI reads only the data, reports corrupt counts and does not execute page scripts",
+      "hidden or disconnected tabs pause queued reads and perform just one when visible again",
+      "one timer replaces earlier reads; closing prevents stale callbacks and detaches listeners",
+      "truth table · an output phase invisible on every bit string becomes visible with one +",
+      "one-hot superposition probes · complete coverage, coherent column sums and little-endian input gates",
+      "input insertion · preserve occupied beats, compact only if needed, never truncate",
+      "portable input evidence · reject changed selection, ordering, basis, table, or fabricated gate",
+      "controlled-flip archive · keep primary and subsequent diagnostic separate and apply the fixed XX rule",
+      "sign records · validate batch order, exact QCIS, wires, raw words and timestamps",
+      "a portable score preserves its audible arrangement and creative goal without other browser state",
+      "legacy sheets have no playback overrides and invalid additions cannot enter projects",
+      "public origin, copied settings and budget bounds fail closed",
+      "published health and capabilities honour the TLS proxy, same origin and isolated cookie",
+      "model, simulator and hardware counters persist across restarts, deduplicate and isolate receipts",
+      "a queued QPU job leaves simulation usable by another visitor without charging rejected requests",
+      "clearing cookies and rotating IPv6 addresses cannot bypass the network or site gates",
+      "a rejected arrangement does not double the shared charge or debit local compilation",
+      "recovery · synthetic device sheet restores reversed pair headers, without copying a request id",
+      "recovery · unsorted three-wire path composed with final layout, all eight basis words",
+      "recovery · reject changed headers, missing or corrected probabilities, mismatched shot counts",
+      "recovery · anonymous drafts recompile from each bench and reject forged mappings or extra fields",
+      "recovery · ticket ring by request id, separate benches, no duplicate for an active equivalent",
+      "command line retains the original report check and rejects unrelated files",
+      "the editor, native compilation, two-wire and multi-wire trials use their own verification rules",
+      "even a phase-only difference is retained by the interference report",
+      "readout ranking, ideal rule and both raw samples replay as one unit",
+      "single rows, filtered archives and both tomography estimates require the actual bundled observations",
+      "Frobenius projection shifts active eigenvalues and preserves complex eigenspaces",
+      "all 16 Pauli cells retain four contributing operators, including zero-valued expectations",
+      "nine-basis hardware and simulator fits project to different ranks without changing raw data",
+      "signed CHSH uses cos(a−b) at every integer degree and subtracts the fourth signed correlation",
+      "all six held-out estimates mix probabilities and preserve the hardware XX regression",
+      "interior correction weights can be better than both endpoints",
+      "conditional frequencies use the designated wire, two preparations and each batch shot count",
+      "reject mismatched calibration sources, out-of-range weights and missing preparations",
+      "the six fixed labels require all held rows in order and distinct conditional inputs",
+      "independent rotation batches · fixed classifier, uncorrected counts, recoverable one-wire records",
+      "rotation fit · hold out the two ideal solutions, use only ten training settings and score fresh samples",
+      "rotation fit · round half up, require two distinct intersections, reject flat or missing training data",
+      "rotation archive · chronology, angle order, native programs and held-out verification are enforced",
+      "stabilizer translation preserves the single-qubit matrix up to a single global phase",
+      "workbench and composer export what each simulator actually receives",
+      "reader accepts only the complete table with the correct original task and column order",
+      "live catalog caches a free-only snapshot and the reader preserves a numeric 64-bit task ID",
+      "unavailable catalog does not produce login storms or forward tokens through redirects",
+      "an expired read session can renew without resubmitting or relogging in a loop",
+      "only an explicit execution failure finishes a failed run; other service errors can retry",
+      "service restart resumes a bound receipt once with no second submission or charge",
+      "misbound receipt is never queried after interruption",
+      "a transient read failure does not occupy a different simulator or requeue a circuit",
+      "a long hardware wait survives the former timeout and keeps its original budget",
+      "closing mid-read cannot let an old callback overwrite the next writer",
+      "browser slows status requests progressively on long queues",
+      "the eight fixed circuits are grouped by receipt and pre-registered order",
+      "console exports and SDK rows preserve actual execution and retrieval order independently",
+      "missing counts stay absent and malformed time, order or counts fail closed",
+      "time series · accept only nonempty, contiguous arrays with valid Beijing instants and numeric qubits",
+      "time series · replay every verified prefix, reject rounding noise on exact fields and invalid histories",
+      "idempotent loads, no shared references, no creation until first choice",
+      "recover corrupt primary; never copy unreadable bytes over good backup",
+      "corrupt, future-version and oversized local data are preserved verbatim",
+      "two open pages, a backup-write race, and a primary-write race detect visible conflicts",
+      "temporary storage failure and quota errors are recoverable",
+      "an abort invalidates the captured request before synchronous abort listeners run",
+      "cloud bridge validates device, mapping, calibration and terminal states using only an offline SDK",
+      "every integer phase and the longest two-axis compilation fit the Python bridge contract",
+      "cloud settings require a local runtime, interface and explicit hardware ceiling",
+      "no invalid device, custom text, noise, gate or shot setting reaches the queue",
+      "one active job per ledger, one debit per id, stable replay after a clean restart",
+      "closing while a task is running keeps the writer lease until the final callback",
+      "a public shutdown keeps the sole writer until both independent runners have finished",
+      "a write error during shutdown releases the lease exactly when the runner stops",
+      "an interrupted process releases its lease and its waiting job cannot be dispatched again",
+      "a damaged ledger disables submissions rather than clearing previous usage",
+      "daily capacity resets at midnight in China, and later completion retains the submission date",
+      "simulation/day cap, active rejection and ambiguous completion use distinct outcomes",
+      "HTTP cloud receipt survives a new service and the original browser can disconnect",
+      "the real local subprocess exchanges only a compiled circuit, stage updates and counts",
+      "studio APIs enforce the same origin, JSON and byte limits before model or device use",
+      "guide request context is computed from a validated design or an exact archived record",
+      "guide suggestions always resolve to a concrete, different allowed circuit",
+      "guide discards invented results, disallowed actions and unsupported upstream formats",
+      "guide timeouts and navigation cancellation keep a local explanation",
+      "guide preserves ordinary quantum notation and angles in questions",
+      "fabricated observations and conclusive claims fall back to reproducible guidance",
+      "a third simultaneous guide request stays local and slots reopen after completion",
+      "sweep · fixed gates become knobs without a change to the default experiment",
+      "sweep · both roots, periodic representatives and an unreachable boundary retain the source",
+      "sweep · changing the basis reveals the effect of a relative phase with independent Y signs",
+      "sweep · adaptive witnesses match every measured Pauli for a six-wire noncommuting score",
+      "sweep · local trial and CSV retain all counts, Wilson bounds and exact subseeds",
+      "sweep · strict validation rejects unsupported programs, empty masks and bad numeric fields",
+      "sweep · typed assistant requests and follow-ups use explicit gates, masks and signed Pauli goals",
+      "the pulse tape packs independent gates while a CZ phase becomes visible only after rotation",
+      "virtual exchange, chain routing, controlled phase, basis rotation and idle padding have distinct origins",
+      "signed RZ changes phase before a final Y-basis measurement turns it into a population",
+      "decode is a bijection for every final layout of one to six wires on nonmonotone paths",
+      "virtual swaps relabel outputs only. Idle pulses still act on the initial physical positions",
+      "parallel layers respect wire dependencies even for long chains with repeated routing",
+      "invalid read words, paths, layouts, incomplete operations and stale depth are rejected",
+      "an optimized Qiskit replay retains unequal branch weights under both output permutations"
+    ]
+  },
+  "browser": {
+    "suites": {
+      "lesson": 6,
+      "studio": 26
+    },
+    "flows": [
+      "full-desktop",
+      "quick-mobile-offline",
+      "responsive-focus",
+      "guarded-tutor",
+      "separate-pages",
+      "no-storage",
+      "listen-save",
+      "draw-and-restore",
+      "choose-and-count",
+      "guided-pairs",
+      "phase-examples",
+      "six-wire",
+      "continue-and-tune",
+      "recovery-offline",
+      "decision-lab",
+      "mission-restore",
+      "assistant-studio",
+      "fill-home",
+      "before-load",
+      "sweep-lab",
+      "sweep-assistant",
+      "ry-replication",
+      "multi-branches",
+      "duet-studio",
+      "truth-lab",
+      "input-route",
+      "omit-editor",
+      "actual-time",
+      "trial-small",
+      "offline-status",
+      "slow-tune",
+      "pocket-files"
+    ],
+    "viewCount": 102,
+    "scans": 93,
+    "checks": [
+      {
+        "tag": "01-home",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "02-read-chart",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 13
+      },
+      {
+        "tag": "03-reason",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "04-preparations",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "05-circuit",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "06-forecast",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "07-basis",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "08-proof",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 14
+      },
+      {
+        "tag": "09-xx",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "10-hardware",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "11-diagnose",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "12-evidence",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "12-sampling",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "13-transfer",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "14-summary",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "15-manual",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "16-archive",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "17-record",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "18-notebook",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "19-mobile",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "20-mobile-xx",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "21-mobile-swap",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "22-mobile-evidence",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "23-mobile-transfer",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "24-mobile-summary",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "width-320",
+        "width": 320,
+        "height": 720,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "width-360",
+        "width": 360,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-390",
+        "width": 390,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-600",
+        "width": 600,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-671",
+        "width": 671,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-768",
+        "width": 768,
+        "height": 720,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "width-861",
+        "width": 861,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-1024",
+        "width": 1024,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-1280",
+        "width": 1280,
+        "height": 720,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "width-1366",
+        "width": 1366,
+        "height": 720,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-1536",
+        "width": 1536,
+        "height": 960,
+        "rulesPassing": null
+      },
+      {
+        "tag": "width-1920",
+        "width": 1920,
+        "height": 960,
+        "rulesPassing": null
+      },
+      {
+        "tag": "25-projector",
+        "width": 1280,
+        "height": 720,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "26-tutor",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "studio-open",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "studio-audio",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "studio-paint",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "studio-two-peaks",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "studio-classify",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-classification-record",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "assistant-hardware",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "guided-pair-small",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "studio-cloud-pair",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "studio-readout-yxx",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-six-wire",
+        "width": 1280,
+        "height": 800,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "studio-six-cost",
+        "width": 1280,
+        "height": 800,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "studio-continue",
+        "width": 360,
+        "height": 800,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "studio-retune",
+        "width": 360,
+        "height": 800,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "studio-recovery",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "studio-duplicate",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "studio-phase-study",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-control",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "studio-puzzles",
+        "width": 1280,
+        "height": 900,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "studio-unconnected",
+        "width": 1280,
+        "height": 900,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "studio-assistant-edit",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "studio-assistant-follow",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "studio-assistant-observe",
+        "width": 1440,
+        "height": 900,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "studio-gaps",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "studio-gap-win",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "studio-gap-phase",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-set-gap",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "studio-reading",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "studio-recover-before",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "studio-sweep-trial",
+        "width": 1320,
+        "height": 920,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-sweep-compare",
+        "width": 1320,
+        "height": 920,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-sweep-prompt",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-sweep-witness",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 23
+      },
+      {
+        "tag": "studio-ry-grid",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "studio-ry-proof",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "studio-ry-circuit",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 16
+      },
+      {
+        "tag": "branch-goals",
+        "width": 1440,
+        "height": 960,
+        "rulesPassing": 17
+      },
+      {
+        "tag": "branch-follow",
+        "width": 1440,
+        "height": 960,
+        "rulesPassing": 29
+      },
+      {
+        "tag": "studio-duet",
+        "width": 1366,
+        "height": 900,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "sign-physical",
+        "width": 1366,
+        "height": 900,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "sign-inputs",
+        "width": 1366,
+        "height": 900,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "sign-ideal",
+        "width": 1366,
+        "height": 900,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "sign-details",
+        "width": 1366,
+        "height": 900,
+        "rulesPassing": 16
+      },
+      {
+        "tag": "input-medium",
+        "width": 960,
+        "height": 768,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "input-roundtrip",
+        "width": 960,
+        "height": 768,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "omit-single",
+        "width": 1366,
+        "height": 930,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "omit-partner",
+        "width": 1366,
+        "height": 930,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "omit-find-CX",
+        "width": 1366,
+        "height": 930,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "omit-find-Z",
+        "width": 1366,
+        "height": 930,
+        "rulesPassing": 21
+      },
+      {
+        "tag": "omit-small",
+        "width": 320,
+        "height": 740,
+        "rulesPassing": 20
+      },
+      {
+        "tag": "device-start",
+        "width": 1366,
+        "height": 940,
+        "rulesPassing": 25
+      },
+      {
+        "tag": "device-start-small",
+        "width": 320,
+        "height": 720,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "device-frequencies",
+        "width": 320,
+        "height": 720,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "tune-320",
+        "width": 320,
+        "height": 568,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "tune-390",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 27
+      },
+      {
+        "tag": "status-connected",
+        "width": 1200,
+        "height": 800,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "status-offline",
+        "width": 320,
+        "height": 660,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "slow-tune-retained",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 26
+      },
+      {
+        "tag": "offline-song",
+        "width": 1320,
+        "height": 925,
+        "rulesPassing": 19
+      },
+      {
+        "tag": "offline-gaps",
+        "width": 320,
+        "height": 690,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "offline-puzzle",
+        "width": 320,
+        "height": 690,
+        "rulesPassing": 22
+      },
+      {
+        "tag": "offline-experiment",
+        "width": 1280,
+        "height": 880,
+        "rulesPassing": 24
+      },
+      {
+        "tag": "offline-data-mobile",
+        "width": 390,
+        "height": 844,
+        "rulesPassing": 25
+      }
+    ],
+    "flagsForManualReview": [
+      "color-contrast",
+      "label-content-name-mismatch"
+    ],
+    "violations": [],
+    "errors": [],
+    "externalRequests": [],
+    "exports": [
+      {
+        "mode": "full",
+        "steps": 9,
+        "dimensions": [
+          true,
+          true,
+          true
+        ],
+        "sha256": "154cdb19c4615d075c06fc3547f4b147267051dbfa3997ed8eaeae96c9b7a2a8"
+      },
+      {
+        "mode": "quick",
+        "steps": 6,
+        "dimensions": [
+          false,
+          false,
+          false
+        ],
+        "sha256": "2f6ef2a54e563050a45b0866c507eb3adf731f4ec0c2ab9b13c1bbfb187d5675"
+      }
+    ]
+  },
+  "limitations": [
+    "No learning efficacy estimates",
+    "No unobserved physical measurement inferred",
+    "Automated accessibility checks have limited coverage",
+    "Only the pinned Chromium runtime was exercised"
+  ]
+}

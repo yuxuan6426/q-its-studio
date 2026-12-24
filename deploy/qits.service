@@ -1,0 +1,33 @@
+[Unit]
+Description=Q-ITS public service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=qits
+Group=qits
+WorkingDirectory=/srv/qits/current
+EnvironmentFile=/srv/qits/secrets/public.env
+Environment=HOME=/srv/qits/state
+Environment=PATH=/srv/qits/runtime/conda/bin:/usr/bin:/bin
+Environment=PYTHONNOUSERSITE=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=OMP_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1
+UMask=0077
+ExecStart=/srv/qits/runtime/conda/bin/node server/start.mjs --public
+Restart=on-failure
+RestartSec=5
+KillMode=mixed
+TimeoutStopSec=11100
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+NoNewPrivileges=true
+ReadWritePaths=/srv/qits/state
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

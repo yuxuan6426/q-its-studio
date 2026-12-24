@@ -1,0 +1,8 @@
+# Optional second compiler for local comparison. CQLib is installed by the cloud target.
+qiskit==2.6.3
+numpy==2.5.5
+scipy==1.18.1
+rustworkx==0.18.1
+dill==0.4.1
+stevedore==5.10.0
+typing-extensions==4.16.0

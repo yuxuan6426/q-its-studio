@@ -1,0 +1,43 @@
+# Q-ITS · Quantum Inquiry Tutoring Studio
+
+> Offline-first quantum circuit studio, phase-and-basis inquiry lab, and reproducible Tianyan-176 hardware archive (`Apache-2.0`). Compose 1–6 qubit circuits beat by beat in the browser without API keys, verify natural-language edits with local state-vector checks, export standalone single-file HTML experiments, and recompute archived simulator and hardware raw counts offline.
+
+## Live Surfaces
+
+- Hosted Interactive Studio: https://qits.yuxuan.wiki/#play
+- Interactive Product Site (GitHub Pages, ZH/EN, Light/Dark): https://yuxuan6426.github.io/q-its-studio/
+- Public Source Repository: https://github.com/yuxuan6426/q-its-studio
+- Latest Release: https://github.com/yuxuan6426/q-its-studio/releases
+
+## Start Here
+
+- [Chinese README](https://github.com/yuxuan6426/q-its-studio/blob/main/README.md): Product overview, hands-on workflows, hardware findings, AI-native prompts, and quick start.
+- [English README](https://github.com/yuxuan6426/q-its-studio/blob/main/README.en.md): Full English counterpart with equal structure and links.
+- [AGENTS.md](https://github.com/yuxuan6426/q-its-studio/blob/main/AGENTS.md): Concise operating rules, workspace map, and task routing for coding agents.
+- [Quick Start (ZH)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/quickstart.md): Step-by-step isolated Conda build and loopback launch.
+- [Quick Start (EN)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/quickstart.en.md): English local setup and troubleshooting.
+
+## Agent Reuse & Automation Chains
+
+- [Agent Reuse Handbook (ZH)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/agent-reuse.md): Complete guide to driving Q-ITS via CLI, local HTTP API, `qits.edit.2` score JSON, Tianyan archive JSON, and reusable TypeScript modules.
+- [Agent Reuse Handbook (EN)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/agent-reuse.en.md): English guide to all four agent reuse chains and copyable prompts.
+- [Offline Verification](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/offline-checks.md): Zero-key recomputation of 18+ exported JSON and standalone pocket HTML formats via `tools/check-report.mjs`.
+- [Architecture & Data Boundaries (ZH)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/engineering.md): Isolated runtime layout, optional LLM/Tianyan boundaries, and offline cache rules.
+- [Architecture & Data Boundaries (EN)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/engineering.en.md): English architecture, API boundaries, and verification prerequisites.
+
+## Reproducible Datasets & Score Schemas
+
+- [Phase Score Example A (`qits.edit.2`)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/examples/phase-a.json): 3-qubit 70/30 in-phase score importable directly into the composer.
+- [Phase Score Example B (`qits.edit.2`)](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/examples/phase-b.json): 3-qubit 70/30 180-degree relative-phase counterpart.
+- [Truth-Table Phase Study Archive](https://github.com/yuxuan6426/q-its-studio/blob/main/src/content/sign-study.json): Archived `tianyan_sw` simulator and `tianyan176` raw counts and QCIS instructions.
+- [RY Rotation Study Archive](https://github.com/yuxuan6426/q-its-studio/blob/main/src/content/ry-study.json): Archived 120° vs 240° single-qubit Z/X scan counts on simulator and `tianyan176`.
+- [Guided Lesson Archive](https://github.com/yuxuan6426/q-its-studio/blob/main/src/content/runs.json): 10 archived ZZ runs across 5 Tianyan backends with SHA-256 provenance.
+- [Data Provenance & Formulas](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/data.md): Exact gate definitions, basis-rotation equations, and statistical bounds.
+
+## Core Code & CLI Entrypoints
+
+- [Isolated Environment CLI](https://github.com/yuxuan6426/q-its-studio/blob/main/scripts/isolated.sh): Manages Node 24 / Python 3.12 runtime, builds, offline samples, gallery, and 13 numerical audits.
+- [Offline Report Verifier](https://github.com/yuxuan6426/q-its-studio/blob/main/tools/check-report.mjs): Standalone Node 24 CLI to verify JSON reports and single-file HTML experiments.
+- [Loopback Server & API](https://github.com/yuxuan6426/q-its-studio/blob/main/server/app.mjs): Exact HTTP endpoints (`/api/health`, `/api/capabilities`, `/api/resources`, `/api/compile`, `/api/prepare`, `/api/arrange`, `/api/guide`).
+- [Blueprint SVG Generator](https://github.com/yuxuan6426/q-its-studio/blob/main/scripts/diagram.mjs): Deterministic generator for all 8 bilingual light/dark pure-vector Swiss Blueprint SVGs.
+- [License & Third-Party Notices](https://github.com/yuxuan6426/q-its-studio/blob/main/LICENSE): Apache-2.0 license, `NOTICE`, and `THIRD_PARTY_NOTICES.md`.

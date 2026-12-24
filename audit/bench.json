@@ -1,0 +1,575 @@
+{
+  "format": "qits.bench.audit.2",
+  "scope": "offline, archived counts and deterministic synthetic inputs only",
+  "canonicalArchiveSha256": "b39fab8f6b76229847c374759ed8abbc263cd7439513f5498e8751f0a557ea11",
+  "localLibraries": {
+    "numpy": "2.5.5",
+    "cqlib": "2.0.0"
+  },
+  "tolerances": {
+    "numeric": 2e-11,
+    "simplex": 2e-08,
+    "integerCounts": 0,
+    "sdkDumps": "2e-12 + 2.5e-11 per RZ gate"
+  },
+  "success": {
+    "tianyan176": {
+      "batches": 20,
+      "circuits": 95,
+      "shots": 45568
+    },
+    "tianyan_swn": {
+      "batches": 2,
+      "circuits": 10,
+      "shots": 5120
+    },
+    "tianyan_sw": {
+      "batches": 8,
+      "circuits": 51,
+      "shots": 23552
+    }
+  },
+  "failedCircuitsWithoutCounts": 4,
+  "generated": {
+    "circuits": 125,
+    "reorderedSdkWires": 54,
+    "signedAngles": 721,
+    "extraHermitian": 48,
+    "challengeExamples": 8
+  },
+  "blind": {
+    "distinctRoundCountsAcrossSettings": 5814,
+    "rounds": 896,
+    "paths": 256,
+    "hypotheses": 15,
+    "basisDistributions": 135
+  },
+  "negativeControlsRejected": [
+    "swap 01 and 10",
+    "halve witness margin",
+    "drop last CHSH minus",
+    "include 360 degrees in fit",
+    "clip negative eigenvalue",
+    "use target as corrected estimate",
+    "accept CNOT by truth table",
+    "multiply single gain by shots"
+  ],
+  "statistics": {
+    "screening": {
+      "1-7/basis": 0.877856712,
+      "1-7/control": 0.815794823,
+      "1-8/control": 0.785669698,
+      "20-26/basis": 0.868798485,
+      "20-26/control": 0.846464165,
+      "21-26/basis": 0.939558393,
+      "21-26/control": 0.828863941,
+      "31-37/control": 0.760198055,
+      "32-37/control": 0.024159813,
+      "57-63/control": 0.466234694,
+      "tianyan_swn/control": 0.692448982,
+      "tianyan_sw/basis": 0.985216144,
+      "tianyan_sw/control": 0.970863044
+    },
+    "witnessMinusThenPlus": {
+      "1-7": [
+        [
+          -0.359375,
+          -0.599455698
+        ],
+        [
+          -0.40625,
+          -0.646330698
+        ]
+      ],
+      "20-26": [
+        [
+          -0.24609375,
+          -0.486174448
+        ],
+        [
+          -0.171875,
+          -0.411955698
+        ]
+      ],
+      "tianyan_sw": [
+        [
+          2.0,
+          1.759919302
+        ],
+        [
+          2.0,
+          1.759919302
+        ]
+      ]
+    },
+    "chsh": {
+      "20-26": {
+        "S": -0.53515625,
+        "margin": 0.398245128
+      },
+      "tianyan_sw": {
+        "S": 2.83203125,
+        "margin": 0.563203661
+      }
+    },
+    "fits": {
+      "20-26/fringe": {
+        "center": -0.025065104,
+        "amplitude": 0.324020047,
+        "peak": 145.166586557,
+        "repeat": -0.015625,
+        "rms": 0.042545944
+      },
+      "20-26/ramsey": {
+        "center": 0.061848958,
+        "amplitude": 0.935151127,
+        "peak": 1.145776127,
+        "repeat": -0.00390625,
+        "rms": 0.026089004
+      },
+      "tianyan_sw/fringe": {
+        "center": 0.000651042,
+        "amplitude": 0.987766048,
+        "peak": -0.940437033,
+        "repeat": 0.0,
+        "rms": 0.026252045
+      },
+      "tianyan_sw/ramsey": {
+        "center": -0.004557292,
+        "amplitude": 0.987195349,
+        "peak": 0.99730401,
+        "repeat": 0.0,
+        "rms": 0.019308048
+      }
+    },
+    "held": {
+      "20-26": {
+        "conditionNumber": 1.184079006,
+        "knownInputErrors": {
+          "Q20": {
+            "0to1": {
+              "control": [
+                8,
+                512
+              ],
+              "held": [
+                4,
+                1024
+              ],
+              "rateDifference": -0.01171875
+            },
+            "1to0": {
+              "control": [
+                29,
+                512
+              ],
+              "held": [
+                62,
+                1024
+              ],
+              "rateDifference": 0.00390625
+            }
+          },
+          "Q26": {
+            "0to1": {
+              "control": [
+                3,
+                512
+              ],
+              "held": [
+                6,
+                1024
+              ],
+              "rateDifference": 0.0
+            },
+            "1to0": {
+              "control": [
+                28,
+                512
+              ],
+              "held": [
+                212,
+                1024
+              ],
+              "rateDifference": 0.15234375
+            }
+          }
+        },
+        "order": [
+          "ctrl00.ZZ",
+          "ctrl01.ZZ",
+          "ctrl10.ZZ",
+          "ctrl11.ZZ",
+          "bell.180.ZZ",
+          "bell.0.XX"
+        ],
+        "rawAndAdjustedTV": [
+          [
+            0.009765625,
+            0.0
+          ],
+          [
+            0.060546875,
+            0.0
+          ],
+          [
+            0.212890625,
+            0.160398683
+          ],
+          [
+            0.251953125,
+            0.161461577
+          ],
+          [
+            0.52734375,
+            0.517646616
+          ],
+          [
+            0.513671875,
+            0.541616876
+          ]
+        ],
+        "improved": 5,
+        "worsened": 1
+      },
+      "tianyan_swn": {
+        "conditionNumber": 1.681957733,
+        "knownInputErrors": {
+          "Q0": {
+            "0to1": {
+              "control": [
+                39,
+                1024
+              ],
+              "held": [
+                26,
+                1024
+              ],
+              "rateDifference": -0.012695312
+            },
+            "1to0": {
+              "control": [
+                134,
+                1024
+              ],
+              "held": [
+                101,
+                1024
+              ],
+              "rateDifference": -0.032226562
+            }
+          },
+          "Q1": {
+            "0to1": {
+              "control": [
+                64,
+                1024
+              ],
+              "held": [
+                57,
+                1024
+              ],
+              "rateDifference": -0.006835938
+            },
+            "1to0": {
+              "control": [
+                180,
+                1024
+              ],
+              "held": [
+                167,
+                1024
+              ],
+              "rateDifference": -0.012695312
+            }
+          }
+        },
+        "order": [
+          "ctrl00.ZZ",
+          "ctrl01.ZZ",
+          "ctrl10.ZZ",
+          "ctrl11.ZZ",
+          "bell.180.ZZ",
+          "bell.0.XX"
+        ],
+        "rawAndAdjustedTV": [
+          [
+            0.09375,
+            0.013780048
+          ],
+          [
+            0.130859375,
+            0.0
+          ],
+          [
+            0.169921875,
+            0.0
+          ],
+          [
+            0.26953125,
+            0.015795879
+          ],
+          [
+            0.169921875,
+            0.028853097
+          ],
+          [
+            0.19140625,
+            0.04317853
+          ]
+        ],
+        "improved": 6,
+        "worsened": 0
+      }
+    },
+    "tomography": {
+      "20-26": {
+        "rank": 16,
+        "eigenvalues": [
+          -0.013563646,
+          0.014239347,
+          0.052710493,
+          0.946613806
+        ],
+        "positiveSemidefinite": false,
+        "phiPlusLinearOverlap": 0.27734375,
+        "quadraticTrace": 0.899242825
+      },
+      "tianyan_sw": {
+        "rank": 16,
+        "eigenvalues": [
+          -0.02237311,
+          0.000871709,
+          0.020537571,
+          1.000963831
+        ],
+        "positiveSemidefinite": false,
+        "phiPlusLinearOverlap": 1.0,
+        "quadraticTrace": 1.002851698
+      }
+    }
+  },
+  "comparisons": 9621,
+  "byQuantity": {
+    "bellPhase": {
+      "comparisons": 721,
+      "maxAbsError": 7.216e-16
+    },
+    "blindCounts": {
+      "comparisons": 896,
+      "maxAbsError": 0.0
+    },
+    "blindIdeal": {
+      "comparisons": 36,
+      "maxAbsError": 3.331e-16
+    },
+    "blindNoise": {
+      "comparisons": 36,
+      "maxAbsError": 3.331e-16
+    },
+    "bloch": {
+      "comparisons": 281,
+      "maxAbsError": 1.998e-15
+    },
+    "chshScore": {
+      "comparisons": 2,
+      "maxAbsError": 0.0
+    },
+    "chshTerms": {
+      "comparisons": 2,
+      "maxAbsError": 0.0
+    },
+    "chshUnion": {
+      "comparisons": 2,
+      "maxAbsError": 5.551e-17
+    },
+    "concurrence": {
+      "comparisons": 281,
+      "maxAbsError": 2.665e-15
+    },
+    "confusion": {
+      "comparisons": 125,
+      "maxAbsError": 9.992e-16
+    },
+    "entropyDrop": {
+      "comparisons": 896,
+      "maxAbsError": 2.665e-15
+    },
+    "extraEigen": {
+      "comparisons": 48,
+      "maxAbsError": 2.442e-15
+    },
+    "heldInput": {
+      "comparisons": 12,
+      "maxAbsError": 0.0
+    },
+    "heldSolution": {
+      "comparisons": 12,
+      "maxAbsError": 4.949e-10
+    },
+    "heldTV": {
+      "comparisons": 12,
+      "maxAbsError": 4.949e-10
+    },
+    "heldTarget": {
+      "comparisons": 12,
+      "maxAbsError": 3.331e-16
+    },
+    "hermitian": {
+      "comparisons": 2,
+      "maxAbsError": 2.826e-16
+    },
+    "linearInversion": {
+      "comparisons": 2,
+      "maxAbsError": 5.552e-16
+    },
+    "linearOverlap": {
+      "comparisons": 2,
+      "maxAbsError": 6.661e-16
+    },
+    "observedFrequency": {
+      "comparisons": 156,
+      "maxAbsError": 0.0
+    },
+    "parity": {
+      "comparisons": 156,
+      "maxAbsError": 0.0
+    },
+    "pauliExpectation": {
+      "comparisons": 32,
+      "maxAbsError": 8.882e-16
+    },
+    "posterior": {
+      "comparisons": 896,
+      "maxAbsError": 2.998e-15
+    },
+    "posteriorEnd": {
+      "comparisons": 256,
+      "maxAbsError": 2.998e-15
+    },
+    "posteriorInformation": {
+      "comparisons": 256,
+      "maxAbsError": 2.498e-15
+    },
+    "posteriorRoundInformation": {
+      "comparisons": 256,
+      "maxAbsError": 8.66e-15
+    },
+    "priorInformation": {
+      "comparisons": 36,
+      "maxAbsError": 3.331e-16
+    },
+    "priorRoundInformation": {
+      "comparisons": 36,
+      "maxAbsError": 5.995e-15
+    },
+    "probability": {
+      "comparisons": 281,
+      "maxAbsError": 1.11e-15
+    },
+    "projector": {
+      "comparisons": 281,
+      "maxAbsError": 6.237e-16
+    },
+    "quadraticTrace": {
+      "comparisons": 2,
+      "maxAbsError": 6.661e-16
+    },
+    "roundMass": {
+      "comparisons": 36,
+      "maxAbsError": 3.442e-15
+    },
+    "rzAmplitude": {
+      "comparisons": 721,
+      "maxAbsError": 3.377e-16
+    },
+    "scoreIntervals": {
+      "comparisons": 156,
+      "maxAbsError": 2.22e-16
+    },
+    "screenInterval": {
+      "comparisons": 44,
+      "maxAbsError": 1.11e-16
+    },
+    "screenMinimum": {
+      "comparisons": 13,
+      "maxAbsError": 1.11e-16
+    },
+    "sdkBorn": {
+      "comparisons": 281,
+      "maxAbsError": 3.498e-13
+    },
+    "sdkRoundTrip": {
+      "comparisons": 281,
+      "maxAbsError": 3.065e-11
+    },
+    "seededCounts": {
+      "comparisons": 125,
+      "maxAbsError": 0.0
+    },
+    "simplexSum": {
+      "comparisons": 12,
+      "maxAbsError": 2.22e-16
+    },
+    "sweepFit": {
+      "comparisons": 4,
+      "maxAbsError": 1.332e-15
+    },
+    "sweepPoint": {
+      "comparisons": 52,
+      "maxAbsError": 4.441e-16
+    },
+    "sweepTerms": {
+      "comparisons": 4,
+      "maxAbsError": 2.842e-14
+    },
+    "taskColumn": {
+      "comparisons": 23,
+      "maxAbsError": 4.441e-16
+    },
+    "taskFidelity": {
+      "comparisons": 758,
+      "maxAbsError": 1.776e-15
+    },
+    "taskGoal": {
+      "comparisons": 23,
+      "maxAbsError": 2.22e-16
+    },
+    "taskInput": {
+      "comparisons": 23,
+      "maxAbsError": 4.441e-16
+    },
+    "taskRelativePhase": {
+      "comparisons": 23,
+      "maxAbsError": 2.449e-16
+    },
+    "tiltedAxes": {
+      "comparisons": 721,
+      "maxAbsError": 8.882e-16
+    },
+    "tomographyEigen": {
+      "comparisons": 2,
+      "maxAbsError": 4.163e-16
+    },
+    "totalVariation": {
+      "comparisons": 156,
+      "maxAbsError": 5.551e-16
+    },
+    "trace": {
+      "comparisons": 2,
+      "maxAbsError": 8.882e-16
+    },
+    "unitary": {
+      "comparisons": 125,
+      "maxAbsError": 8.951e-16
+    },
+    "witness": {
+      "comparisons": 6,
+      "maxAbsError": 0.0
+    },
+    "witnessUnion": {
+      "comparisons": 6,
+      "maxAbsError": 1.527e-16
+    }
+  }
+}

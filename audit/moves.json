@@ -1,0 +1,75 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5"
+  },
+  "seed": 216708,
+  "tolerance": 4e-11,
+  "sweepScores": 41,
+  "searches": 104,
+  "byWidth": {
+    "1": 14,
+    "2": 23,
+    "3": 27,
+    "4": 27,
+    "5": 27,
+    "6": 27
+  },
+  "axes": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "rotations": {
+    "RY": 129,
+    "RX": 47,
+    "RZ": 55,
+    "CP": 62
+  },
+  "moveKinds": {
+    "continue": 48,
+    "tail": 83,
+    "insert": 61,
+    "replace": 54,
+    "erase": 6,
+    "retune": 6,
+    "link": 48
+  },
+  "counts": {
+    "nonidentityLayouts": 23,
+    "sweptRotations": 293,
+    "gridPoints": 423971,
+    "layoutChecks": 2930,
+    "directQiskitChecks": 293,
+    "flatCurves": 23,
+    "attempts": 295665,
+    "replayedReports": 10,
+    "rescoredPlans": 306,
+    "firstStepChecks": 131,
+    "twoBranchGoals": 25,
+    "obstructedOrSelfLinks": 160,
+    "legalLinkAssignments": 99,
+    "swapContinuations": 10
+  },
+  "maxAbsError": {
+    "DC": 1.5543122344752192e-15,
+    "best dangling connection": 1.1102230246251565e-16,
+    "cosine": 1.1102230246251565e-15,
+    "dial TV": 1.1102230246251565e-15,
+    "dial fidelity": 2.886579864025407e-15,
+    "direct Qiskit amplitude": 5.635475559608569e-16,
+    "full sweep overlap": 3.4416913763379853e-15,
+    "higher harmonics": 7.979702405785197e-17,
+    "original TV": 3.3306690738754696e-16,
+    "original fidelity": 6.661338147750939e-16,
+    "pair up to global phase": 1.8888607896662659e-13,
+    "peak": 2.7755575615628914e-15,
+    "peak attained": 4.440892098500626e-16,
+    "peak direction residual": 1.9571261393584976e-13,
+    "rescored TV": 6.661338147750939e-16,
+    "rescored fidelity": 1.7763568394002505e-15,
+    "sine": 1.1657341758564144e-15
+  }
+}

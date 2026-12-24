@@ -1,0 +1,90 @@
+{
+  "purpose": "offline, ideal amplitudes only; no remote jobs or noise replay",
+  "cqlib": "2.0.0",
+  "numpy": "2.5.5",
+  "roundTrips": 10,
+  "targets": [
+    {
+      "id": "tianyan_sw-flip",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "01"
+    },
+    {
+      "id": "tianyan_sw-pair",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "Phi-"
+    },
+    {
+      "id": "tianyan_s-flip",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "01"
+    },
+    {
+      "id": "tianyan_s-pair",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "Phi+"
+    },
+    {
+      "id": "tianyan_tn-flip",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "01"
+    },
+    {
+      "id": "tianyan_tn-pair",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "Phi-"
+    },
+    {
+      "id": "tianyan_swn-flip",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "01"
+    },
+    {
+      "id": "tianyan_swn-pair",
+      "wires": [
+        "Q0",
+        "Q1"
+      ],
+      "ideal": "Phi-"
+    },
+    {
+      "id": "tianyan176-flip",
+      "wires": [
+        "Q1",
+        "Q7"
+      ],
+      "ideal": "01"
+    },
+    {
+      "id": "tianyan176-pair",
+      "wires": [
+        "Q1",
+        "Q7"
+      ],
+      "ideal": "Phi-"
+    }
+  ],
+  "angularDistributions": 273,
+  "maxAbsError": 4.440892098500626e-16
+}

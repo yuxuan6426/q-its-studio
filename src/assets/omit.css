@@ -1,0 +1,222 @@
+.omit-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  font-size: 14px;
+}
+.omit-pads {
+  display: flex;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 210px;
+  overflow: auto;
+  padding: 4px;
+}
+.omit-pads button {
+  position: relative;
+  display: grid;
+  background: #f8fafc;
+  border: 1px solid #cfd7e3;
+  color: #334155;
+  padding: 3px 9px 5px;
+  border-radius: 8px;
+  gap: 2px;
+  min-width: 64px;
+  place-items: center;
+}
+.omit-pads button small {
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  color: #526075;
+  font-weight: 600;
+}
+.omit-pads button strong {
+  min-width: 44px;
+  background: var(--sky, #eaf1fb);
+  padding: 3px 5px;
+  border-radius: 5px;
+  color: var(--ink-note, #0e4399);
+  font-size: 15px;
+  border-bottom: 3px solid var(--key);
+}
+.omit-pads button span {
+  font-size: 12px;
+  font-weight: 600;
+}
+.omit-pads button[aria-pressed='true'] {
+  border: 1.5px dashed #91602b;
+  padding: 2.5px 8.5px 4.5px;
+  background: #fff7eb;
+}
+.omit-pads button[aria-pressed='true'] strong {
+  color: #73491b;
+  background: transparent;
+  border-color: #e6c9a7;
+}
+.omit-pads button[aria-pressed='true']::after {
+  position: absolute;
+  width: 86%;
+  content: '';
+  height: 3px;
+  background: #a75821;
+  border-radius: 6px;
+  transform: rotate(-34deg);
+  box-shadow: 0 0 0 1.5px #fff7eb;
+}
+.omit-pads button:hover {
+  border-color: var(--blue);
+}
+.omit-combo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  background: #eaf1fb;
+  border: 1px solid #c5daf7;
+  color: #0e4399;
+  padding: 8px 13px;
+  border-radius: 8px;
+}
+.omit-combo b {
+  color: #0e4399;
+  margin-right: 10px;
+  font-family: Consolas, monospace;
+}
+.omit-combo .s-button {
+  font-size: 13px;
+  min-height: 32px;
+  padding: 4px 12px;
+}
+.omit-combo span {
+  display: inline-block;
+  font-size: 13px;
+}
+.omit-card {
+  display: grid;
+  grid-template-columns: 9fr 11fr;
+  border-top: 1px solid #e3e9f5;
+  gap: 20px;
+  padding-top: 12px;
+}
+.omit-card > * {
+  min-width: 0;
+}
+.omit-verdict,
+.omit-output {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+}
+.omit-verdict h3 {
+  color: #19294b;
+  font-size: 19px;
+  margin-top: 3px;
+}
+.omit-verdict p,
+.omit-detail p {
+  font-size: 14px;
+  line-height: 1.62;
+  color: #394960;
+}
+.omit-verdict .s-link {
+  justify-self: start;
+}
+.omit-delta {
+  display: grid;
+  gap: 5px;
+  max-height: 220px;
+  overflow: auto;
+}
+.omit-delta > div {
+  display: grid;
+  grid-template-columns: 50px 66px 1fr 66px;
+  gap: 7px;
+  align-items: center;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.omit-delta > div > *:nth-child(2) {
+  text-align: right;
+}
+.omit-delta > div strong {
+  color: #08675d;
+  font-weight: 650;
+}
+.omit-delta > div > em {
+  display: grid;
+  gap: 2px;
+}
+.omit-delta i {
+  display: block;
+  height: 6px;
+  border-radius: 0 3px 3px 0;
+  background: #1d63cc;
+}
+.omit-delta i + i {
+  background: #0d8a80;
+}
+.omit-delta > div:first-child {
+  color: #485b7a;
+  font-size: 12px;
+}
+.omit-detail summary {
+  font-weight: 600;
+  color: #3d5072;
+  cursor: pointer;
+  min-height: 26px;
+  font-size: 13px;
+}
+.omit-detail p {
+  margin-top: 7px;
+}
+.omit-footer {
+  padding-top: 10px;
+  border-top: 1px solid #e3e9f5;
+}
+@media (max-width: 730px) {
+  .omit-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .omit-lab {
+    gap: 10px;
+  }
+  .omit-pads {
+    gap: 6px;
+    max-height: 146px;
+  }
+  .omit-pads button {
+    min-width: 50px;
+    padding: 1px 4px 3px;
+    gap: 0;
+  }
+  .omit-pads button[aria-pressed='true'] {
+    padding: 0.5px 3.5px 2.5px;
+  }
+  .omit-pads button strong {
+    min-width: 38px;
+    font-size: 14px;
+  }
+  .omit-delta > div {
+    grid-template-columns: 46px 54px 1fr 54px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .omit-combo {
+    padding: 8px 10px;
+  }
+  .omit-output b {
+    font-size: 13px;
+  }
+  .omit-footer,
+  .omit-footer > div {
+    gap: 7px;
+  }
+  .omit-footer .s-button,
+  .omit-footer .s-primary {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}

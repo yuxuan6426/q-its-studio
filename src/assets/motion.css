@@ -1,0 +1,73 @@
+/* Physics-driven motion tokens & GPU-composited choreography */
+:root {
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-micro: cubic-bezier(0.22, 1.08, 0.36, 1);
+  --ease-macro: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 170ms;
+  --dur-primary: 230ms;
+  --dur-ambient: 440ms;
+}
+
+@keyframes qits-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes qits-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.988);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes qits-pop-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Staggered list/card entrance: 28ms per step, capped at 140ms total */
+.stagger-in {
+  animation: qits-rise var(--dur-primary) var(--ease-out-expo) both;
+  animation-delay: calc(min(var(--stagger-i, 0), 5) * 28ms);
+}
+
+/* Critically damped macro container reveal (zero overshoot) */
+.macro-reveal {
+  animation: qits-panel-in var(--dur-primary) var(--ease-macro) both;
+}
+
+/* Lightweight interactive popover settle */
+.micro-pop {
+  animation: qits-pop-in var(--dur-micro) var(--ease-micro) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stagger-in,
+  .macro-reveal,
+  .micro-pop {
+    animation: none !important;
+  }
+  .studio *,
+  .app * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

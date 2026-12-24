@@ -1,0 +1,17 @@
+{
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "chapters": 8,
+  "audio": 4,
+  "opened": 12,
+  "scans": 3,
+  "bases": 27,
+  "bins": 432,
+  "downloads": 8,
+  "absoluteTolerance": 1e-12
+}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="980" viewBox="0 0 960 980" role="img" aria-label="FIG. 01 · Q-ITS System &amp; AI-Native Reuse Architecture" lang="en">
+<title>FIG. 01 · Q-ITS System &amp; AI-Native Reuse Architecture</title>
+<desc>Three-layer Swiss grid architecture diagram covering the zero-key browser core, AI-native and agent reuse layer, and explicit cloud/model boundaries.</desc>
+<defs>
+  <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="none" stroke="#F1F5F9" stroke-width="1" stroke-linejoin="miter" d="M24 0H0V24"/></pattern>
+  <marker id="arrow-hot" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path d="M0 1L10 5L0 9Z" fill="#C2410C"/></marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path d="M0 1L10 5L0 9Z" fill="#1E3A5F"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="980" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="1" y="1" width="958" height="978" fill="url(#swiss-grid)" stroke="#0F172A" stroke-width="1.8"/>
+<text x="48" y="44" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#C2410C" font-size="13.5" font-weight="700" text-anchor="start" letter-spacing="1.1">FIG. 01 // Q-ITS SYSTEM &amp; REUSE ARCHITECTURE</text>
+<text x="48" y="80" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="22" font-weight="800" text-anchor="start">Beat-by-Beat Circuits to Agent Audits &amp; Hardware</text>
+<text x="912" y="42" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.6">SPEC: Q-ITS v2.0.0</text>
+<text x="912" y="62" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12" font-weight="600" text-anchor="end" letter-spacing="0.6">LICENSE: APACHE-2.0</text>
+<text x="912" y="82" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.6">CORE: ZERO-KEY LOCAL</text>
+<path fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-linejoin="miter" d="M48 98H912"/>
+<rect x="48" y="118" width="836" height="238" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2"/>
+<path fill="none" stroke="#C2410C" stroke-width="2.8" stroke-linejoin="miter" d="M42 133V112H63 M890 133V112H869 M42 341V362H63 M890 341V362H869"/>
+<rect x="68" y="134" width="316" height="26" fill="#0F172A" stroke="none" stroke-width="0"/>
+<text x="80" y="152" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="0.8">01 // BROWSER CORE · ZERO-KEY LOCAL</text>
+<text x="864" y="152" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#475569" font-size="13.5" font-weight="600" text-anchor="end">Compose, sample &amp; inspect archives offline without keys</text>
+<rect x="68" y="174" width="248" height="160" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="68" y="174" width="248" height="4" fill="#C2410C" stroke="none" stroke-width="0"/>
+<text x="82" y="199" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#C2410C" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">1A // COMPOSE</text>
+<text x="82" y="225" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Compose &amp; Listen</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M82 238H302"/>
+<text x="82" y="262" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Place gates &amp; omit-gate trial</text>
+<text x="82" y="284" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Gap puzzles &amp; beat audio map</text>
+<text x="82" y="306" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12.5" font-weight="400" text-anchor="start">1-6 qubits · up to 64 beats</text>
+<rect x="342" y="174" width="248" height="160" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="342" y="174" width="248" height="4" fill="#C2410C" stroke="none" stroke-width="0"/>
+<text x="356" y="199" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#C2410C" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">1B // PHYSICS</text>
+<text x="356" y="225" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Zero-Key Local Core</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M356 238H576"/>
+<text x="356" y="262" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Live amplitudes, phase &amp; odds</text>
+<text x="356" y="284" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Basis rotation &amp; equivalence</text>
+<text x="356" y="306" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#475569" font-size="13.5" font-weight="400" text-anchor="start">Seeded local finite sampling</text>
+<rect x="616" y="174" width="248" height="160" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="616" y="174" width="248" height="4" fill="#C2410C" stroke="none" stroke-width="0"/>
+<text x="630" y="199" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#C2410C" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">1C // NOTEBOOK</text>
+<text x="630" y="225" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Notebook &amp; Pocket</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M630 238H850"/>
+<text x="630" y="262" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Diff simulator &amp; hardware runs</text>
+<text x="630" y="284" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">Export single-file offline HTML</text>
+<text x="630" y="306" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12.5" font-weight="400" text-anchor="start">Save replayable qits.edit.2</text>
+<rect x="48" y="420" width="836" height="234" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.8"/>
+<rect x="68" y="436" width="336" height="26" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="80" y="454" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="0.8">02 // AI-NATIVE &amp; AGENT REUSE LAYER</text>
+<text x="864" y="454" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="13" font-weight="600" text-anchor="end">Codex · Antigravity · Claude Code · Scripts</text>
+<rect x="68" y="476" width="248" height="158" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="68" y="476" width="248" height="4" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="82" y="501" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">2A // DISCOVERY</text>
+<text x="82" y="527" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Agent Discovery</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M82 540H302"/>
+<text x="82" y="564" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="12.5" font-weight="600" text-anchor="start">AGENTS.md · llms.txt</text>
+<text x="82" y="586" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">docs/agent-reuse.en.md guide</text>
+<text x="82" y="608" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#475569" font-size="13.5" font-weight="400" text-anchor="start">4-scenario copyable Prompt Bay</text>
+<rect x="342" y="476" width="248" height="158" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="342" y="476" width="248" height="4" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="356" y="501" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">2B // CLI &amp; AUDIT</text>
+<text x="356" y="527" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Offline Verification</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M356 540H576"/>
+<text x="356" y="564" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="12.5" font-weight="600" text-anchor="start">scripts/isolated.sh</text>
+<text x="356" y="586" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">tools/check-report.mjs replay</text>
+<text x="356" y="608" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#475569" font-size="13.5" font-weight="400" text-anchor="start">13 Python reference audits</text>
+<rect x="616" y="476" width="248" height="158" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="616" y="476" width="248" height="4" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="630" y="501" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="0.7">2C // API &amp; CORE</text>
+<text x="630" y="527" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="18.5" font-weight="700" text-anchor="start">Local API &amp; Modules</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M630 540H850"/>
+<text x="630" y="564" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#1E3A5F" font-size="12.5" font-weight="600" text-anchor="start">/api/health · /api/compile</text>
+<text x="630" y="586" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#334155" font-size="12.5" font-weight="400" text-anchor="start">/api/arrange · /api/prepare</text>
+<text x="630" y="608" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12.5" font-weight="400" text-anchor="start">Reuse src/composer &amp; src/lab</text>
+<rect x="48" y="726" width="404" height="210" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/>
+<rect x="66" y="744" width="280" height="26" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="78" y="762" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="0.8">03A // SERVER &amp; TIANYAN CLOUD</text>
+<text x="66" y="800" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="14.8" font-weight="700" text-anchor="start">Local Compile · Quotas · Explicit Confirm</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M66 814H434"/>
+<text x="66" y="842" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">· Local Cqlib / Qiskit compile checks (no cloud key)</text>
+<text x="66" y="868" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">· 4 cloud simulators + Tianyan-176 hardware</text>
+<text x="66" y="894" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#C2410C" font-size="13.5" font-weight="600" text-anchor="start">· Receipts stay local; LLMs can never submit jobs</text>
+<text x="66" y="920" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12" font-weight="600" text-anchor="start">POST /api/compile  ·  /api/jobs  ·  /api/perform</text>
+<rect x="480" y="726" width="404" height="210" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/>
+<rect x="498" y="744" width="266" height="26" fill="#1E3A5F" stroke="none" stroke-width="0"/>
+<text x="510" y="762" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="0.8">03B // MODEL ASSISTANTS (OPT.)</text>
+<text x="498" y="800" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#0F172A" font-size="14.8" font-weight="700" text-anchor="start">Local Rules · Shared Endpoint · Direct BYOK</text>
+<path fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linejoin="miter" d="M498 814H866"/>
+<text x="498" y="842" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">· Natural-language circuit edits &amp; lab coaching</text>
+<text x="498" y="868" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#334155" font-size="13.5" font-weight="400" text-anchor="start">· Every proposal is re-verified locally beat-by-beat</text>
+<text x="498" y="894" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#1E3A5F" font-size="13.5" font-weight="600" text-anchor="start">· BYOK runs in isolated worker; human applies edits</text>
+<text x="498" y="920" font-family='"JetBrains Mono", "Cascadia Code", Consolas, Menlo, monospace' fill="#475569" font-size="12" font-weight="600" text-anchor="start">POST /api/arrange  ·  /api/guide  ·  BYOK Worker</text>
+<path fill="none" stroke="#C2410C" stroke-width="2.2" stroke-linejoin="miter" d="M316 254H340" marker-end="url(#arrow-hot)"/>
+<path fill="none" stroke="#C2410C" stroke-width="2.2" stroke-linejoin="miter" d="M590 254H614" marker-end="url(#arrow-hot)"/>
+<path fill="none" stroke="#1E3A5F" stroke-width="2.2" stroke-linejoin="miter" d="M168 356V418" marker-end="url(#arrow-blue)"/>
+<text x="182" y="393" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#1E3A5F" font-size="13.5" font-weight="600" text-anchor="start">Export score &amp; archive JSON</text>
+<path fill="none" stroke="#C2410C" stroke-width="2.2" stroke-linejoin="miter" d="M706 420V358" marker-end="url(#arrow-hot)"/>
+<text x="692" y="393" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#C2410C" font-size="13.5" font-weight="700" text-anchor="end">Verified replay &amp; re-import</text>
+<path fill="none" stroke="#C2410C" stroke-width="2.2" stroke-linejoin="miter" d="M248 654V724" marker-end="url(#arrow-hot)"/>
+<text x="262" y="695" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#C2410C" font-size="13.5" font-weight="700" text-anchor="start">On-demand compile · Confirm cloud run</text>
+<path fill="none" stroke="#1E3A5F" stroke-width="2.2" stroke-linejoin="miter" d="M640 654V724" marker-end="url(#arrow-blue)" stroke-dasharray="6 4"/>
+<text x="654" y="695" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#1E3A5F" font-size="13.5" font-weight="600" text-anchor="start">Shared model (optional)</text>
+<path fill="none" stroke="#1E3A5F" stroke-width="2.2" stroke-linejoin="miter" d="M884 238H922V831H886" marker-end="url(#arrow-blue)" stroke-dasharray="6 4"/>
+<text x="937" y="534" font-family='"PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif' fill="#1E3A5F" font-size="12.5" font-weight="600" text-anchor="middle" letter-spacing="0.4" transform="rotate(90 937 534)">Direct BYOK from browser worker</text>
+</svg>

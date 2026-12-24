@@ -1,0 +1,420 @@
+{
+  "batches": [
+    {
+      "backend": "tianyan_sw",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "shots": 1024,
+      "submitted": "2026-12-23T20:17:27.742Z",
+      "received": "2026-12-23T20:17:36.919Z",
+      "checked": "2026-12-23T20:23:30Z",
+      "calibration": "disabled",
+      "status": "completed",
+      "rows": [
+        {
+          "axis": "ZZZ",
+          "branch": "A",
+          "qcis": "X2P Q0\nRZ Q0 1.1592794807274085\nX2M Q0\nRZ Q0 1.5707963267948966\nY2M Q1\nCZ Q0 Q1\nY2P Q1\nY2M Q2\nCZ Q1 Q2\nY2P Q2\nX2P Q0\nX2P Q0\nM Q0\nM Q1\nM Q2",
+          "raw": [
+            0,
+            729,
+            0,
+            0,
+            0,
+            0,
+            295,
+            0
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "B",
+          "qcis": "X2P Q0\nRZ Q0 1.1592794807274085\nX2M Q0\nRZ Q0 -1.5707963267948966\nY2M Q1\nCZ Q0 Q1\nY2P Q1\nY2M Q2\nCZ Q1 Q2\nY2P Q2\nX2P Q0\nX2P Q0\nY2M Q0\nY2M Q1\nX2P Q2\nM Q0\nM Q1\nM Q2",
+          "raw": [
+            8,
+            243,
+            232,
+            12,
+            269,
+            14,
+            12,
+            234
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "A",
+          "qcis": "X2P Q0\nRZ Q0 1.1592794807274085\nX2M Q0\nRZ Q0 1.5707963267948966\nY2M Q1\nCZ Q0 Q1\nY2P Q1\nY2M Q2\nCZ Q1 Q2\nY2P Q2\nX2P Q0\nX2P Q0\nY2M Q0\nY2M Q1\nX2P Q2\nM Q0\nM Q1\nM Q2",
+          "raw": [
+            255,
+            16,
+            8,
+            252,
+            7,
+            227,
+            249,
+            10
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "B",
+          "qcis": "X2P Q0\nRZ Q0 1.1592794807274085\nX2M Q0\nRZ Q0 -1.5707963267948966\nY2M Q1\nCZ Q0 Q1\nY2P Q1\nY2M Q2\nCZ Q1 Q2\nY2P Q2\nX2P Q0\nX2P Q0\nM Q0\nM Q1\nM Q2",
+          "raw": [
+            0,
+            719,
+            0,
+            0,
+            0,
+            0,
+            305,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "path": [
+        13,
+        20,
+        26
+      ],
+      "shots": 1024,
+      "submitted": "2026-12-23T20:17:57.961Z",
+      "received": "2026-12-23T20:18:15.122Z",
+      "checked": "2026-12-23T20:23:30Z",
+      "calibration": "disabled",
+      "status": "completed",
+      "rows": [
+        {
+          "axis": "ZZZ",
+          "branch": "A",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            100,
+            24,
+            223,
+            59,
+            237,
+            48,
+            223,
+            110
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "B",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 -1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nY2M Q13\nY2M Q20\nX2P Q26\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            69,
+            10,
+            165,
+            93,
+            148,
+            26,
+            333,
+            180
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "A",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nY2M Q13\nY2M Q20\nX2P Q26\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            52,
+            25,
+            219,
+            36,
+            119,
+            36,
+            447,
+            90
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "B",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 -1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            93,
+            55,
+            156,
+            96,
+            180,
+            81,
+            244,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "path": [
+        13,
+        20,
+        26
+      ],
+      "shots": 512,
+      "submitted": "2026-12-23T20:21:15.353Z",
+      "received": "2026-12-23T20:21:33.556Z",
+      "checked": "2026-12-23T20:23:30Z",
+      "calibration": "disabled",
+      "status": "completed",
+      "rows": [
+        {
+          "axis": "ZZZ",
+          "branch": "direct001",
+          "qcis": "X2P Q13\nX2P Q13\nY2P Q20\nY2M Q20\nY2P Q26\nY2M Q26\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            396,
+            112,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked001",
+          "qcis": "Y2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            40,
+            16,
+            38,
+            11,
+            152,
+            44,
+            159,
+            52
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked110",
+          "qcis": "X2P Q13\nX2P Q13\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            51,
+            6,
+            56,
+            25,
+            194,
+            29,
+            124,
+            27
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "direct110",
+          "qcis": "X2P Q20\nX2P Q20\nX2P Q26\nX2P Q26\nY2P Q13\nY2M Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            0,
+            1,
+            21,
+            12,
+            14,
+            10,
+            350,
+            104
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "A",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            25,
+            5,
+            84,
+            27,
+            128,
+            15,
+            160,
+            68
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "B",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 -1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nY2M Q13\nY2M Q20\nX2P Q26\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            20,
+            4,
+            56,
+            42,
+            65,
+            18,
+            188,
+            119
+          ]
+        },
+        {
+          "axis": "YXX",
+          "branch": "A",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nY2M Q13\nY2M Q20\nX2P Q26\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            14,
+            6,
+            75,
+            17,
+            61,
+            31,
+            260,
+            48
+          ]
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "B",
+          "qcis": "X2P Q13\nRZ Q13 1.1592794807274085\nX2M Q13\nRZ Q13 -1.5707963267948966\nY2M Q20\nCZ Q13 Q20\nY2P Q20\nY2M Q26\nCZ Q20 Q26\nY2P Q26\nX2P Q13\nX2P Q13\nM Q13\nM Q20\nM Q26",
+          "raw": [
+            24,
+            11,
+            61,
+            49,
+            74,
+            60,
+            150,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "path": [
+        8,
+        14,
+        21
+      ],
+      "shots": 512,
+      "submitted": "2026-12-23T20:21:42.753Z",
+      "received": null,
+      "checked": "2026-12-23T20:23:30Z",
+      "calibration": "disabled",
+      "status": "failed",
+      "rows": [
+        {
+          "axis": "ZZZ",
+          "branch": "direct001",
+          "qcis": "X2P Q8\nX2P Q8\nY2P Q14\nY2M Q14\nY2P Q21\nY2M Q21\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked001",
+          "qcis": "Y2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked110",
+          "qcis": "X2P Q8\nX2P Q8\nY2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "direct110",
+          "qcis": "X2P Q14\nX2P Q14\nX2P Q21\nX2P Q21\nY2P Q8\nY2M Q8\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "A",
+          "qcis": "X2P Q8\nRZ Q8 1.1592794807274085\nX2M Q8\nRZ Q8 1.5707963267948966\nY2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "YXX",
+          "branch": "B",
+          "qcis": "X2P Q8\nRZ Q8 1.1592794807274085\nX2M Q8\nRZ Q8 -1.5707963267948966\nY2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nY2M Q8\nY2M Q14\nX2P Q21\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "YXX",
+          "branch": "A",
+          "qcis": "X2P Q8\nRZ Q8 1.1592794807274085\nX2M Q8\nRZ Q8 1.5707963267948966\nY2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nY2M Q8\nY2M Q14\nX2P Q21\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "B",
+          "qcis": "X2P Q8\nRZ Q8 1.1592794807274085\nX2M Q8\nRZ Q8 -1.5707963267948966\nY2M Q14\nCZ Q8 Q14\nY2P Q14\nY2M Q21\nCZ Q14 Q21\nY2P Q21\nX2P Q8\nX2P Q8\nM Q8\nM Q14\nM Q21",
+          "raw": null
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "path": [
+        56,
+        62,
+        57
+      ],
+      "shots": 512,
+      "submitted": "2026-12-23T20:29:01.356Z",
+      "received": null,
+      "checked": "2026-12-23T20:29:47Z",
+      "calibration": "disabled",
+      "status": "failed",
+      "rows": [
+        {
+          "axis": "ZZZ",
+          "branch": "direct001",
+          "qcis": "X2P Q56\nX2P Q56\nY2P Q62\nY2M Q62\nY2P Q57\nY2M Q57\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked001",
+          "qcis": "Y2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "linked110",
+          "qcis": "X2P Q56\nX2P Q56\nY2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "direct110",
+          "qcis": "X2P Q62\nX2P Q62\nX2P Q57\nX2P Q57\nY2P Q56\nY2M Q56\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "A",
+          "qcis": "X2P Q56\nRZ Q56 1.1592794807274085\nX2M Q56\nRZ Q56 1.5707963267948966\nY2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "YXX",
+          "branch": "B",
+          "qcis": "X2P Q56\nRZ Q56 1.1592794807274085\nX2M Q56\nRZ Q56 -1.5707963267948966\nY2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nY2M Q56\nY2M Q62\nX2P Q57\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "YXX",
+          "branch": "A",
+          "qcis": "X2P Q56\nRZ Q56 1.1592794807274085\nX2M Q56\nRZ Q56 1.5707963267948966\nY2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nY2M Q56\nY2M Q62\nX2P Q57\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        },
+        {
+          "axis": "ZZZ",
+          "branch": "B",
+          "qcis": "X2P Q56\nRZ Q56 1.1592794807274085\nX2M Q56\nRZ Q56 -1.5707963267948966\nY2M Q62\nCZ Q56 Q62\nY2P Q62\nY2M Q57\nCZ Q62 Q57\nY2P Q57\nX2P Q56\nX2P Q56\nM Q56\nM Q57\nM Q62",
+          "raw": null
+        }
+      ]
+    }
+  ]
+}

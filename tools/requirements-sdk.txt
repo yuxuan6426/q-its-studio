@@ -1,0 +1,3 @@
+# Optional cross-check only. Do not install into the system interpreter.
+cqlib==2.0.0
+numpy==2.5.5

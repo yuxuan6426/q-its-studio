@@ -1,0 +1,72 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5"
+  },
+  "seed": 481905,
+  "tolerance": 4e-11,
+  "byWidth": {
+    "1": 13,
+    "2": 11,
+    "3": 8,
+    "4": 8,
+    "5": 8,
+    "6": 9
+  },
+  "rotations": {
+    "RX": 12,
+    "RY": 13,
+    "RZ": 19,
+    "CP": 13
+  },
+  "counts": {
+    "equivalentKnobs": 17,
+    "unavailableKnobs": 3,
+    "directStateChecks": 228,
+    "witnesses": 47787,
+    "silentSpectra": 4,
+    "gridPoints": 329916,
+    "wildcardMasks": 70,
+    "observables": 228,
+    "flatCurves": 57,
+    "blindWithWitness": 41,
+    "goals": 1243,
+    "answers": 1494,
+    "twoRoots": 251,
+    "unattainable": 429,
+    "samples": 1191936,
+    "samplePoints": 2028,
+    "trials": 57,
+    "probabilityTrials": 28,
+    "fullScores": 23,
+    "cases": 57,
+    "alteredReportsRejected": 57,
+    "pauliTrials": 29,
+    "invalidInputsRejected": 32
+  },
+  "maxAbsError": {
+    "CSV values": 3.1086244689504383e-15,
+    "answer attained": 7.981937641707601e-13,
+    "bounds": 2.9976021664879227e-15,
+    "curve coefficients": 2.1094237467877974e-15,
+    "direct observable": 2.886579864025407e-15,
+    "entire angular grid": 3.6637359812630166e-15,
+    "full Qiskit amplitude": 4.710277376051326e-16,
+    "higher harmonics": 1.5789838572446671e-16,
+    "independent check angles": 2.6645352591003757e-15,
+    "knob full operator": 1.2412670766236366e-16,
+    "measured bins": 2.55351295663786e-15,
+    "point values": 3.1086244689504383e-15,
+    "pointwise Wilson": 4.440892098500626e-16,
+    "real Pauli values": 1.1102230246251565e-16,
+    "root reflection": 1.3922125900994122e-15,
+    "sample RMSE": 4.440892098500626e-16,
+    "sample least squares": 7.771561172376096e-16,
+    "target and closest result": 2.9976021664879227e-15,
+    "top witness scan": 8.881784197001252e-16,
+    "witness higher harmonics": 1.3924134916234334e-16,
+    "witness radii": 2.6645352591003757e-15
+  }
+}

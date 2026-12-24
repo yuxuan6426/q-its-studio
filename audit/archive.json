@@ -1,0 +1,162 @@
+{
+  "format": "qits.archive.1",
+  "totals": {
+    "total": {
+      "records": 369,
+      "shots": 182464
+    },
+    "hardware": {
+      "records": 233,
+      "shots": 116096
+    },
+    "simulation": {
+      "records": 136,
+      "shots": 66368
+    },
+    "withoutCounts": 25,
+    "fromConsole": 9
+  },
+  "backends": {
+    "tianyan_sw": {
+      "records": 116,
+      "shots": 57408
+    },
+    "tianyan_s": {
+      "records": 2,
+      "shots": 256
+    },
+    "tianyan_tn": {
+      "records": 2,
+      "shots": 256
+    },
+    "tianyan_swn": {
+      "records": 16,
+      "shots": 8448
+    },
+    "tianyan176": {
+      "records": 233,
+      "shots": 116096
+    }
+  },
+  "files": {
+    "runs": {
+      "sha256": "20c2314439b63c4d7bde07f9e1ec495a4db0425993f0b717d603b7f0526b4da3",
+      "total": {
+        "records": 10,
+        "shots": 1280
+      },
+      "hardware": {
+        "records": 2,
+        "shots": 256
+      },
+      "simulation": {
+        "records": 8,
+        "shots": 1024
+      },
+      "withoutCounts": 0,
+      "fromConsole": 0
+    },
+    "bench": {
+      "sha256": "32b1b7522d4d0c42ec0c5e63ee0eac217425a8317f02eea4a1ee9708c6014226",
+      "total": {
+        "records": 156,
+        "shots": 74240
+      },
+      "hardware": {
+        "records": 95,
+        "shots": 45568
+      },
+      "simulation": {
+        "records": 61,
+        "shots": 28672
+      },
+      "withoutCounts": 4,
+      "fromConsole": 0
+    },
+    "premieres": {
+      "sha256": "484453196feb43b55c93e6cddaaf09e90e1cd84b6fefb4d980816817ee92f7be",
+      "total": {
+        "records": 31,
+        "shots": 12736
+      },
+      "hardware": {
+        "records": 16,
+        "shots": 4736
+      },
+      "simulation": {
+        "records": 15,
+        "shots": 8000
+      },
+      "withoutCounts": 5,
+      "fromConsole": 1
+    },
+    "phase-study": {
+      "sha256": "1b56aa72a93dd86f8199b7ff37607f22925ab7219fbffaffda140103895b025e",
+      "total": {
+        "records": 16,
+        "shots": 12288
+      },
+      "hardware": {
+        "records": 12,
+        "shots": 8192
+      },
+      "simulation": {
+        "records": 4,
+        "shots": 4096
+      },
+      "withoutCounts": 16,
+      "fromConsole": 0
+    },
+    "ry-study": {
+      "sha256": "b31f07f4872cd3679cdfd40af89c38fa8834f1cd0588bb4407a03ccd127ede3a",
+      "total": {
+        "records": 52,
+        "shots": 28672
+      },
+      "hardware": {
+        "records": 28,
+        "shots": 16384
+      },
+      "simulation": {
+        "records": 24,
+        "shots": 12288
+      },
+      "withoutCounts": 0,
+      "fromConsole": 0
+    },
+    "sign-study": {
+      "sha256": "c77d7d2b13bf2288071ab7bb9e78d876740aab8e2c4cef99d6610ce5986c4976",
+      "total": {
+        "records": 48,
+        "shots": 24576
+      },
+      "hardware": {
+        "records": 24,
+        "shots": 12288
+      },
+      "simulation": {
+        "records": 24,
+        "shots": 12288
+      },
+      "withoutCounts": 0,
+      "fromConsole": 0
+    },
+    "stability": {
+      "sha256": "c73af735ce9d694919192ca6d5d512ae793bea0ce01bd1b235f16fa6aa7a4404",
+      "total": {
+        "records": 56,
+        "shots": 28672
+      },
+      "hardware": {
+        "records": 56,
+        "shots": 28672
+      },
+      "simulation": {
+        "records": 0,
+        "shots": 0
+      },
+      "withoutCounts": 0,
+      "fromConsole": 8
+    }
+  }
+}

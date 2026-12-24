@@ -1,0 +1,1043 @@
+/* ==========================================================================
+   Agent Letters & 1T Research Pages Editorial Journal Theme
+   Strictly scoped to:
+   - .studio.is-journal (#research · 真机研究)
+   - .app (/?lesson=1 · 引导课)
+   Leaves the 4 interactive workbench routes (#play, #studio, #quest, #book)
+   untouched in their Swiss precision instrument design system.
+   ========================================================================== */
+
+.studio.is-journal,
+.app {
+  --j-paper: #ffffff;
+  --j-surface: #f7f7f7;
+  --j-ink: #000000;
+  --j-body: #111111;
+  --j-muted: #444444;
+  --j-subtle: #595959;
+  --j-rule: #d5d5d5;
+  --j-strong: #000000;
+  --j-crimson: #b31b1b;
+  --j-link: #006699;
+  --j-link-hover: #004466;
+  --j-serif:
+    'Source Serif 4 Variable', 'Noto Serif SC Variable', 'Songti SC', 'STSong', Georgia, serif;
+  background: var(--j-paper);
+  color: var(--j-body);
+}
+
+/* Crimson reading-progress hairline inside journal views */
+.studio.is-journal .q-scroll-progress,
+.app .q-scroll-progress {
+  background: var(--j-crimson);
+}
+
+/* --------------------------------------------------------------------------
+   1. Shared Agent Letters / 1T Editorial Masthead
+   -------------------------------------------------------------------------- */
+.studio.is-journal .s-nav.j-masthead,
+.app .topbar.j-masthead {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: saturate(120%) blur(8px);
+  border-top: 3px solid var(--j-crimson);
+  border-bottom: 2px solid var(--j-strong);
+  position: sticky;
+  top: 0;
+  z-index: 25;
+}
+
+.studio.is-journal .s-nav.j-masthead .s-shell {
+  width: min(1280px, calc(100% - 48px));
+  max-width: 1280px;
+  padding-inline: 0;
+}
+
+.j-masthead-inner {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.j-brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--j-ink);
+  white-space: nowrap;
+}
+
+.j-brand strong,
+.app .brand strong {
+  font-family: var(--j-serif);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--j-ink);
+}
+
+.j-brand span,
+.app .brand-lockup .j-sub {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--j-subtle);
+}
+
+.app .brand-lockup {
+  display: inline-flex;
+  align-items: baseline;
+  justify-self: start;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.j-return,
+.j-ext,
+.app .lesson-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 550;
+  color: var(--j-link);
+  padding: 3px 6px;
+  border-radius: 0;
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+
+.j-return:hover,
+.j-ext:hover,
+.app .lesson-return:hover {
+  color: var(--j-link-hover);
+  background: var(--j-surface);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.studio.is-journal .s-assist {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  color: var(--j-ink);
+  box-shadow: none;
+  font-weight: 600;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+}
+
+.studio.is-journal .s-assist:hover {
+  border-color: var(--j-strong);
+  background: var(--j-ink);
+  color: #ffffff;
+}
+
+.studio.is-journal .s-icon,
+.studio.is-journal button.online,
+.app .icon-btn,
+.app .local-status {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.studio.is-journal .s-icon:hover,
+.studio.is-journal button.online:hover,
+.app .icon-btn:hover,
+.app .local-status:hover {
+  background: var(--j-surface);
+  border-color: var(--j-rule);
+}
+
+/* --------------------------------------------------------------------------
+   2. #research (真机研究) — Agent Letters / 1T Study Layout
+   -------------------------------------------------------------------------- */
+.studio.is-journal main.s-shell {
+  width: min(1280px, calc(100% - 48px));
+  max-width: 1280px;
+  padding: 0;
+  border-inline: 0;
+}
+
+.studio.is-journal .research {
+  grid-template-columns: 220px minmax(0, 1fr);
+  background: var(--j-paper);
+  min-height: calc(100dvh - 51px);
+}
+
+.studio.is-journal .r-side {
+  background: var(--j-paper);
+  border-right: 1px solid var(--j-rule);
+}
+
+.studio.is-journal .r-side-body {
+  top: 51px;
+  max-height: calc(100dvh - 51px);
+  padding: 28px 18px 32px 0;
+}
+
+.studio.is-journal .r-side-body > div:first-child {
+  padding: 0 0 10px;
+  border-bottom: 2px solid var(--j-strong);
+  margin-bottom: 16px;
+}
+
+.studio.is-journal .r-side-body h2 {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--j-crimson);
+  gap: 6px;
+}
+
+.studio.is-journal .r-side-body h2 svg {
+  width: 14px;
+  height: 14px;
+}
+
+.studio.is-journal .r-side-body small {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--j-subtle);
+}
+
+.studio.is-journal .r-nav-label {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--j-subtle);
+  padding: 2px 0 4px;
+}
+
+.studio.is-journal .r-nav-group {
+  border-left: 1px solid var(--j-rule);
+  padding-left: 0;
+  gap: 1px;
+}
+
+.studio.is-journal .r-nav-group .r-nav-label {
+  padding-left: 10px;
+}
+
+.studio.is-journal .r-side-body nav a {
+  border-radius: 0;
+  padding: 6px 10px;
+  margin-left: -1px;
+  border-left: 2px solid transparent;
+  color: var(--j-muted);
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.studio.is-journal .r-side-body nav a svg {
+  width: 13px;
+  height: 13px;
+  opacity: 0.65;
+}
+
+.studio.is-journal .r-side-body nav a:hover {
+  background: transparent;
+  color: var(--j-ink);
+  border-left-color: var(--j-link);
+}
+
+.studio.is-journal .r-side-body nav a[aria-current] {
+  background: var(--j-surface);
+  color: var(--j-ink);
+  border-left-color: var(--j-crimson);
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.studio.is-journal .r-side-body nav a[aria-current]:before {
+  display: none;
+}
+
+.studio.is-journal .r-side-body .r-side-note {
+  border-top: 1px solid var(--j-rule);
+  margin-top: 22px;
+  padding: 14px 0 4px;
+  color: var(--j-muted);
+}
+
+.studio.is-journal .r-side-note b {
+  color: var(--j-ink);
+  font-size: 12px;
+}
+
+.studio.is-journal .r-side-note small {
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+/* Main article canvas */
+.studio.is-journal .study {
+  max-width: 980px;
+  margin-inline: 0;
+  padding: 30px 0 64px clamp(24px, 3.6vw, 48px);
+  gap: 36px;
+}
+
+.studio.is-journal .study .s-heading {
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--j-strong);
+}
+
+.studio.is-journal .study .s-kicker {
+  color: var(--j-crimson);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.studio.is-journal .study h1 {
+  font-family: var(--j-serif);
+  font-size: clamp(24px, 2.2vw, 33px);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: var(--j-ink);
+  margin-top: 6px;
+}
+
+.studio.is-journal .study .s-heading p {
+  font-family: var(--j-serif);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--j-muted);
+  margin-top: 10px;
+}
+
+.studio.is-journal .r-card {
+  padding: 0 0 34px;
+  border: 0;
+  border-bottom: 1px solid var(--j-rule);
+  border-radius: 0;
+  gap: 20px;
+}
+
+.studio.is-journal .r-card h2 {
+  font-family: var(--j-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--j-ink);
+  letter-spacing: -0.015em;
+}
+
+.studio.is-journal .r-card h3 {
+  font-family: var(--j-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--j-ink);
+}
+
+.studio.is-journal .study p {
+  font-family: var(--j-serif);
+  font-size: 15.5px;
+  line-height: 1.82;
+  color: var(--j-body);
+}
+
+/* Interactive instrument boxes inside research */
+.studio.is-journal .record-box,
+.studio.is-journal .comparison-box {
+  background: var(--j-surface);
+  border: 1px solid var(--j-rule);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.studio.is-journal .compare-picks > div {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+}
+
+.studio.is-journal .compare-picks > div > b {
+  border-radius: 0;
+  background: var(--j-ink);
+  color: #ffffff;
+}
+
+/* Sharp 0px journal controls & links */
+.studio.is-journal .s-button,
+.studio.is-journal .s-primary,
+.studio.is-journal .s-segments,
+.studio.is-journal .s-segments button,
+.studio.is-journal select,
+.studio.is-journal input[type='text'],
+.studio.is-journal input[type='search'],
+.studio.is-journal .s-tag,
+.studio.is-journal .compare-add,
+.studio.is-journal .schedule button,
+.studio.is-journal .r-chip {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.studio.is-journal .s-button {
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  color: var(--j-ink);
+}
+
+.studio.is-journal .s-button:hover:not(:disabled) {
+  border-color: var(--j-strong);
+  background: var(--j-surface);
+}
+
+.studio.is-journal .s-primary {
+  background: var(--j-ink);
+  background-image: none;
+  color: #ffffff;
+  border: 1px solid var(--j-strong);
+}
+
+.studio.is-journal .s-primary:hover:not(:disabled) {
+  background: var(--j-crimson);
+  border-color: var(--j-crimson);
+  box-shadow: none;
+}
+
+.studio.is-journal .s-segments {
+  background: var(--j-paper);
+  border: 1px solid var(--j-rule);
+  padding: 2px;
+}
+
+.studio.is-journal .s-segments button[aria-pressed='true'] {
+  background: var(--j-ink);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.studio.is-journal .s-link,
+.studio.is-journal .r-cell-link,
+.studio.is-journal a.r-cell-link {
+  color: var(--j-link);
+}
+
+.studio.is-journal .s-link:hover,
+.studio.is-journal .r-cell-link:hover,
+.studio.is-journal a.r-cell-link:hover {
+  color: var(--j-link-hover);
+}
+
+/* Academic three-line tables (三线表) */
+.studio.is-journal .s-table {
+  border-top: 2px solid var(--j-strong);
+  border-bottom: 2px solid var(--j-strong);
+  border-collapse: collapse;
+}
+
+.studio.is-journal .s-table thead th {
+  background: var(--j-surface);
+  color: var(--j-ink);
+  font-weight: 700;
+  border-bottom: 1px solid var(--j-strong);
+}
+
+.studio.is-journal .s-table tbody td {
+  border-bottom: 1px solid var(--j-rule);
+  color: var(--j-body);
+}
+
+.studio.is-journal .s-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.studio.is-journal .s-help {
+  background: var(--j-surface);
+  border: 1px solid var(--j-rule);
+  border-left: 3px solid var(--j-crimson);
+  border-radius: 0;
+  color: var(--j-body);
+}
+
+.studio.is-journal .r-numbers {
+  border-top: 1px solid var(--j-rule);
+}
+
+.studio.is-journal .r-numbers strong,
+.studio.is-journal .r-reading strong {
+  font-family: var(--j-serif);
+}
+
+.studio.is-journal .r-next {
+  border-top: 2px solid var(--j-strong);
+  padding-top: 18px;
+}
+
+.studio.is-journal .r-next a {
+  color: var(--j-link);
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.studio.is-journal .r-next a:first-child {
+  color: var(--j-muted);
+}
+
+.studio.is-journal .r-next a:hover {
+  color: var(--j-link-hover);
+}
+
+/* --------------------------------------------------------------------------
+   3. /?lesson=1 (引导课) — Agent Letters / 1T Interactive Reader
+   -------------------------------------------------------------------------- */
+.app {
+  --ink: #000000;
+  --body: #111111;
+  --muted: #444444;
+  --soft: #595959;
+  --line: #d5d5d5;
+  --primary: #006699;
+  --active: #004466;
+  --accent: #b31b1b;
+  --bluebg: #f7f7f7;
+  --teal: #006699;
+  --tealbg: #f7f7f7;
+  --night: #000000;
+  --shadow: none;
+}
+
+.app .shell {
+  width: min(1240px, calc(100% - 48px));
+}
+
+.app .top-inner {
+  height: 46px;
+}
+
+.app .brand {
+  align-items: baseline;
+  gap: 10px;
+}
+
+.app .primary-nav button {
+  font-size: 13px;
+  color: var(--j-muted);
+  border-radius: 0;
+}
+
+.app .primary-nav button:not(:disabled):hover,
+.app .primary-nav button[aria-current] {
+  color: var(--j-ink);
+}
+
+.app .primary-nav button[aria-current] {
+  font-weight: 700;
+}
+
+.app .primary-nav button[aria-current]:after {
+  background: var(--j-crimson);
+  bottom: -2px;
+  height: 2px;
+}
+
+/* Editorial intro hero (pure paper, zero box/gradient/watermark) */
+.app .hero,
+.app .hero.slim {
+  background: var(--j-paper);
+  border: 0;
+  border-bottom: 2px solid var(--j-strong);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 10px 0 18px;
+}
+
+.app .hero .orbital,
+.app .hero.slim .orbital {
+  display: none;
+}
+
+.app .eyebrow,
+.app .slim .eyebrow {
+  color: var(--j-crimson);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.app .hero h1 {
+  font-family: var(--j-serif);
+  font-weight: 700;
+  color: var(--j-ink);
+  letter-spacing: -0.02em;
+  line-height: 1.24;
+}
+
+.app .hero p {
+  font-family: var(--j-serif);
+  color: var(--j-muted);
+  font-size: 0.96rem;
+  line-height: 1.72;
+  max-width: 66ch;
+}
+
+/* Sharp 0px Agent Letters .control route toggle */
+.app .routes {
+  border-radius: 0;
+  background: var(--j-paper);
+  border: 1px solid var(--j-rule);
+  box-shadow: none;
+  padding: 2px;
+  gap: 2px;
+}
+
+.app .routes button {
+  border-radius: 0;
+  color: var(--j-muted);
+  font-weight: 600;
+  font-size: 12.5px;
+  box-shadow: none;
+}
+
+.app .routes button[aria-pressed='true'] {
+  background: var(--j-ink);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.app .routes button[aria-pressed='true'] span {
+  color: #d5d5d5;
+}
+
+.app .slim-route {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-surface);
+  color: var(--j-ink);
+  font-family: var(--mono);
+  font-size: 11.5px;
+}
+
+/* Clean square academic stepper */
+.app .stage button {
+  font-family: var(--font-sans);
+  color: var(--j-muted);
+}
+
+.app .stage button span {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  color: var(--j-muted);
+  font-family: var(--mono);
+}
+
+.app .stage.active button {
+  color: var(--j-ink);
+  font-weight: 700;
+}
+
+.app .stage.active button span {
+  background: var(--j-ink);
+  color: #ffffff;
+  border-color: var(--j-ink);
+  box-shadow: none;
+}
+
+.app .stage.done button span {
+  background: var(--j-surface);
+  color: var(--j-link);
+  border-color: var(--j-link);
+}
+
+.app .connector {
+  background: var(--j-rule);
+}
+
+/* Paper & #f7f7f7 sharp interactive instrument panels */
+.app .panel,
+.app .opening .task {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  box-shadow: none;
+}
+
+.app .plot-panel {
+  background: var(--j-surface);
+}
+
+.app .rule span,
+.app .plot-key,
+.app .series > span,
+.app .plot-footer,
+.app .source-row,
+.app .panel .small {
+  color: #444444;
+}
+
+.studio.is-journal .record-box small,
+.studio.is-journal .r-plot text,
+.studio.is-journal .r-card svg text {
+  color: #444444;
+  fill: #444444;
+}
+
+.app .panel-head h2 {
+  font-family: var(--j-serif);
+  font-weight: 700;
+  color: var(--j-ink);
+}
+
+.app .panel-icon {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-surface);
+  color: var(--j-ink);
+}
+
+.app .plot-panel .panel-icon {
+  background: var(--j-paper);
+}
+
+.app .panel p,
+.app .brief,
+.app .prose p {
+  font-family: var(--j-serif);
+  color: var(--j-body);
+}
+
+.app .options legend {
+  font-family: var(--j-serif);
+  font-weight: 700;
+  color: var(--j-ink);
+}
+
+.app .picks label {
+  border-radius: 0;
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  color: var(--j-body);
+}
+
+.app .picks label:hover {
+  border-color: var(--j-strong);
+  background: var(--j-surface);
+}
+
+.app .picks label:has(input:checked) {
+  border-color: var(--j-strong);
+  border-left: 3px solid var(--j-crimson);
+  background: var(--j-surface);
+  color: var(--j-ink);
+}
+
+.app .wide-btn,
+.app .primary {
+  border-radius: 0;
+  background: var(--j-ink);
+  background-image: none;
+  color: #ffffff;
+  border: 1px solid var(--j-strong);
+  box-shadow: none;
+}
+
+.app .wide-btn:hover:not(:disabled),
+.app .primary:hover:not(:disabled) {
+  background: var(--j-crimson);
+  background-image: none;
+  border-color: var(--j-crimson);
+  box-shadow: none;
+}
+
+.app .secondary,
+.app .view-controls,
+.app .view-controls button,
+.app .chip,
+.app .basis-control,
+.app .quick-axes button,
+.app .axis-group button,
+.app .filters button,
+.app .manual-layout nav,
+.app .manual-layout nav button,
+.app .modal {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.app .secondary {
+  border: 1px solid var(--j-rule);
+  background: var(--j-paper);
+  color: var(--j-ink);
+}
+
+.app .secondary:hover:not(:disabled) {
+  border-color: var(--j-strong);
+  background: var(--j-surface);
+}
+
+.app .view-controls {
+  background: var(--j-paper);
+  border: 1px solid var(--j-rule);
+}
+
+.app .view-controls button[aria-pressed='true'] {
+  background: var(--j-ink);
+  color: #ffffff;
+}
+
+.app .chip {
+  background: var(--j-paper);
+  border: 1px solid var(--j-rule);
+  color: var(--j-muted);
+  font-family: var(--mono);
+}
+
+.app .text-link {
+  color: var(--j-link);
+}
+
+.app .text-link:hover {
+  color: var(--j-link-hover);
+}
+
+.app .tip,
+.app .notice {
+  border-radius: 0;
+  background: var(--j-surface);
+  border: 1px solid var(--j-rule);
+  border-left: 3px solid var(--j-strong);
+  color: var(--j-body);
+}
+
+/* Lesson three-line tables (三线表) */
+.app .data-table {
+  border-top: 2px solid var(--j-strong);
+  border-bottom: 2px solid var(--j-strong);
+}
+
+.app .data-table thead th {
+  background: var(--j-surface);
+  color: var(--j-ink);
+  font-weight: 700;
+  border-bottom: 1px solid var(--j-strong);
+}
+
+.app .data-table td {
+  border-bottom: 1px solid var(--j-rule);
+  color: var(--j-body);
+}
+
+.app .data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   4. Responsive Journal Adaptations (Tablet & Mobile 320px-860px)
+   -------------------------------------------------------------------------- */
+/* Lesson Step 5 completion bridge to live lab */
+.app .lesson-next-bridge {
+  margin-top: 22px;
+  padding: 16px 18px;
+  background: var(--j-surface);
+  border: 1px solid var(--j-rule);
+  border-left: 3px solid var(--j-crimson);
+}
+
+.app .lesson-bridge-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--j-crimson);
+}
+
+.app .lesson-next-bridge p {
+  margin: 6px 0 12px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--j-muted);
+}
+
+.app .lesson-bridge-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.app .lesson-bridge-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--j-ink);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--j-ink);
+}
+
+.app .lesson-bridge-primary:hover {
+  background: var(--j-crimson);
+  border-color: var(--j-crimson);
+  color: #ffffff;
+}
+
+.app .lesson-bridge-secondary {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--j-link);
+  text-decoration: none;
+}
+
+.app .lesson-bridge-secondary:hover {
+  color: var(--j-link-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+  .studio.is-journal .s-nav.j-masthead .s-shell,
+  .studio.is-journal main.s-shell,
+  .app .shell {
+    width: calc(100% - 32px);
+  }
+  .studio.is-journal .research {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio.is-journal .r-side {
+    border-right: 0;
+    border-bottom: 1px solid var(--j-rule);
+  }
+  .studio.is-journal .r-side-body {
+    position: static;
+    max-height: none;
+    padding: 8px 0;
+  }
+  .studio.is-journal .r-nav-group {
+    border-left: 0;
+    display: contents;
+  }
+  .studio.is-journal .r-side-body nav a {
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+    margin-left: 0;
+  }
+  .studio.is-journal .r-side-body nav a[aria-current] {
+    border-left: 0;
+    border-bottom-color: var(--j-crimson);
+  }
+  .studio.is-journal .study {
+    padding: 22px 0 44px;
+    max-width: none;
+  }
+}
+
+@media (max-width: 670px) {
+  .studio.is-journal .s-nav.j-masthead .s-shell,
+  .studio.is-journal main.s-shell,
+  .app .shell {
+    width: calc(100% - 24px);
+  }
+  .j-brand span,
+  .app .brand-lockup .j-sub {
+    display: none;
+  }
+  .j-brand strong,
+  .app .brand strong {
+    font-size: 16px;
+  }
+  .j-masthead-inner {
+    height: 44px;
+    gap: 8px;
+  }
+  .j-return,
+  .j-ext {
+    font-size: 12px;
+    padding: 3px 4px;
+  }
+  .studio.is-journal .s-assist {
+    padding: 3px 7px;
+    font-size: 11.5px;
+  }
+  .app .top-inner {
+    height: auto;
+  }
+  .app .lesson-research {
+    font-size: 12px;
+    padding: 3px 5px;
+  }
+  .app .hero,
+  .app .hero.slim {
+    padding: 8px 0 14px;
+  }
+  .app .panel,
+  .app .opening .task {
+    padding: 15px 14px;
+  }
+}
+
+@media (max-width: 410px) {
+  .studio.is-journal .s-nav.j-masthead .s-shell,
+  .studio.is-journal main.s-shell {
+    width: calc(100% - 20px);
+  }
+  .studio.is-journal .j-ext,
+  .app .lesson-research {
+    display: none;
+  }
+  .studio.is-journal .j-tools .nav-sep {
+    display: none;
+  }
+  .studio.is-journal .j-brand strong {
+    font-size: 14px;
+  }
+  .studio.is-journal .j-masthead-inner {
+    gap: 6px;
+  }
+  .studio.is-journal .j-tools {
+    gap: 3px;
+  }
+  .studio.is-journal .j-return {
+    font-size: 11.5px;
+    padding: 2px 3px;
+    gap: 2px;
+  }
+  .studio.is-journal .s-assist {
+    font-size: 11px;
+    padding: 2px 6px;
+    gap: 3px;
+    min-height: 24px;
+  }
+  .studio.is-journal button.online,
+  .studio.is-journal .s-icon {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 355px) {
+  .studio.is-journal .j-masthead-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding-block: 6px;
+    row-gap: 4px;
+  }
+}

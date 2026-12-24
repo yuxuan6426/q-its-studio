@@ -1,0 +1,481 @@
+{
+  "batches": [
+    {
+      "backend": "tianyan_sw",
+      "stage": "scan",
+      "wire": 0,
+      "basis": "Z",
+      "shots": 512,
+      "calibration": "disabled",
+      "submitted": "2026-12-23T21:29:35.496Z",
+      "received": "2026-12-23T21:29:55.078Z",
+      "rows": [
+        {
+          "deg": 0,
+          "counts": [
+            512,
+            0
+          ],
+          "qcis": "X2P Q0\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 210,
+          "counts": [
+            21,
+            491
+          ],
+          "qcis": "X2P Q0\nRZ Q0 3.6651914291880923\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 120,
+          "counts": [
+            118,
+            394
+          ],
+          "qcis": "X2P Q0\nRZ Q0 2.0943951023931953\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 330,
+          "counts": [
+            476,
+            36
+          ],
+          "qcis": "X2P Q0\nRZ Q0 5.7595865315812871\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 240,
+          "counts": [
+            121,
+            391
+          ],
+          "qcis": "X2P Q0\nRZ Q0 4.1887902047863905\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 90,
+          "counts": [
+            244,
+            268
+          ],
+          "qcis": "Y2P Q0\nM Q0"
+        },
+        {
+          "deg": 300,
+          "counts": [
+            387,
+            125
+          ],
+          "qcis": "X2P Q0\nRZ Q0 5.2359877559829888\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 150,
+          "counts": [
+            31,
+            481
+          ],
+          "qcis": "X2P Q0\nRZ Q0 2.6179938779914944\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 60,
+          "counts": [
+            399,
+            113
+          ],
+          "qcis": "X2P Q0\nRZ Q0 1.0471975511965976\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 270,
+          "counts": [
+            255,
+            257
+          ],
+          "qcis": "X2P Q0\nRZ Q0 4.7123889803846897\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 180,
+          "counts": [
+            0,
+            512
+          ],
+          "qcis": "X2P Q0\nRZ Q0 3.1415926535897931\nX2M Q0\nM Q0"
+        },
+        {
+          "deg": 30,
+          "counts": [
+            475,
+            37
+          ],
+          "qcis": "X2P Q0\nRZ Q0 0.5235987755982988\nX2M Q0\nM Q0"
+        }
+      ]
+    },
+    {
+      "backend": "tianyan_sw",
+      "stage": "scan",
+      "wire": 0,
+      "basis": "X",
+      "shots": 512,
+      "calibration": "disabled",
+      "submitted": "2026-12-23T21:29:55.248Z",
+      "received": "2026-12-23T21:30:13.960Z",
+      "rows": [
+        {
+          "deg": 0,
+          "counts": [
+            253,
+            259
+          ],
+          "qcis": "X2P Q0\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 210,
+          "counts": [
+            123,
+            389
+          ],
+          "qcis": "X2P Q0\nRZ Q0 3.6651914291880923\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 120,
+          "counts": [
+            478,
+            34
+          ],
+          "qcis": "X2P Q0\nRZ Q0 2.0943951023931953\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 330,
+          "counts": [
+            116,
+            396
+          ],
+          "qcis": "X2P Q0\nRZ Q0 5.7595865315812871\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 240,
+          "counts": [
+            24,
+            488
+          ],
+          "qcis": "X2P Q0\nRZ Q0 4.1887902047863905\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 90,
+          "counts": [
+            512,
+            0
+          ],
+          "qcis": "Y2P Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 300,
+          "counts": [
+            43,
+            469
+          ],
+          "qcis": "X2P Q0\nRZ Q0 5.2359877559829888\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 150,
+          "counts": [
+            389,
+            123
+          ],
+          "qcis": "X2P Q0\nRZ Q0 2.6179938779914944\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 60,
+          "counts": [
+            480,
+            32
+          ],
+          "qcis": "X2P Q0\nRZ Q0 1.0471975511965976\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 270,
+          "counts": [
+            0,
+            512
+          ],
+          "qcis": "X2P Q0\nRZ Q0 4.7123889803846897\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 180,
+          "counts": [
+            240,
+            272
+          ],
+          "qcis": "X2P Q0\nRZ Q0 3.1415926535897931\nX2M Q0\nY2M Q0\nM Q0"
+        },
+        {
+          "deg": 30,
+          "counts": [
+            380,
+            132
+          ],
+          "qcis": "X2P Q0\nRZ Q0 0.5235987755982988\nX2M Q0\nY2M Q0\nM Q0"
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "stage": "scan",
+      "wire": 20,
+      "basis": "Z",
+      "shots": 512,
+      "calibration": "disabled",
+      "submitted": "2026-12-23T21:30:11.930Z",
+      "received": "2026-12-23T21:30:30.701Z",
+      "rows": [
+        {
+          "deg": 0,
+          "counts": [
+            505,
+            7
+          ],
+          "qcis": "X2P Q20\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 210,
+          "counts": [
+            50,
+            462
+          ],
+          "qcis": "X2P Q20\nRZ Q20 3.6651914291880923\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 120,
+          "counts": [
+            170,
+            342
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.0943951023931953\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 330,
+          "counts": [
+            476,
+            36
+          ],
+          "qcis": "X2P Q20\nRZ Q20 5.7595865315812871\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 240,
+          "counts": [
+            154,
+            358
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.1887902047863905\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 90,
+          "counts": [
+            302,
+            210
+          ],
+          "qcis": "Y2P Q20\nM Q20"
+        },
+        {
+          "deg": 300,
+          "counts": [
+            394,
+            118
+          ],
+          "qcis": "X2P Q20\nRZ Q20 5.2359877559829888\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 150,
+          "counts": [
+            64,
+            448
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.6179938779914944\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 60,
+          "counts": [
+            388,
+            124
+          ],
+          "qcis": "X2P Q20\nRZ Q20 1.0471975511965976\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 270,
+          "counts": [
+            252,
+            260
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.7123889803846897\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 180,
+          "counts": [
+            28,
+            484
+          ],
+          "qcis": "X2P Q20\nRZ Q20 3.1415926535897931\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 30,
+          "counts": [
+            477,
+            35
+          ],
+          "qcis": "X2P Q20\nRZ Q20 0.5235987755982988\nX2M Q20\nM Q20"
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "stage": "scan",
+      "wire": 20,
+      "basis": "X",
+      "shots": 512,
+      "calibration": "disabled",
+      "submitted": "2026-12-23T21:30:31.931Z",
+      "received": "2026-12-23T21:30:50.793Z",
+      "rows": [
+        {
+          "deg": 0,
+          "counts": [
+            267,
+            245
+          ],
+          "qcis": "X2P Q20\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 210,
+          "counts": [
+            144,
+            368
+          ],
+          "qcis": "X2P Q20\nRZ Q20 3.6651914291880923\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 120,
+          "counts": [
+            475,
+            37
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.0943951023931953\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 330,
+          "counts": [
+            171,
+            341
+          ],
+          "qcis": "X2P Q20\nRZ Q20 5.7595865315812871\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 240,
+          "counts": [
+            52,
+            460
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.1887902047863905\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 90,
+          "counts": [
+            510,
+            2
+          ],
+          "qcis": "Y2P Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 300,
+          "counts": [
+            83,
+            429
+          ],
+          "qcis": "X2P Q20\nRZ Q20 5.2359877559829888\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 150,
+          "counts": [
+            372,
+            140
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.6179938779914944\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 60,
+          "counts": [
+            478,
+            34
+          ],
+          "qcis": "X2P Q20\nRZ Q20 1.0471975511965976\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 270,
+          "counts": [
+            31,
+            481
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.7123889803846897\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 180,
+          "counts": [
+            264,
+            248
+          ],
+          "qcis": "X2P Q20\nRZ Q20 3.1415926535897931\nX2M Q20\nY2M Q20\nM Q20"
+        },
+        {
+          "deg": 30,
+          "counts": [
+            401,
+            111
+          ],
+          "qcis": "X2P Q20\nRZ Q20 0.5235987755982988\nX2M Q20\nY2M Q20\nM Q20"
+        }
+      ]
+    },
+    {
+      "backend": "tianyan176",
+      "stage": "verify",
+      "wire": 20,
+      "basis": "Z",
+      "shots": 1024,
+      "calibration": "disabled",
+      "submitted": "2026-12-23T21:30:53.321Z",
+      "received": "2026-12-23T21:31:10.344Z",
+      "rows": [
+        {
+          "deg": 120,
+          "counts": [
+            342,
+            682
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.0943951023931953\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 236.8,
+          "counts": [
+            273,
+            751
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.1329396687225719\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 128.7,
+          "counts": [
+            247,
+            777
+          ],
+          "qcis": "X2P Q20\nRZ Q20 2.2462387473167018\nX2M Q20\nM Q20"
+        },
+        {
+          "deg": 240,
+          "counts": [
+            311,
+            713
+          ],
+          "qcis": "X2P Q20\nRZ Q20 4.1887902047863905\nX2M Q20\nM Q20"
+        }
+      ]
+    }
+  ],
+  "settled": "2026-12-23T21:32:29.000Z"
+}

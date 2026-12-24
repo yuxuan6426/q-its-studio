@@ -1,0 +1,122 @@
+{
+  "format": "qits.probes.audit.1",
+  "seed": 416029,
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "versions": {
+    "qiskit": "2.6.3",
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "node": "24.24.0"
+  },
+  "coverage": {
+    "frames": 2034,
+    "inputs": 2271,
+    "singlePlusInputs": 1621,
+    "checkedWrites": 3702,
+    "views": 258,
+    "pauliReadouts": 26118,
+    "compactedWrites": 2254,
+    "pairs": 37,
+    "limitedPicks": 9,
+    "blockedWrites": 840,
+    "signPrograms": 48,
+    "signShots": 24576,
+    "tamperRejections": 12
+  },
+  "absoluteTolerance": 2e-12,
+  "maximumAbsoluteError": {
+    "frameFidelity": 1.998e-15,
+    "frameDistance": 4.441e-15,
+    "frameTV": 1.443e-15,
+    "process": 8.882e-16,
+    "inputDistance": 3.553e-15,
+    "amplitude": 1.221e-15,
+    "probability": 1.998e-15,
+    "viewFidelity": 2.554e-15,
+    "helstrom": 4.441e-16,
+    "pauliTV": 2.998e-15,
+    "qcisMatrix": 2.262e-16,
+    "signProbability": 2.22e-16,
+    "hitRate": 0.0,
+    "wilson": 2.276e-14,
+    "idealPairTV": 2.22e-16,
+    "observedPairTV": 0.0
+  },
+  "sign": {
+    "batchTimesUTCPlus08": [
+      [
+        "2026-12-24T06:09:38.702+08:00",
+        "2026-12-24T06:09:57.850+08:00"
+      ],
+      [
+        "2026-12-24T06:09:58.874+08:00",
+        "2026-12-24T06:10:17.416+08:00"
+      ],
+      [
+        "2026-12-24T06:13:06.626+08:00",
+        "2026-12-24T06:13:25.392+08:00"
+      ],
+      [
+        "2026-12-24T06:13:26.328+08:00",
+        "2026-12-24T06:13:53.167+08:00"
+      ]
+    ],
+    "shotsPerRow": 512,
+    "shotsPerGroup": 1024,
+    "results": {
+      "tianyan_sw": {
+        "xxCorrectAB": [
+          512,
+          512
+        ],
+        "xxTotalCorrect": 1024,
+        "zzEqualAB": [
+          512,
+          512
+        ],
+        "diagnosticHitsByQ0": {
+          "0": {
+            "read": 1024,
+            "round": 1024,
+            "linked": 1024
+          },
+          "1": {
+            "read": 1024,
+            "round": 1024,
+            "linked": 1024
+          }
+        }
+      },
+      "tianyan176": {
+        "xxCorrectAB": [
+          173,
+          291
+        ],
+        "xxTotalCorrect": 464,
+        "zzEqualAB": [
+          235,
+          177
+        ],
+        "diagnosticHitsByQ0": {
+          "0": {
+            "read": 974,
+            "round": 982,
+            "linked": 77
+          },
+          "1": {
+            "read": 928,
+            "round": 938,
+            "linked": 780
+          }
+        }
+      }
+    }
+  }
+}
