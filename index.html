@@ -231,6 +231,26 @@
             </figcaption>
           </figure>
         </div>
+        <article class="repair" id="repair" aria-labelledby="repair-title">
+          <div class="repair-copy">
+            <b class="code" data-i18n="repairKicker">助教改稿回放 · 3 轨</b>
+            <h3 id="repair-title" data-i18n="repairTitle">只要两个结果，为什么亮了四个？</h3>
+            <p data-i18n="repairGoal">让 010 和 101 按 3 比 2 出现，第二项相对第一项的相位为 +90°。</p>
+            <div class="repair-switch">
+              <button type="button" data-round="0" aria-pressed="true" data-i18n="repairDraft">01 首稿</button>
+              <button type="button" data-round="1" aria-pressed="false" data-i18n="repairFix">02 修正</button>
+              <button type="button" data-round="2" aria-pressed="false" data-i18n="repairRun">03 仿真</button>
+            </div>
+            <p id="repair-reason" aria-live="polite"></p>
+            <a class="arrow-link" href="https://github.com/yuxuan6426/q-its-studio/blob/main/docs/examples/repair.json" data-i18n="repairFile">查看两版门序与采样计数 ↗</a>
+          </div>
+          <div class="repair-plot">
+            <div class="repair-head"><b id="repair-status"></b><span id="repair-unit"></span></div>
+            <div id="repair-bars"></div>
+            <p id="repair-gates"></p>
+            <small data-i18n="repairNote">离线回放，不调用模型或云端。相位由态向量复核，Z 基计数只能核对概率。</small>
+          </div>
+        </article>
       </section>
 
       <section id="observations" class="block shell">

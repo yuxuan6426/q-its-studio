@@ -2,6 +2,13 @@
 
 > Offline-first quantum circuit studio, phase-and-basis inquiry lab, and reproducible Tianyan-176 hardware archive (`Apache-2.0`). Compose 1–6 qubit circuits beat by beat in the browser without API keys, verify natural-language edits with local state-vector checks, export standalone single-file HTML experiments, and recompute archived simulator and hardware raw counts offline.
 
+## Circuit repair replay
+
+- Interactive trace: https://yuxuan6426.github.io/q-its-studio/#repair
+- Sanitized circuit pair and Tianyan simulation counts: https://github.com/yuxuan6426/q-its-studio/blob/main/docs/examples/repair.json
+- Offline check: node --test tests/feedback.test.mjs
+- The first draft spread probability over four states. The corrected target was synthesized locally and checked before sampling. These 2,048 shots are from a full-state simulator. Phase verification uses the state vector.
+
 ## Live Surfaces
 
 - Hosted Interactive Studio: https://qits.yuxuan.wiki/#play

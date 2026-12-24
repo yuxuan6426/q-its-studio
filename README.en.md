@@ -4,6 +4,10 @@
 
 This orphan branch hosts the zero-dependency static product site for Q-ITS (Swiss Blueprint A2 design). It combines an interactive `H + CX + Z` two-qubit phase experiment, verifiable Tianyan-176 raw-count arithmetic, language- and theme-synced pure-vector Figure 1 architecture SVGs, and a 4-scenario AI-Native prompt bay with zero external CDNs, fonts, models, or cloud calls.
 
+## Replay a circuit repair
+
+Open [the replay](https://yuxuan6426.github.io/q-its-studio/#repair). Switch between the rejected draft, the locally synthesized correction and 2,048 Tianyan simulator shots. Compare ideal probabilities with counts and inspect the [source example](https://github.com/yuxuan6426/q-its-studio/blob/main/docs/examples/repair.json). All three views work offline without keys or API calls. The cross-branch check also compares the replay data.
+
 ## Preview Locally
 
 Run with Node 24 at the root of the `gh-pages` checkout:

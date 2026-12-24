@@ -19,6 +19,16 @@
   const content = {
     zh: Object.fromEntries(entries.map((el) => [el.dataset.i18n, el.textContent])),
     en: {
+      repairKicker: 'REPAIR REPLAY · 3 QUBITS',
+      repairTitle: 'Why did four outcomes appear instead of two?',
+      repairGoal:
+        'Prepare 010 and 101 with a 60/40 split and a +90° phase on the second term relative to the first.',
+      repairDraft: '01 Draft',
+      repairFix: '02 Repair',
+      repairRun: '03 Sample',
+      repairFile: 'Inspect both circuits and the counts ↗',
+      repairNote:
+        'Offline replay with no model or cloud requests. The state vector verifies phase. Z-basis counts only check probabilities.',
       skip: 'Skip to the experiment',
       navValue: 'Why Q-ITS',
       secValue: 'Why Q-ITS',
@@ -317,7 +327,76 @@
       : bilingual('切换深色模式', 'Use dark theme')
     one('theme').setAttribute('aria-label', one('theme').title)
   }
+  let round = 0
+  function paintRepair() {
+    const example = window.QITS.repair
+    const sampled = round === 2
+    const labels = [
+      bilingual('首稿未通过', 'Draft rejected'),
+      bilingual('目标态已通过复核', 'Target state verified'),
+      bilingual('天衍全振幅仿真', 'Tianyan full-state simulation'),
+    ]
+    const details = [
+      bilingual(
+        '首稿用了两个 H 门，产生四个等概率结果。010 只有 25%，101 完全没有出现。系统把概率和相位偏差反馈给模型。',
+        'Two H gates produced four equal peaks. The chance of 010 was 25% and 101 was missing. Q-ITS sent the probabilities and phase differences back to the model.',
+      ),
+      bilingual(
+        '模型改为描述目标态。程序先用 RY 分配权重，再用两个 CX 和一个 X 选出位串，最后用 RZ 设置相对相位。',
+        'The model returned a target state. Q-ITS set the weights with RY, selected the two bit strings with two CX gates and X, then set their relative phase with RZ.',
+      ),
+      bilingual(
+        '在天衍仿真机上独立采样 2,048 次。010 占 60.69%，101 占 39.31%，其他位串均为零。',
+        'In 2,048 simulator shots, 010 accounted for 60.69% and 101 for 39.31%. No other bit string appeared.',
+      ),
+    ]
+    one('repair-reason').textContent = details[round]
+    one('repair-status').textContent = labels[round]
+    one('repair-unit').textContent = sampled
+      ? bilingual('次数 / 2,048', 'Shots / 2,048')
+      : bilingual('理想概率', 'Ideal probability')
+    one('repair-gates').textContent = sampled
+      ? 'tianyan_sw  ·  ZZZ  ·  2,048 shots'
+      : (round ? example.after : example.before)
+          .split(String.fromCharCode(10))
+          .filter((s) => !/^(WIRES|STEPS|READ)/.test(s))
+          .map((s) => s.replace(/^@\d+ /, ''))
+          .join('  →  ')
+    const plot = one('repair-bars')
+    plot.replaceChildren()
+    const probs =
+      round === 0
+        ? [0, 0.25, 0.25, 0, 0.25, 0, 0, 0.25]
+        : round === 1
+          ? [0, 0, 0.6, 0, 0, 0.4, 0, 0]
+          : example.counts.map((v) => v / example.shots)
+    probs.forEach((p, i) => {
+      const row = document.createElement('div')
+      const label = document.createElement('code'),
+        track = document.createElement('div'),
+        bar = document.createElement('i'),
+        value = document.createElement('span')
+      label.textContent = i.toString(2).padStart(3, '0')
+      if (example.target.bits.includes(label.textContent)) row.className = 'desired'
+      value.textContent = sampled ? String(example.counts[i]) : Math.round(p * 100) + '%'
+      bar.style.width = p * 100 + '%'
+      track.append(bar)
+      row.append(label, track, value)
+      plot.append(row)
+    })
+    all('[data-round]').forEach((el) =>
+      el.setAttribute('aria-pressed', String(Number(el.dataset.round) === round)),
+    )
+  }
+  all('[data-round]').forEach(
+    (el) =>
+      (el.onclick = () => {
+        round = Number(el.dataset.round)
+        paintRepair()
+      }),
+  )
   function paintLanguage() {
+    paintRepair()
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN'
     const table = content[lang]
     entries.forEach((el) => (el.textContent = table[el.dataset.i18n]))

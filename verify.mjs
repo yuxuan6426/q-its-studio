@@ -54,6 +54,15 @@ for (const row of Object.values(records).flat(2)) {
 let compared = false
 if (process.argv[2]) {
   const main = resolve(process.argv[2])
+  assert.deepEqual(
+    globalThis.QITS.repair,
+    JSON.parse(readFileSync(join(main, 'docs/examples/repair.json'), 'utf8')),
+  )
+  assert.equal(
+    globalThis.QITS.repair.counts.reduce((a, b) => a + b),
+    2048,
+  )
+  assert.equal(globalThis.QITS.repair.backend, 'tianyan_sw')
   const data = (name) =>
     JSON.parse(readFileSync(join(main, 'src', 'content', name + '-study.json'))).batches
   const sign = data('sign'),

@@ -1430,3 +1430,110 @@ footer > div {
     gap: 6px;
   }
 }
+
+.repair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(20px, 5vw, 74px);
+  margin-top: 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 46px;
+  scroll-margin-top: 32px;
+}
+.repair > * {
+  min-width: 0;
+}
+.repair-copy > b {
+  color: var(--signal);
+}
+.repair h3 {
+  font-size: clamp(25px, 2.5vw, 38px);
+  line-height: 1.23;
+  letter-spacing: -0.035em;
+  margin: 14px 0;
+}
+.repair-copy p {
+  margin: 14px 0;
+  color: var(--body);
+}
+.repair-switch {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 23px 0 16px;
+}
+.repair-switch button {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.repair-switch [aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.repair-plot {
+  background: var(--shade);
+  border: 1px solid var(--line);
+  padding: clamp(14px, 2vw, 28px);
+  border-radius: 12px;
+}
+.repair-head {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.repair-head span,
+.repair-plot small {
+  font-size: 13px;
+  color: var(--mid);
+}
+#repair-bars > div {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+  font: 14px/1.85 var(--mono);
+}
+#repair-bars span {
+  text-align: right;
+}
+#repair-bars div div {
+  background: var(--blank);
+  height: 9px;
+}
+#repair-bars i {
+  display: block;
+  background: var(--mid);
+  height: 100%;
+}
+#repair-bars .desired i {
+  background: var(--signal);
+}
+#repair-bars .desired {
+  color: var(--signal);
+  font-weight: 700;
+}
+#repair-gates {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin: 16px 0 10px;
+  color: var(--blue);
+  font: 13px/1.7 var(--mono);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 800px) {
+  .repair {
+    grid-template-columns: 1fr;
+  }
+  .repair-switch button {
+    font-size: 13px;
+    padding: 9px 7px;
+  }
+}
