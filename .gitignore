@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.local
+node_modules/
+.DS_Store
+Thumbs.db
+.asc/

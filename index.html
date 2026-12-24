@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="零密钥浏览器量子电路编排台与实证导学平台：逐拍看相位、换基验猜想、对照天衍 176 原始真机记录，内置 AGENTS.md 与 llms.txt 复用链。"
+    />
+    <title>Q-ITS · 量子电路编排与实证导学台</title>
+    <link rel="icon" href="assets/qits.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="experiment.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#experiment" data-i18n="skip">跳到相位实验</a>
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="#top" aria-label="Q-ITS"
+          ><svg width="35" height="35" viewBox="0 0 38 38" aria-hidden="true">
+            <circle cx="17.5" cy="18.5" r="12.5" stroke="currentColor" stroke-width="5" fill="none" />
+            <path d="m23 24 11 11" stroke="currentColor" stroke-width="5" />
+            <ellipse
+              cx="18"
+              cy="18"
+              rx="20"
+              ry="6.6"
+              fill="none"
+              transform="rotate(-39 18 18)"
+              stroke="var(--signal)"
+              stroke-width="1.8"
+            />
+            <circle cx="32" cy="6" r="3.4" fill="var(--signal)" /></svg
+          >Q-ITS</a
+        >
+        <nav aria-label="目录" id="nav">
+          <a href="#value" data-i18n="navValue">为什么用</a>
+          <a href="#studio" data-i18n="navStudio">编排台</a>
+          <a href="#observations" data-i18n="navResults">真机档案</a>
+          <a href="#flow" data-i18n="navFlow">系统蓝图</a>
+          <a href="#start" data-i18n="navStart">AI-Native 接入</a>
+        </nav>
+        <div class="actions">
+          <button id="language" class="plain" type="button" aria-label="EN · Switch to English">
+            EN
+          </button>
+          <button id="theme" class="plain" type="button" aria-label="切换深色模式">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" />
+            </svg>
+          </button>
+          <a class="repo" href="https://github.com/yuxuan6426/q-its-studio"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero sheet">
+        <div class="shell lead">
+          <div class="hero-words">
+            <p class="kicker">
+              <span class="orange-mark"></span><span data-i18n="product">量子电路编排与实证导学台</span
+              ><span class="rule"></span><span>Q-ITS 2.0</span>
+            </p>
+            <h1>
+              <span data-i18n="headline1">像排谱一样，</span><span data-i18n="headline2">搭量子电路</span
+              ><em data-i18n="stop">。</em>
+            </h1>
+            <p class="lede" data-i18n="lede">
+              单看 Z 基柱状图看不见相位。在浏览器里逐拍拖放量子门、切测量基看振幅干涉、让助教逐拍对照改稿，并用天衍 176 原始真机记录核对猜想。
+            </p>
+            <div class="buttons">
+              <a class="btn solid" href="https://qits.yuxuan.wiki/#play"
+                ><span data-i18n="play">打开在线编排台</span><span aria-hidden="true">↗</span></a
+              >
+              <button class="btn" type="button" id="quickCopy">
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M5 5h10v11H5z" />
+                  <path d="M2 13V2h10" /></svg
+                ><span data-i18n="quickCopy">复制 AI 启动词</span>
+              </button>
+            </div>
+            <p class="fine">
+              <span data-i18n="heroNote">浏览器零密钥本地运行 · Apache-2.0 开源 ·</span>
+              <a href="#start" class="inline-link" data-i18n="heroAgent">查看 Agent 复用链 ↓</a>
+            </p>
+            <noscript>交互实验需要 JavaScript。在线编排台、源码仓库与文档链接仍可正常访问。</noscript>
+          </div>
+          <div class="instrument" id="experiment" role="region" aria-labelledby="expTitle">
+            <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i
+            ><i class="corner c4"></i>
+            <div class="instrument-title">
+              <h2 id="expTitle" data-i18n="expTitle">加一个 Z，读数会变吗？</h2>
+              <button class="reset" id="reset" type="button">
+                <span aria-hidden="true">↺</span> <span data-i18n="reset">重置</span>
+              </button>
+            </div>
+            <div class="wires" id="circuit">
+              <div class="track t0"></div>
+              <div class="track t1"></div>
+              <span class="q q0">Q0</span><span class="q q1">Q1</span>
+              <span class="gate h">H</span>
+              <span class="controlled" role="img" aria-label="CX"><i></i><b></b></span>
+              <button class="gate z" type="button" id="phase" aria-pressed="true" aria-label="相位门 Z">
+                Z
+              </button>
+              <span class="read r0">Z</span><span class="read r1">Z</span>
+            </div>
+            <div class="dial">
+              <label for="angle"><span data-i18n="axis">测量方向</span> <b id="angleNumber">0°</b></label>
+              <div class="choices" id="presets">
+                <button type="button" data-deg="0" aria-pressed="true">ZZ</button>
+                <button type="button" data-deg="45" aria-pressed="false">45°</button>
+                <button type="button" data-deg="90" aria-pressed="false">XX</button>
+              </div>
+            </div>
+            <input type="range" min="0" max="90" step="1" value="0" id="angle" />
+            <div class="chart-legend">
+              <span><i class="square outline"></i><span data-i18n="base">原电路</span></span
+              ><span><i class="square filled"></i><span id="current">加 Z 后</span></span
+              ><span data-i18n="ideal">理想概率</span>
+            </div>
+            <div id="plot" class="plot" aria-hidden="true"></div>
+            <div class="explanation" aria-live="polite" aria-atomic="true">
+              <span id="note">两版都只亮 00 和 11。点 XX，看看藏在相位里的差别。</span
+              ><span id="plotText" class="sr"></span>
+            </div>
+            <details class="why">
+              <summary data-i18n="why">为什么要换方向？</summary>
+              <p data-i18n="origin">
+                H 和 CX 制备了两个振幅同号的分量。给 Q0 加上 Z 后，11 的振幅变号，ZZ 下的出现概率却完全不变。
+              </p>
+              <div class="formula" id="ket"></div>
+              <p data-i18n="meaning">
+                测 ZZ 只看振幅的模方。测 XX 时，两个分量发生相干相加或抵消，符号差异直接从读数里显形。
+              </p>
+              <a class="arrow-link" href="https://qits.yuxuan.wiki/?lesson=1" data-i18n="lesson"
+                >去引导课继续试 ↗</a
+              >
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="value" class="block shell">
+        <div class="section-label">
+          <span>01</span><b data-i18n="secValue">为什么用 Q-ITS</b><i></i
+          ><span class="code">VALUE</span>
+        </div>
+        <div class="ch-title">
+          <h2 data-i18n="valueHeading">让相位看得见，让实验可复算。</h2>
+          <p data-i18n="valueLead">
+            把量子计算里最容易卡壳的三道沟——抽象相位、真机偏差与跨工具复现——收进同一套开箱即用的开源工作台。
+          </p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar-code">A // PHASE &amp; AUDIO</div>
+            <h3 data-i18n="val1Title">告别静态柱状图盲区</h3>
+            <p data-i18n="val1Body">
+              逐拍查看 1–6 轨复振幅、相位翻转与任意基投影，还能拆门试听、补全缺拍，把抽象矩阵变成眼前可调的动态因果。
+            </p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-code">B // HARDWARE TRUTH</div>
+            <h3 data-i18n="val2Title">理想仿真直通真机档案</h3>
+            <p data-i18n="val2Body">
+              离线内置天衍全振幅仿真与 176 超导真机原始计数及 QCIS 指令，零账号即可回看并复算噪声与线路深度带来的真实差异。
+            </p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-code">C // AI-NATIVE REUSE</div>
+            <h3 data-i18n="val3Title">人机共享可验证工程底座</h3>
+            <p data-i18n="val3Body">
+              每条助教改稿必经本地物理重算；仓内配套 AGENTS.md、llms.txt、离线复算 CLI 与 qits.edit.2 契约，方便任意 Agent 直接复用。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="studio" class="block shell">
+        <div class="section-label">
+          <span>02</span><b data-i18n="navStudio">编排台</b><i></i><span class="code">STUDIO</span>
+        </div>
+        <div class="story">
+          <div class="story-words">
+            <h2 data-i18n="storyHeading">从第一拍，走到原始计数。</h2>
+            <div class="steps" id="steps">
+              <button type="button" data-step="0" aria-pressed="true">
+                <span>01</span><strong data-i18n="step1">拖一个门，逐拍看变化</strong
+                ><span aria-hidden="true">→</span>
+              </button>
+              <button type="button" data-step="1" aria-pressed="false">
+                <span>02</span><strong data-i18n="step2">给助教定目标，逐拍对稿</strong
+                ><span aria-hidden="true">→</span>
+              </button>
+              <button type="button" data-step="2" aria-pressed="false">
+                <span>03</span><strong data-i18n="step3">实验簿并排查真机与指令</strong
+                ><span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <p id="stepText"></p>
+            <a class="arrow-link" id="stepLink" href="https://qits.yuxuan.wiki/#play"
+              ><span></span> <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <figure class="screen">
+            <a href="assets/studio.png" target="_blank" rel="noopener" id="screenLink"
+              ><img
+                id="screen"
+                src="assets/studio.png"
+                alt="三轨合奏与 000、111 的理想预测"
+                width="1440"
+                height="900"
+            /></a>
+            <figcaption>
+              <span id="screenCaption"></span><span data-i18n="expand">点图放大 ↗</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="observations" class="block shell">
+        <div class="section-label">
+          <span>03</span><b data-i18n="navResults">真机档案</b><i></i
+          ><span class="code">OBSERVATIONS</span>
+        </div>
+        <div class="ch-title">
+          <h2 data-i18n="obsHeading">仿真判对了，真机呢？</h2>
+          <p data-i18n="obsLead">
+            两组实验均在运行前锁定判别规则。每台设备、每组实验各采样 1,024 次，直接按原始计数核算判对结果。
+          </p>
+        </div>
+        <div class="cases" id="cases">
+          <article data-case="sign">
+            <div class="case-code">A / XX</div>
+            <h3 data-i18n="caseA">真值表藏起的相位</h3>
+            <p data-i18n="caseADetail">制备 0+，按 XX 读数判断是哪条线路。两位相同猜 A，不同猜 B。</p>
+            <div class="compare"></div>
+            <details>
+              <summary data-i18n="calc">展开计数与算法</summary>
+              <div class="calculation"></div>
+            </details>
+            <div class="case-links">
+              <a href="https://qits.yuxuan.wiki/#research/truth" data-i18n="replay">回看实验 ↗</a
+              ><a
+                href="https://github.com/yuxuan6426/q-its-studio/blob/main/src/content/sign-study.json"
+                data-i18n="raw"
+                >核对原始数据 ↗</a
+              >
+            </div>
+          </article>
+          <article data-case="rotation">
+            <div class="case-code">B / RY</div>
+            <h3 data-i18n="caseB">同样的 75%，两个角度</h3>
+            <p data-i18n="caseBDetail">
+              120° 和 240° 都有 75% 的理想概率在 Z 读到 1。改测 X，读到 0 猜 120°，读到 1 猜 240°。
+            </p>
+            <div class="compare"></div>
+            <details>
+              <summary data-i18n="calc">展开计数与算法</summary>
+              <div class="calculation"></div>
+            </details>
+            <div class="case-links">
+              <a href="https://qits.yuxuan.wiki/#research/rotation" data-i18n="replay">回看实验 ↗</a
+              ><a
+                href="https://github.com/yuxuan6426/q-its-studio/blob/main/src/content/ry-study.json"
+                data-i18n="raw"
+                >核对原始数据 ↗</a
+              >
+            </div>
+          </article>
+        </div>
+        <p class="fine" data-i18n="caveat">
+          以上为存档原始观测。两组实验的制备、物理位与深度各异，判对率仅描述对应归档批次。
+        </p>
+      </section>
+
+      <section class="block shell" id="flow">
+        <div class="section-label">
+          <span>04</span><b data-i18n="navFlow">系统蓝图</b><i></i><span class="code">ARCHITECTURE</span>
+        </div>
+        <div class="architecture">
+          <div>
+            <h2 data-i18n="flowHeading">三层边界，清晰可控。</h2>
+            <dl>
+              <dt data-i18n="local">01 · 浏览器零密钥核心</dt>
+              <dd data-i18n="localBody">
+                放门、逐拍看相位、任意基投影、本地采样、查归档与导出单文件离线 HTML，全部在浏览器完成，无需账号或密钥。
+              </dd>
+              <dt data-i18n="agentLayer">02 · AI-Native 与 Agent 复用层</dt>
+              <dd data-i18n="agentLayerBody">
+                提供 AGENTS.md、llms.txt、离线复算器 check-report.mjs、13 组参考数值核验与标准 qits.edit.2 谱面契约，方便编程助手直接调用或按 Apache-2.0 抽取复用。
+              </dd>
+              <dt data-i18n="cloud">03 · 显式授权外部边界</dt>
+              <dd data-i18n="cloudBody">
+                大模型助教支持本地规则、共享模型或浏览器独立 Worker 自备 Key 直连，建议经物理复算后由你决定采不采用；天衍云仿真与 176 真机仅在人工确认后提交，模型永远无法越权代提任务。
+              </dd>
+            </dl>
+          </div>
+          <figure class="screen diagram">
+            <a id="diagramLink" href="assets/flow.svg" target="_blank" rel="noopener"
+              ><img
+                id="diagram"
+                loading="lazy"
+                src="assets/flow.svg"
+                width="960"
+                height="980"
+                alt="Q-ITS 三层架构蓝图：零密钥浏览器核心、AI-Native 与 Agent 复用协议层、以及显式授权云端边界"
+            /></a>
+            <figcaption>
+              <span data-i18n="flowCaption">FIG. 01 · 系统架构与 Agent 复用链路</span
+              ><span data-i18n="expand">点图放大 ↗</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="setup sheet" id="start">
+        <div class="shell block">
+          <div class="section-label">
+            <span>05</span><b data-i18n="secStart">AI-Native 接入</b><i></i
+            ><span class="code">AGENT REUSE</span>
+          </div>
+          <div class="start-grid">
+            <div>
+              <h2 data-i18n="setupHeading">让你的编程助手直接跑起来。</h2>
+              <p data-i18n="setupLead">
+                将右侧任意场景的提示词粘贴给 Google Antigravity、Codex、Claude Code 或 Cursor，即可自动克隆到固定目录、隔离构建、离线复算天衍档案或抽取核心模块。本机环境需 Git、Bash 与 Conda。
+              </p>
+              <div class="agent-links">
+                <a
+                  class="chip-link"
+                  href="https://github.com/yuxuan6426/q-its-studio/blob/main/AGENTS.md"
+                  >AGENTS.md ↗</a
+                >
+                <a class="chip-link" href="llms.txt">llms.txt ↗</a>
+                <a
+                  class="chip-link"
+                  id="reuseGuide"
+                  href="https://github.com/yuxuan6426/q-its-studio/blob/main/docs/agent-reuse.md"
+                  ><span data-i18n="reuseGuide">Agent 复用手册</span> ↗</a
+                >
+                <a
+                  class="chip-link"
+                  id="guide"
+                  href="https://github.com/yuxuan6426/q-its-studio/blob/main/docs/quickstart.md"
+                  ><span data-i18n="guide">快速启动指南</span> ↗</a
+                >
+              </div>
+            </div>
+            <div class="prompt">
+              <div class="choices" id="prompts">
+                <button type="button" data-prompt="0" aria-pressed="true" data-i18n="install">
+                  本机运行
+                </button>
+                <button type="button" data-prompt="1" aria-pressed="false" data-i18n="repeat">
+                  复算真机
+                </button>
+                <button type="button" data-prompt="2" aria-pressed="false" data-i18n="create">
+                  离线实验包
+                </button>
+                <button type="button" data-prompt="3" aria-pressed="false" data-i18n="reuse">
+                  复用物理核
+                </button>
+              </div>
+              <p id="promptText" tabindex="0"></p>
+              <div class="prompt-footer">
+                <span id="copyResult" role="status"></span
+                ><button class="btn solid" type="button" id="copy" data-i18n="copy">复制提示词</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="shell">
+      <div>Q-ITS <span>·</span> Quantum Inquiry Tutoring Studio</div>
+      <div>
+        <a href="https://github.com/yuxuan6426/q-its-studio/blob/main/LICENSE">Apache-2.0</a
+        ><a href="llms.txt">llms.txt</a
+        ><a href="https://github.com/yuxuan6426/q-its-studio/blob/main/AGENTS.md">AGENTS.md</a
+        ><a href="https://github.com/yuxuan6426/q-its-studio" data-i18n="repoLink">GitHub 仓库 ↗</a
+        ><a href="#top" data-i18n="back">回到顶部 ↑</a>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
